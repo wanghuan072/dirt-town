@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "node scripts/build-site.mjs",
+    "build": "next build",
+    "seo:refresh": "node scripts/build-site.mjs",
     "start": "next start",
     "lint": "eslint"
   },

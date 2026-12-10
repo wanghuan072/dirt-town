@@ -12,7 +12,7 @@ python -X utf8 scripts/import/game-config.py '<path-to-unpacked-game-files>'
 
 The importer updates the catalog JSON and writes detailed values to `src/data/game-config/pack.json`. It reconciles placement and mission changes in the map recipes. Site records include the source filename and SHA-256 for version comparison.
 
-When preparing a release, run `npm run build` and include `src/data/page-revisions.json` with the content changes. The build compares the page copy, visible data, links, local images and search metadata against the previous revision. Pages with unchanged content keep their sitemap dates. After content updates, the build regenerates the sitemap with the recorded dates. Run `node scripts/audit/site.mjs` after the build to check the published URL list and metadata.
+Before committing content changes, run `npm run seo:refresh` locally and include `src/data/page-revisions.json` in the same commit. The refresh compares page copy, visible data, links, local images and search metadata against the previous revision. Pages with unchanged content keep their sitemap dates. The production build (`npm run build`) publishes `/sitemap.xml` with the recorded dates. Run `node scripts/audit/site.mjs` after a local build to check the published URL list and metadata.
 
 The interactive map plots world X eastward and Z southward. The local WebP basemaps are rectangular crops of the game’s Valley and Flower Hill job-sheet maps. The inner edges of each screenshot are aligned with the extracted site bounds. The paper maps retain markings from the captured saves. Equipment and objectives use extracted coordinates. Resource locations are approximate and derived from public map pins calibrated against the extracted coordinates.
 
