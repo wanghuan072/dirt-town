@@ -1,0 +1,222 @@
+[
+  {
+    "slug": "excavator",
+    "title": "Excavator",
+    "type": "Digging",
+    "description": "Recover the tracked excavator on Valley, then swap buckets to dig trenches, trim slopes or sift rock.",
+    "power": 299.0,
+    "mass": 31.5,
+    "price": null,
+    "sites": [
+      "Valley"
+    ],
+    "art": "excavator",
+    "source": "https://dirttowngame.wiki/machines/excavator/"
+  },
+  {
+    "slug": "crawler-dozer",
+    "title": "Crawler Dozer",
+    "type": "Grading",
+    "description": "Push spoil out of the way and grade an even roadbed before you bring in the loaded hauler.",
+    "power": 150.0,
+    "mass": 16.714,
+    "price": null,
+    "sites": [
+      "Flower Hill",
+      "Valley"
+    ],
+    "art": "crawler-dozer",
+    "source": "https://dirttowngame.wiki/machines/crawler-dozer/"
+  },
+  {
+    "slug": "large-wheel-loader",
+    "title": "Large Wheel Loader",
+    "type": "Loading",
+    "description": "Load loose sand or gravel into the hauler and choose a different bucket when you need to trim fill or sort rock.",
+    "power": 194.0,
+    "mass": 21.67,
+    "price": null,
+    "sites": [
+      "Flower Hill",
+      "Valley"
+    ],
+    "art": "large-wheel-loader",
+    "source": "https://dirttowngame.wiki/machines/large-wheel-loader/"
+  },
+  {
+    "slug": "articulated-hauler",
+    "title": "Articulated Hauler",
+    "type": "Hauling",
+    "description": "Haul loose material between the dig face and a delivery pad. Check the route and turnaround before loading it.",
+    "power": 170.0,
+    "mass": 14.5,
+    "price": null,
+    "sites": [
+      "Flower Hill",
+      "Valley"
+    ],
+    "art": "articulated-hauler",
+    "source": "https://dirttowngame.wiki/machines/articulated-hauler/"
+  },
+  {
+    "slug": "single-drum-roller",
+    "title": "Single Drum Roller",
+    "type": "Compaction",
+    "description": "Roll a shaped fill before you open a road to traffic. Check the shop price and drum width before you buy.",
+    "power": 70.0,
+    "mass": 11.625,
+    "price": 140000.0,
+    "sites": [],
+    "art": "single-drum-roller",
+    "source": "https://dirttowngame.wiki/machines/single-drum-roller/"
+  },
+  {
+    "slug": "pickup-truck",
+    "title": "Pickup Truck",
+    "type": "Support",
+    "description": "Use the pickup to scout a haul route, tow the Forward Station or reach equipment before moving the heavy machines.",
+    "power": null,
+    "mass": 2.6,
+    "price": null,
+    "sites": [
+      "Flower Hill",
+      "Valley"
+    ],
+    "art": "pickup-truck",
+    "source": "https://dirttowngame.wiki/machines/pickup/"
+  },
+  {
+    "slug": "hooklift-truck",
+    "title": "Hooklift Truck",
+    "type": "Hauling",
+    "description": "Use the hooklift at Valley’s load-out to handle detachable bodies. Check what fits before approaching the loading area.",
+    "power": null,
+    "mass": 10.5,
+    "price": null,
+    "sites": [
+      "Valley"
+    ],
+    "art": null,
+    "source": "https://dirttowngame.wiki/machines/hooklift-truck/"
+  },
+  {
+    "slug": "dirt-bike",
+    "title": "Dirt Bike",
+    "type": "Support",
+    "description": "Ride the Valley course or use the bike to scout a trail before marking out a new track.",
+    "power": 35.0,
+    "mass": 0.19,
+    "price": null,
+    "sites": [
+      "Valley"
+    ],
+    "art": null,
+    "source": "https://dirttowngame.wiki/machines/dirt-bike/"
+  },
+  {
+    "slug": "track-feeder",
+    "title": "Track Feeder",
+    "type": "Loading",
+    "description": "Feed ore into the Valley load-out. Check the delivery target before tipping your first load.",
+    "power": 51.75,
+    "mass": null,
+    "price": null,
+    "sites": [
+      "Valley"
+    ],
+    "art": null,
+    "source": "https://dirttowngame.wiki/machines/track-feeder/"
+  },
+  {
+    "slug": "wheeled-crusher",
+    "title": "Wheeled Crusher",
+    "type": "Processing",
+    "description": "Set up the Valley crusher with space to feed rock and collect gravel from the discharge.",
+    "power": null,
+    "mass": 15.0,
+    "price": null,
+    "sites": [
+      "Valley"
+    ],
+    "art": null,
+    "source": "https://dirttowngame.wiki/machines/wheeled-crusher/"
+  },
+  {
+    "slug": "screener",
+    "title": "Screener",
+    "type": "Processing",
+    "description": "Sort a mixed load into fines and coarser material. Leave room for both discharge belts before tipping.",
+    "power": null,
+    "mass": 9.0,
+    "price": 80000.0,
+    "sites": [],
+    "art": null,
+    "source": "https://dirttowngame.wiki/machines/screener/"
+  },
+  {
+    "slug": "forward-station",
+    "title": "Forward Station",
+    "type": "Support",
+    "description": "Bring the Forward Station to the worksite for equipment, paint and fitting jobs.",
+    "power": null,
+    "mass": 2.0,
+    "price": null,
+    "sites": [
+      "Flower Hill"
+    ],
+    "art": null,
+    "source": "https://dirttowngame.wiki/machines/forward-station/"
+  },
+  {
+    "slug": "wheel-loader",
+    "title": "Wheel Loader",
+    "power": 95.0,
+    "mass": 10.02,
+    "type": "Loading",
+    "price": null,
+    "sites": [],
+    "art": null,
+    "available": false,
+    "description": "Compare this smaller loader with the Large Wheel Loader you can drive in Early Access. The smaller model was outside the launch roster.",
+    "source": "https://dirttowngame.wiki/machines/wheel-loader/"
+  },
+  {
+    "slug": "farm-tractor",
+    "title": "Farm Tractor",
+    "power": null,
+    "mass": 4.4,
+    "type": "Support",
+    "price": null,
+    "sites": [],
+    "art": null,
+    "available": false,
+    "description": "Check which front-loader tools and trailers are configured for the tractor. The tractor was outside the Early Access launch roster.",
+    "source": "https://dirttowngame.wiki/machines/farm-tractor/"
+  },
+  {
+    "slug": "tracked-carrier",
+    "title": "Tracked Carrier",
+    "power": 120.0,
+    "mass": 5.2,
+    "type": "Support",
+    "price": null,
+    "sites": [],
+    "art": null,
+    "available": false,
+    "description": "See the tracked carrier’s specifications and how it differs from the playable haul fleet. It was outside the launch roster.",
+    "source": "https://dirttowngame.wiki/machines/tracked-carrier/"
+  },
+  {
+    "slug": "snowmobile",
+    "title": "Snowmobile",
+    "power": 50.0,
+    "mass": 0.32,
+    "type": "Support",
+    "price": null,
+    "sites": [],
+    "art": null,
+    "available": false,
+    "description": "Check the snowmobile’s configured specifications. It was outside the Early Access launch roster.",
+    "source": "https://dirttowngame.wiki/machines/snowmobile/"
+  }
+]

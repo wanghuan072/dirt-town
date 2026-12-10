@@ -1,0 +1,254 @@
+[
+  {
+    "slug": "azurite",
+    "title": "Azurite",
+    "type": "Ore",
+    "description": "Look for blue ore at Valley’s northwest deposit. Keep it separate from ironstone when working the Ore job.",
+    "price": 600,
+    "density": 3000,
+    "source": "https://dirttowngame.wiki/materials/blue-ore-2/",
+    "colors": [
+      "#3866ad",
+      "#1c336b",
+      "#6699db"
+    ]
+  },
+  {
+    "slug": "quartz",
+    "title": "Quartz",
+    "type": "Mineral",
+    "description": "Locate the three Valley quartz pillars, then check how the solid material differs from loose quartz gravel.",
+    "price": 550,
+    "density": 3400,
+    "source": "https://dirttowngame.wiki/materials/quartz/",
+    "colors": [
+      "#ebedf2",
+      "#9ea8c2",
+      "#ffffff"
+    ]
+  },
+  {
+    "slug": "ironstone",
+    "title": "Central Ironstone",
+    "type": "Ore",
+    "description": "Haul ironstone from Valley’s central deposit as a separate delivery in the Ore job.",
+    "price": 200,
+    "density": 3000,
+    "source": "https://dirttowngame.wiki/materials/rusty-ore/",
+    "colors": [
+      "#a84521",
+      "#611f17",
+      "#e07838"
+    ]
+  },
+  {
+    "slug": "northeast-ironstone",
+    "title": "Northeast Ironstone",
+    "type": "Ore",
+    "description": "Use the northeast deposit for its own 50-tonne Ore job objective. The central deposit counts separately.",
+    "price": 200,
+    "density": 3000,
+    "source": "https://dirttowngame.wiki/materials/rusty-ore-2/",
+    "colors": [
+      "#a84521",
+      "#611f17",
+      "#e07838"
+    ]
+  },
+  {
+    "slug": "gravel",
+    "title": "Gravel",
+    "type": "Aggregate",
+    "description": "Crush rock at Valley or bring gravel to a road job. Check the bulk density before planning a load.",
+    "price": 40,
+    "density": 1800,
+    "source": "https://dirttowngame.wiki/materials/gravel/",
+    "colors": [
+      "#8f8f8c",
+      "#4a5261",
+      "#bdbab2"
+    ]
+  },
+  {
+    "slug": "sand",
+    "title": "Sand",
+    "type": "Aggregate",
+    "description": "Start with sand for the first Flower Hill haul. Use the 40-tonne target to plan trips.",
+    "price": 30,
+    "density": 1600,
+    "source": "https://dirttowngame.wiki/materials/sand/",
+    "colors": [
+      "#e0c782",
+      "#87704f",
+      "#fae6ab"
+    ]
+  },
+  {
+    "slug": "roadmix",
+    "title": "Roadmix",
+    "type": "Aggregate",
+    "description": "Use Roadmix for dirt-road and path layers in the road planner. Its density and swell differ from gravel.",
+    "price": 40,
+    "density": 1900,
+    "source": "https://dirttowngame.wiki/materials/roadmix/",
+    "colors": [
+      "#786959",
+      "#403838",
+      "#9c8a75"
+    ]
+  },
+  {
+    "slug": "dirt",
+    "title": "Dirt",
+    "type": "Soil",
+    "description": "Plan excavation and fill with the soil you move most often. Allow for swell when estimating a loose pile.",
+    "price": 10,
+    "density": 1600,
+    "source": "https://dirttowngame.wiki/materials/dirt/",
+    "colors": [
+      "#966147",
+      "#4f3638",
+      "#c48a61"
+    ]
+  },
+  {
+    "slug": "clay",
+    "title": "Clay",
+    "type": "Soil",
+    "description": "Watch for clay when cutting a trench or estimating fill. It holds together more readily than loose sand or gravel.",
+    "price": 10,
+    "density": 1600,
+    "source": "https://dirttowngame.wiki/materials/clay/",
+    "colors": [
+      "#966147",
+      "#4f3638",
+      "#c48a61"
+    ]
+  },
+  {
+    "slug": "asphalt",
+    "title": "Asphalt",
+    "type": "Surface",
+    "description": "Plan asphalt as the top layer of a paved road or path. The gravel base accounts for a separate load.",
+    "price": 10,
+    "density": 2400,
+    "source": "https://dirttowngame.wiki/materials/asphalt/",
+    "colors": [
+      "#5c5957",
+      "#30333b",
+      "#7d7a75"
+    ]
+  },
+  {
+    "slug": "ice",
+    "title": "Ice",
+    "type": "Surface",
+    "description": "Check ice separately when comparing solid surfaces. Its configured bulk density is 917 kg/m³.",
+    "price": null,
+    "density": 917,
+    "source": "https://dirttowngame.wiki/materials/ice/",
+    "colors": [
+      "#cce6f7",
+      "#7399c7",
+      "#f5fcff"
+    ]
+  },
+  {
+    "slug": "snow",
+    "title": "Snow",
+    "type": "Surface",
+    "description": "Check snow’s configured weight and swell separately when planning material quantities.",
+    "price": null,
+    "density": 200,
+    "source": "https://dirttowngame.wiki/materials/snow/",
+    "colors": [
+      "#edf2fa",
+      "#9eadc7",
+      "#fcffff"
+    ]
+  },
+  {
+    "slug": "rock",
+    "title": "Rock",
+    "type": "Mineral",
+    "description": "Use solid rock for crushing work on Valley. Leave space to feed the crusher and collect its gravel.",
+    "price": 50,
+    "density": 2700,
+    "source": "https://dirttowngame.wiki/materials/rock/",
+    "colors": [
+      "#99948c",
+      "#5c5c66",
+      "#c7c2b8"
+    ]
+  },
+  {
+    "slug": "concrete",
+    "title": "Concrete",
+    "type": "Surface",
+    "description": "Check concrete quantities for hard surfaces such as bridge decks and sidewalks in the road tools.",
+    "price": 10,
+    "density": 2400,
+    "source": "https://dirttowngame.wiki/materials/concrete/",
+    "colors": [
+      "#a8a8a3",
+      "#666970",
+      "#d1cfc7"
+    ]
+  },
+  {
+    "slug": "duff",
+    "title": "Duff",
+    "type": "Soil",
+    "description": "Account for this light organic layer when stripping ground before placing a road base.",
+    "price": 10,
+    "density": 1300,
+    "source": "https://dirttowngame.wiki/materials/duff/",
+    "colors": [
+      "#5c402b",
+      "#33211c",
+      "#57422e"
+    ]
+  },
+  {
+    "slug": "topsoil",
+    "title": "Topsoil",
+    "type": "Soil",
+    "description": "Strip topsoil before shaping the roadbed and keep it separate if you plan to dress the verges.",
+    "price": 10,
+    "density": 1300,
+    "source": "https://dirttowngame.wiki/materials/topsoil/",
+    "colors": [
+      "#5c402b",
+      "#33211c",
+      "#57422e"
+    ]
+  },
+  {
+    "slug": "moraine",
+    "title": "Moraine",
+    "type": "Soil",
+    "description": "Check how this mixed ground cuts and screens before planning to reuse it as fill.",
+    "price": 10,
+    "density": 1800,
+    "source": "https://dirttowngame.wiki/materials/moraine/",
+    "colors": [
+      "#73614a",
+      "#423830",
+      "#9e8769"
+    ]
+  },
+  {
+    "slug": "quartz-gravel",
+    "title": "Quartz Gravel",
+    "type": "Aggregate",
+    "description": "Use the loose quartz gravel density when planning a haul. Solid quartz has a separate weight per cubic metre.",
+    "price": 550,
+    "density": 3000,
+    "source": "https://dirttowngame.wiki/materials/quartz-gravel/",
+    "colors": [
+      "#e0e0e0",
+      "#9499ad",
+      "#fafafa"
+    ]
+  }
+]

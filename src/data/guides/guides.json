@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "flower-hill-demo",
+    "title": "Dirt Town Demo Walkthrough: Find the Truck, Jump the River and Move the Boulder",
+    "description": "Follow the Flower Hill Demo from the first sand delivery to the hidden pickup, river jump and hilltop boulder.",
+    "date": "2026-12-09",
+    "source": "https://store.steampowered.com/app/5471710/Dirt_Town_Demo/",
+    "related": [
+      "/interactive-map#flower-hill",
+      "/missions#sand-haul-and-more",
+      "/updates#december-8-demo-update",
+      "/guides/complete-beginners-guide"
+    ],
+    "sections": [
+      [
+        "Install the Dirt Town Demo on Steam",
+        "Open the Steam Demo page and select Install Demo. The Flower Hill trial runs separately from the paid Early Access game and is listed as single-player. If a save predates the December 8 physics update, start a new one. Open the job sheet as soon as you spawn to check which objectives remain."
+      ],
+      [
+        "Build an access road and haul sand",
+        "Take the dozer along the route to the sand deposit before sending a loaded truck through. Cut down sharp crests, fill short dips and leave a turnaround at the pile. Test the route empty and note where the tyres lose grip.\n\nWith the wheel loader, enter the pile squarely with the bucket low and curl as it fills. Back clear before lifting, then tip into the centre of the hauler bed. Deliver the sand to the marked gravel pad and lower the empty bed before driving away. Use the Demo job sheet to confirm the delivery requirement."
+      ],
+      [
+        "Where is the truck in the Dirt Town Demo?",
+        "The hidden pickup is on Flower Hill’s wooded ridge. Follow the higher ground and check behind the trees when the main route bends away. If you can see the ridge from the sand road, stop and scout on foot before trying to drive the loader through it.\n\nIf you use the Flower Hill map here, the Early Access pickup is near X 6.1, Z −93.8. Treat that pin as a rough heading for the Demo and confirm the truck in your own job tracker. Approach the driver’s side and follow the displayed entry binding."
+      ],
+      [
+        "How to jump the river with the truck",
+        "Scout both banks before building. Use the dozer to shape a gradual, straight approach and a short takeoff lip where the pickup has room to accelerate. Flatten the landing and make sure it runs away from the water.\n\nLine up before accelerating and keep steering inputs small at takeoff. If you come up short, change the run-up or ramp first. If you reach the other side and the objective stays open, check that you crossed the marked section in the pickup and look at the task tracker before trying again."
+      ],
+      [
+        "How to get the boulder up the hill",
+        "Locate the objective boulder and clear a continuous approach to the hill. Make the path wide enough to correct the rock’s line and smooth the sharpest slope breaks. Use a dozer blade or loader bucket low against the rock to push in short bursts. Reposition when it moves sideways to keep it from rolling back down the slope.\n\nEase the intact boulder into the marked hill zone and check the objective. If it repeatedly slips, reshape the route and add a small shelf to catch it between pushes."
+      ],
+      [
+        "Check completed jobs and move to Valley",
+        "Check that the job sheet has counted all four objectives before leaving the site. Flower Hill is also in Early Access, with a separate set of rewards. If you move on to Valley, scout the haul route with the pickup before attempting the excavator rescue."
+      ]
+    ]
+  },
+  {
+    "slug": "complete-beginners-guide",
+    "title": "Dirt Town Early Access Guide: Steam, Controls, Co-op and Mods",
+    "description": "Set up your controls, tackle the Valley excavator rescue, sell your first ore load and invite friends in Steam Early Access.",
+    "date": "2026-12-09",
+    "source": "https://store.steampowered.com/app/5275590/Dirt_Town/",
+    "related": [
+      "/guides/flower-hill-demo",
+      "/interactive-map#valley",
+      "/missions#rescue-the-excavator",
+      "/tools/excavator-trainer#control-settings",
+      "/tools/profit-calculator",
+      "/wiki/attachments"
+    ],
+    "sections": [
+      [
+        "Install Early Access and check system requirements",
+        "The paid Dirt Town Early Access game has its own Steam listing, separate from the free Demo. Check the price in your Steam region and compare your hardware with the Windows or Apple silicon system requirements. Install from your Steam library. For a quick equipment trial, start with the separate Flower Hill Demo."
+      ],
+      [
+        "Pick your first site and read the job sheet",
+        "Use Flower Hill to practise loading and shaping a road before starting Valley. On Valley, locate the pickup, Forward Station, processing area and load-out on the in-game paper map. Open the site job sheet before moving equipment so you can see the destinations and quantities for active tasks.\n\nScout both ends of a haul with the pickup. Plan turnaround spaces and decide where to park the loading machine so the hauler can leave with its bed down."
+      ],
+      [
+        "How to get in a vehicle and set up a controller",
+        "Walk to the driver’s side and use the entry action. The extracted Early Access defaults are F on keyboard and X on gamepad. Use the action shown in your current build if you’ve rebound it. Open Controls and review All Machines for shared actions, then check the excavator, dozer or wheel loader group for hydraulic and grading inputs. Keep driving, steering, camera and tool motion on distinct inputs where possible.\n\nIf the camera or a machine moves when you release a stick, start with the default bindings and raise the dead zone just enough to stop the drift. Adjust one axis at a time. Test slow driving and gentle boom motion on flat ground before using the controls around water or slopes."
+      ],
+      [
+        "Rescue the excavator on Valley",
+        "The rescue job sends you to a partly submerged excavator. Read the mission objective and scout both possible approaches before bringing in crawler dozers. Build or grade a firm approach so recovery equipment has traction and room to reverse.\n\nUse the chain connections supported by your build. Pull in short, controlled moves toward dry ground and check that the excavator clears the marked rescue zone. If a dozer starts sinking or slides sideways, stop and reposition on firmer terrain."
+      ],
+      [
+        "Make money with ore deliveries",
+        "Deliver Valley ore to the tracked feeder at the load-out. Check the Ore mission’s progress for the central ironstone, northeast ironstone and azurite deposits separately. Each deposit had a 50-tonne target at launch. For a budget, start with the base rates of 600 per tonne for azurite and 200 for ironstone. Quartz sells for 550 per tonne and has its own job.\n\nTime a whole cycle from loading to unloading and returning. Compare the value per trip with travel time before choosing a deposit. Keep ore output and purchase targets separate so you can judge whether a screener or roller will solve a problem you actually have."
+      ],
+      [
+        "Shape a road that a loaded hauler can use",
+        "Grade the base before adding the surface. Give the hauler extra room on bends and lengthen steep approaches where the terrain allows. Test a lightly loaded run first, checking for wheelspin and places where the truck scrapes. Fix the worst spots before hauling enough material to surface the full route.\n\nUse the crusher and screener for the material fractions each job asks for. Practise dumping on a level area. Keep stockpiles clear of the lane and leave access at both ends.\n\nFor a route you can measure, record the height at each grade stake. The road planner flags grades above the game’s 8% road setting and can estimate how much loose gravel you will move. Test traction with your own vehicle and load."
+      ],
+      [
+        "Play Dirt Town multiplayer and browse mods",
+        "Use the Early Access edition for online co-op. Have the host load or create a site in multiplayer and invite the other players through Steam. Use the same game build and agree who will operate the loader, hauler or dozer before working in a small area. If an invite fails, confirm everyone is using the full game and that Steam is online.\n\nTo add a player-made site, open the Steam Workshop, read the listing for edition and version requirements, and subscribe to the site you want. Open the in-game site register to find a subscribed site. Back up an existing worksite before using it to test a new add-on."
+      ]
+    ]
+  }
+]

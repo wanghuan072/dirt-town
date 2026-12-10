@@ -1,0 +1,337 @@
+.page{padding:24px 0 52px;display:grid;grid-template-columns:minmax(0,1fr);gap:20px;min-height:67vh;max-width:1220px}
+.crumbs{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:.84rem;font-weight:800;color:var(--muted)}
+.crumbs>span,.sectionLink{display:inline-flex;align-items:center;gap:6px}
+.crumbs a:hover,.sectionLink:hover{text-decoration:underline}
+.crumbs [aria-current]{color:var(--green-dark)}
+.banner,.sheet,.card,.filters,.source,.contents,.prose,.notice{border:1px solid var(--line);border-radius:18px;background:var(--surface);box-shadow:var(--shadow)}
+.banner{position:relative;isolation:isolate;display:grid;align-items:center;min-height:245px;overflow:hidden;background:#2d492a;color:#fff7e7;border-color:#334d2b}
+.banner>div{position:relative;z-index:1;padding:clamp(22px,4.1vw,55px);width:min(100%,760px)}
+.banner[data-catalog=true]{min-height:0}
+.banner[data-catalog=true]>div{padding:clamp(18px,2.6vw,32px)}
+.banner[data-catalog=true] h1{font-size:clamp(1.85rem,4vw,3.1rem)}
+.banner[data-workshop]{background-color:#183a2e;background-image:linear-gradient(90deg,#183a2e 12%,#183a2e15),linear-gradient(#a7ba9a24 1px,transparent 1px),linear-gradient(90deg,#a7ba9a24 1px,transparent 1px);background-size:auto,28px 28px,28px 28px}
+.banner[data-workshop]>div{width:100%;padding:clamp(21px,3.2vw,38px)}
+.banner h1{font-size:clamp(2.1rem,5vw,4.15rem);font-weight:950;letter-spacing:-.055em}
+.banner p{max-width:53ch;margin-top:11px;font-size:clamp(1rem,1.5vw,1.15rem)}
+.banner small{display:block;margin-top:12px;color:#f1e6ce}
+.banner>span{position:absolute;inset:0 0 0 35%;height:100%}
+.banner>span::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#2d492a 0%,#2d492acc 22%,#2d492a10 75%)}
+.banner>span>span{z-index:1}
+.sectionLink{font-weight:850;font-size:.83rem;margin-bottom:12px;color:#ffe3a0}
+.sheet,.notice,.source,.contents,.prose{padding:clamp(15px,2.5vw,28px)}
+.sheet h2,.notice h2,.source h2{margin-bottom:8px;font-size:clamp(1.15rem,2.1vw,1.6rem)}
+.sheet p+p{margin-top:10px}
+.configSection{margin-top:8px;border:1px solid var(--line);border-radius:8px;background:#fff9ec;padding:8px 12px}
+.configSection summary{font-weight:800;cursor:pointer;color:var(--green-dark)}
+.configSection p{margin:8px 0}
+.sheet a:not(.button),.source a,.notice a,.contents a{color:var(--green-dark);text-decoration:underline;text-underline-offset:3px}
+.sheet ul,.sheet ol{padding-left:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:14px}
+.catalogGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr));gap:16px;align-items:stretch}
+.catalogCard{display:grid;grid-template-rows:auto 1fr;min-width:0;overflow:hidden;background:#fff9ec;border:1px solid #d9caaa;border-radius:14px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
+.catalogCard:hover{transform:translateY(-2px);border-color:#758e60}
+.catalogCard:focus-visible{outline:2px solid #2c6437;outline-offset:3px}
+.catalogBody{display:flex;flex-direction:column;gap:8px;padding:14px}
+.catalogBody h2{font-size:clamp(1.15rem,2vw,1.47rem);line-height:1.12;letter-spacing:-.03em}
+.catalogBody p{font-size:.9rem;line-height:1.45;color:var(--muted);margin-bottom:4px}
+.cardMeta{display:flex;gap:5px;flex-wrap:wrap;font-weight:800;font-size:.72rem;color:#2f5031}
+.cardMeta>span{padding:2px 7px;background:#e8edd5;border-radius:4px}
+.cardStats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 12px;margin:auto 0 0;padding:10px 12px;border:1px solid #dce2c9;background:#edf1df;border-radius:9px}
+.cardStats dt{font-size:.72rem;color:#4c5b3e;font-weight:800}
+.cardStats dd{font-size:.92rem;font-weight:900;margin:2px 0 0;overflow-wrap:anywhere}
+.cardFoot{display:flex;align-items:center;justify-content:space-between;gap:6px;color:#556349;font-size:.76rem;padding-top:3px}
+.cardFoot strong{color:#24522b;margin-left:auto;text-align:right;flex-shrink:0}
+.card{min-width:0;overflow:hidden;display:flex;flex-direction:column;transition:border-color .15s,box-shadow .15s}
+.card:hover{border-color:#85985d;box-shadow:0 6px 16px #66441226}
+.card>span{height:clamp(120px,12vw,175px)}
+.mapPicker{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.mapPicker a{display:inline-flex;padding:7px 14px;border:1px solid #b8c6a5;border-radius:8px;background:#edf1df;font-weight:800;scroll-margin-top:16px}
+.mapPicker a[aria-current]{background:#294735;color:#fff9e8}
+.mapDimensions{color:var(--muted);margin-bottom:10px}
+.mapScenery img{object-fit:cover;object-position:center}
+.card>div{padding:16px;flex:1;display:flex;flex-direction:column;gap:8px}
+.card h2,.card h3{font-size:1.18rem}
+.card p{color:var(--muted)}
+.read{display:flex;align-items:center;gap:7px;color:var(--green-dark);font-weight:900;margin-top:auto;padding-top:5px;text-decoration:none}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(155px,100%),1fr));gap:9px;margin:14px 0 0}
+.stats>div{padding:12px;border:1px solid #dce2bd;border-radius:11px;background:#eef0db}
+.stats dt{font-size:.8rem;font-weight:900;color:var(--green-dark)}
+.stats dd{margin:4px 0 0;font-weight:850}
+.swatchHeading{margin-top:18px;font-size:1rem}
+.sheet .swatches{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 0 0;padding:0;max-width:430px}
+.swatches>li{display:grid;gap:4px;overflow:hidden;border:1px solid var(--line);border-radius:9px;background:#fffdf7;padding-bottom:7px;text-align:center;font-size:.83rem}
+.swatches>li>span{height:30px}
+.sheet .paintPalette{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(66px,1fr));gap:8px;margin:12px 0;padding:0}
+.paintPalette>li{display:grid;overflow:hidden;gap:4px;padding-bottom:5px;text-align:center;border:1px solid var(--line);border-radius:8px;font-size:.75rem}
+.paintPalette>li>span{height:28px}
+.links,.filters{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin:10px 0}
+.links a,.source a{display:inline-flex;align-items:center;gap:6px}
+.filters{padding:16px;align-items:end;margin:0}
+.filters label{flex:1 1 135px;min-width:0;display:grid;gap:5px;font-size:.86rem;font-weight:850}
+.filters input,.filters select{width:100%;border:1px solid #cabc9e;border-radius:9px;background:#fffdf7;padding:8px 10px}
+.count{font-weight:850;margin:13px 0 10px;color:var(--muted)}
+.button{display:inline-flex;padding:8px 13px;border-radius:9px;border:1px solid #d8a641;background:var(--primary);font-weight:900;cursor:pointer}
+.button:hover{background:var(--primary-hover)}
+.article{display:grid;gap:17px;align-items:start}
+.article[data-index=true]{grid-template-columns:minmax(205px,1fr) minmax(0,3.4fr)}
+.contents{position:sticky;top:16px;background:#e9edd2}
+.contents h2{display:flex;align-items:center;gap:8px;font-size:1.03rem}
+.contents ol{margin:12px 0 0;padding-left:21px;font-weight:750}
+.contents li+li{margin-top:8px}
+.prose section{scroll-margin-top:18px}
+.prose section+section{border-top:1px solid var(--line);padding-top:20px;margin-top:20px}
+.prose h2{font-size:clamp(1.2rem,2.1vw,1.6rem);margin-bottom:8px}
+.prose p{max-width:76ch;color:#4c4136;line-height:1.65}
+.notice{display:flex;gap:12px;background:#fff0d0;border-color:#dbb674}
+.notice>svg{flex:none;color:#8b5314}
+.source{background:#edf0db}
+.source p{margin-top:6px;color:var(--muted)}
+.table{max-width:100%;overflow:auto;margin-top:12px}
+.table table{width:100%;min-width:430px;border-collapse:collapse;text-align:left}
+.table th,.table td{padding:8px 10px;border-bottom:1px solid var(--line)}
+.table thead{background:#ebefd8}
+.steps li{padding:5px 0}
+.steps li::marker{color:var(--green);font-weight:950}
+@media(max-width:768px){
+  .page{gap:14px;padding-top:16px}
+  .banner{min-height:210px}
+  .banner>span{left:22%}
+  .banner>span::after{background:linear-gradient(90deg,#2d492a 0%,#2d492add 42%,#2d492a88 100%)}
+  .article[data-index=true]{grid-template-columns:1fr}
+  .contents{position:static}
+  .filters label{flex-basis:120px}
+}
+.guideGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.guideGrid .card{border-radius:18px}
+.guideGrid .card>div:last-child{padding:clamp(16px,2.5vw,30px)}
+.guideGrid .card h2{font-size:clamp(1.35rem,2.4vw,2rem);line-height:1.15}
+.page[data-page="/wiki"] .banner,.page[data-page="/wiki/achievements"] .banner,.page[data-page="/guides"] .banner{background:radial-gradient(ellipse at 85% 110%,#576d45,transparent 65%),#203d2a}
+.editorialList{display:grid;gap:16px}
+.jumpLinks{display:flex;flex-wrap:wrap;gap:8px}
+.jumpLinks a{padding:8px 13px;border:1px solid #c3ccaa;border-radius:7px;background:#e9efd9;font-size:.88rem;font-weight:800;color:#284735}
+.missionStory{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.15fr);gap:clamp(14px,2.5vw,30px);padding:clamp(14px,2vw,24px);border:1px solid var(--line);border-radius:18px;background:#fff9eb;box-shadow:var(--shadow);scroll-margin-top:90px}
+.missionStory figure,.guidePhoto{margin:0;min-width:0}
+.storyPhoto{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:#d9d5b8}
+.storyPhoto img{object-fit:cover}
+.missionStory figcaption,.guidePhoto figcaption{margin-top:7px;color:#575446;font-size:.82rem}
+.storyCopy{min-width:0}
+.storyCopy h2{font-size:clamp(1.45rem,3vw,2.3rem);margin-block:5px;letter-spacing:-.035em}
+.storyCopy>p{color:#51493d}
+.eyebrow{display:inline-flex;align-items:center;gap:6px;color:#345844;font-size:.82rem;font-weight:850}
+.payout{display:inline-block;background:#f8e5ad;border-radius:6px;padding:4px 8px;font-weight:800;margin-block:7px}
+.objectiveList{list-style:none;margin:9px 0;padding:0;display:grid;gap:4px}
+.objectiveList li{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;background:#edf0df;border-radius:6px;padding:6px 9px}
+.objectiveList li span{font-size:.88rem;color:#4d5e47}
+.storyCopy summary{font-weight:800;cursor:pointer}
+.timeline{display:grid;gap:18px;list-style:none;margin:0;padding:0 0 0 clamp(28px,5vw,64px);position:relative;max-width:960px}
+.timeline::before{content:"";position:absolute;left:12px;top:20px;bottom:24px;width:2px;background:#91a57c}
+.timeline>li{position:relative;scroll-margin-top:90px}
+.timeline>li::before{content:"";position:absolute;left:calc(7px - clamp(28px,5vw,64px));top:24px;width:12px;height:12px;border:2px solid #3b6142;background:#eab959;border-radius:50%;box-shadow:0 0 0 4px #f6edd8}
+.timelineMeta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;color:#375743;font-weight:850}
+.timelineMeta span{font-size:.78rem;background:#e9efd7;padding:3px 8px;border-radius:5px}
+.badgeGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.badgeCard{display:flex;align-items:center;gap:13px;border-radius:14px;padding:14px;background:#fff9eb;border:1px solid var(--line)}
+.badgeCard h2{font-size:1.06rem;line-height:1.2}
+.badgeCard p{color:#544c3f;font-size:.89rem;margin:4px 0 0}
+.badgeIcon{display:grid;place-items:center;flex:none;width:64px;height:64px;overflow:hidden;border-radius:9px;background:#314e35;color:#ffe6aa}
+.badgeIcon img{display:block}
+.guidePhoto{margin-top:14px}
+.guideGrid .guidePhoto{margin:0}
+.guideGrid .storyPhoto{border-radius:0}
+.prose p+p{margin-top:10px}
+@media(max-width:768px){.guideGrid,.missionStory{grid-template-columns:1fr}.prose{padding:16px}}
+.page [id]{scroll-margin-top:90px}
+
+.wikiGrid {
+  display: grid;
+  gap: 10px;
+}
+
+.wikiGrid .card {
+  display: grid;
+  grid-template-columns: clamp(92px, 13vw, 148px) minmax(0, 1fr);
+  gap: clamp(12px, 2vw, 24px);
+  align-items: center;
+  padding: clamp(10px, 1.4vw, 16px);
+  border-radius: 12px;
+  background: #fffaf0;
+  box-shadow: none;
+}
+
+.wikiGrid .card:hover {
+  background: #fffcf4;
+  box-shadow: 0 4px 12px #5c452014;
+}
+
+.wikiGrid .card > .wikiCardPreview {
+  display: block;
+  padding: 0;
+  aspect-ratio: 4 / 3;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.wikiGrid .wikiCardPreview > div {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  gap: clamp(2px, .65vw, 9px);
+}
+
+.wikiGrid .wikiCardPreview img[width="64"] {
+  width: 26%;
+  border-radius: 5px;
+}
+
+.wikiGrid .wikiCardPreview img[width="64"]:nth-child(2) {
+  transform: none;
+}
+
+.wikiGrid .card > div:last-child {
+  gap: 4px;
+  padding: 0;
+}
+
+.wikiGrid .card h2 {
+  color: #233e2c;
+  font-size: clamp(1.12rem, 2.3vw, 1.65rem);
+  line-height: 1.15;
+}
+
+.wikiGrid .card h2 > span {
+  display: none;
+}
+
+.wikiGrid .card p {
+  font-size: .93rem;
+  line-height: 1.4;
+}
+
+.wikiGrid .read {
+  margin-top: 0;
+  padding-top: 2px;
+  font-size: .86rem;
+}
+
+.page[data-page="/wiki"] .banner {
+  min-height: 0;
+}
+
+.page[data-page="/wiki"] .banner > div {
+  padding: clamp(18px, 3vw, 34px);
+}
+
+.page[data-page="/wiki"] .banner h1 {
+  font-size: clamp(1.9rem, 4vw, 3.1rem);
+}
+
+.page[data-page="/wiki"] .banner p {
+  margin-top: 6px;
+}
+
+:is([data-page="/wiki/attachments"], [data-page="/wiki/materials"]) .catalogGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+:is([data-page="/wiki/attachments"], [data-page="/wiki/materials"]) .catalogCard {
+  grid-template-columns: clamp(88px, 9vw, 122px) minmax(0, 1fr);
+  grid-template-rows: 1fr;
+  gap: clamp(10px, 1.3vw, 17px);
+  align-items: start;
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: none;
+}
+
+:is([data-page="/wiki/attachments"], [data-page="/wiki/materials"]) .catalogCard > div:first-child {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border: 1px solid #daceae;
+  border-radius: 7px;
+}
+
+:is(.wikiCardPreview, [data-page="/wiki/attachments"] .catalogCard, [data-page="/wiki/materials"] .catalogCard) > div:first-child > span {
+  left: 3px;
+  bottom: 3px;
+  padding: 2px 4px;
+  font-size: .59rem;
+  line-height: 1.2;
+}
+
+:is([data-page="/wiki/attachments"], [data-page="/wiki/materials"]) .catalogBody {
+  gap: 5px;
+  padding: 0;
+}
+
+:is([data-page="/wiki/attachments"], [data-page="/wiki/materials"]) .catalogBody h2 {
+  font-size: clamp(1rem, 1.8vw, 1.22rem);
+  color: #233e2c;
+}
+
+:is([data-page="/wiki/attachments"], [data-page="/wiki/materials"]) .catalogBody p {
+  margin: 0;
+}
+
+:is([data-page="/wiki/attachments"], [data-page="/wiki/materials"]) .cardStats {
+  grid-template-columns: repeat(auto-fit, minmax(min(88px, 100%), 1fr));
+  gap: 5px 10px;
+  padding: 5px 0;
+  background: transparent;
+  border: 0;
+  border-top: 1px solid #e3dac5;
+  border-radius: 0;
+}
+
+:is([data-page="/wiki/attachments"], [data-page="/wiki/materials"]) .cardFoot {
+  flex-wrap: wrap;
+  justify-content: start;
+  gap: 3px 8px;
+  padding-top: 0;
+}
+
+:is([data-page="/wiki/attachments"], [data-page="/wiki/materials"]) .cardFoot strong {
+  margin-left: 0;
+}
+
+@media (max-width:768px) {
+  :is([data-page="/wiki/attachments"], [data-page="/wiki/materials"]) .catalogGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.page[data-page="/wiki"] {
+  max-width: 980px;
+  gap: 15px;
+}
+
+:is([data-page="/wiki/attachments"], [data-page="/wiki/materials"]) .banner > div {
+  padding: clamp(16px, 2vw, 24px);
+}
+
+:is([data-page="/wiki/attachments"], [data-page="/wiki/materials"]) .banner p {
+  margin-top: 5px;
+}
+
+:is([data-page="/wiki/attachments"], [data-page="/wiki/materials"]) .filters {
+  padding: 11px;
+  gap: 7px 12px;
+}
+
+:is([data-page="/wiki/attachments"], [data-page="/wiki/materials"]) .filters label {
+  gap: 3px;
+}
+
+:is([data-page="/wiki/attachments"], [data-page="/wiki/materials"]) .filters :is(input, select) {
+  padding-block: 5px;
+  min-height: 34px;
+}
+
+.contextTool{border:1px solid #c8d3b8;border-radius:10px;background:#edf1df;margin:12px 0;scroll-margin-top:90px}
+.contextTool summary{padding:11px 14px;color:#284c37;font-weight:850;cursor:pointer}
+.contextTool[open]>section{margin:0 8px 8px}
+.contextTool:target{outline:2px solid #6d8a62;outline-offset:2px}
+
+.page:is([data-page="/tools/excavator-trainer"],[data-page="/tools/wheel-loader-trainer"],[data-page="/tools/paint-customizer"]) .banner > div {padding:clamp(13px,2vw,19px) clamp(16px,3vw,28px)}
+.page:is([data-page="/tools/excavator-trainer"],[data-page="/tools/wheel-loader-trainer"],[data-page="/tools/paint-customizer"]) .banner h1 {font-size:clamp(1.75rem,3.4vw,2.45rem)}
+.page:is([data-page="/tools/excavator-trainer"],[data-page="/tools/wheel-loader-trainer"],[data-page="/tools/paint-customizer"]) .banner p {max-width:70ch;margin-top:4px}
+.page:is([data-page="/tools/excavator-trainer"],[data-page="/tools/wheel-loader-trainer"],[data-page="/tools/paint-customizer"]) .banner :is(.sectionLink,small) {display:none}

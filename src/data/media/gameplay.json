@@ -1,0 +1,512 @@
+{
+  "records": {
+    "launch": {
+      "title": "Early Access launch trailer",
+      "author": "Dirt Town / Skyturns",
+      "edition": "Early Access launch trailer · exact capture build undisclosed",
+      "date": "2026-12-04",
+      "url": "https://www.youtube.com/watch?v=OI_NFacAqUk",
+      "videoId": "OI_NFacAqUk",
+      "kind": "video"
+    },
+    "tour": {
+      "title": "Day-one vehicle and site tour",
+      "author": "TeleMenace",
+      "edition": "Early Access day one · build ID undisclosed",
+      "date": "2026-12-04",
+      "url": "https://www.youtube.com/watch?v=X-wlPQNcG0M",
+      "videoId": "X-wlPQNcG0M",
+      "kind": "video"
+    },
+    "demo": {
+      "title": "Flower Hill boulder and river jump",
+      "author": "Kerbo",
+      "edition": "Steam Demo · app 5471710 · capture build undisclosed",
+      "date": "2026-11-21",
+      "url": "https://www.youtube.com/watch?v=caj0g41XSzY",
+      "videoId": "caj0g41XSzY",
+      "kind": "video"
+    },
+    "flowerHillCab": {
+      "kind": "screenshot",
+      "edition": "Flower Hill pre-release gameplay · exact build undisclosed",
+      "url": "https://www.indiedb.com/games/dirt-town/images/image-12",
+      "embed": {
+        "src": "https://media.indiedb.com/images/games/1/95/94968/ss_e5dbd8b7651ea4a0e142056cdb024cf55.jpg",
+        "width": 1728,
+        "height": 1080,
+        "alt": "Dirt Town crawler dozer cockpit at Flower Hill with the Sand haul and more job sheet open"
+      },
+      "author": "feillyne / IndieDB",
+      "title": "Crawler dozer cab and Sand haul & more job sheet",
+      "date": "2026-11-20"
+    },
+    "cabExcavator": {
+      "embed": {
+        "alt": "Yellow tracked excavator tipping pale material into a haul truck",
+        "height": 1080,
+        "width": 1721,
+        "src": "https://media.indiedb.com/images/games/1/95/94968/ss_ef2e9724f8b460e1f0ef6f116a82d4783.jpg"
+      },
+      "author": "IndieDB Dirt Town gallery",
+      "date": "2026-11-20",
+      "url": "https://www.indiedb.com/games/dirt-town/images/image-3",
+      "kind": "screenshot",
+      "edition": "Pre-release gameplay · exact build undisclosed",
+      "title": "Excavator loading a hauler"
+    },
+    "wheelLoaderStill": {
+      "embed": {
+        "alt": "Wheel loader raising its bucket over a yellow articulated hauler",
+        "height": 1080,
+        "width": 1920,
+        "src": "https://media.indiedb.com/images/games/1/95/94968/ss_0be1c647c28e118fd37a7f13ad9320ae2.jpg"
+      },
+      "author": "IndieDB Dirt Town gallery",
+      "date": "2026-11-20",
+      "url": "https://www.indiedb.com/games/dirt-town/images/image-9",
+      "kind": "screenshot",
+      "edition": "Pre-release gameplay · exact loader variant undisclosed · exact build undisclosed",
+      "title": "Wheel loader loading beside a gravel pile"
+    },
+    "haulerStill": {
+      "embed": {
+        "alt": "Yellow articulated hauler with a loaded gravel bed on a forest track",
+        "height": 1080,
+        "width": 1721,
+        "src": "https://media.indiedb.com/images/games/1/95/94968/ss_8840738c47ec1c35dcbf36493e1fff678.jpg"
+      },
+      "author": "IndieDB Dirt Town gallery",
+      "date": "2026-11-20",
+      "url": "https://www.indiedb.com/games/dirt-town/images/image-7",
+      "kind": "screenshot",
+      "edition": "Pre-release gameplay · exact build undisclosed",
+      "title": "Articulated hauler carrying gravel through woodland"
+    },
+    "pickupStill": {
+      "embed": {
+        "alt": "Red pickup truck driving through pale grass beside a wooded edge",
+        "height": 1080,
+        "width": 1721,
+        "src": "https://media.indiedb.com/images/games/1/95/94968/ss_5703098285dec211a80df58de78bc66f3.jpg"
+      },
+      "author": "IndieDB Dirt Town gallery",
+      "date": "2026-11-20",
+      "url": "https://www.indiedb.com/games/dirt-town/images/image-5",
+      "kind": "screenshot",
+      "edition": "Pre-release gameplay · exact build undisclosed",
+      "title": "Red pickup crossing a grassy clearing"
+    },
+    "flowerHillRiver": {
+      "embed": {
+        "alt": "River bend with a gravel approach, crawler dozer, and hauler in the Flower Hill task area",
+        "height": 1080,
+        "width": 1920,
+        "src": "https://media.indiedb.com/images/games/1/95/94968/ss_5ecaf9384d3b6ec0351890573cc0fd360.jpg"
+      },
+      "author": "IndieDB Dirt Town gallery",
+      "date": "2026-11-20",
+      "url": "https://www.indiedb.com/games/dirt-town/images/image-4",
+      "kind": "screenshot",
+      "edition": "Flower Hill pre-release gameplay · exact build undisclosed",
+      "title": "Flower Hill river and gravel approach"
+    },
+    "flowerHillTask": {
+      "embed": {
+        "alt": "Crawler dozer overlooking a wooded worksite with the Sand haul and more objective panel on screen",
+        "height": 1080,
+        "width": 1920,
+        "src": "https://media.indiedb.com/images/games/1/95/94968/ss_cc93fa2c680f5ebec5bd95dba3cc79468.jpg"
+      },
+      "author": "IndieDB Dirt Town gallery",
+      "date": "2026-11-20",
+      "url": "https://www.indiedb.com/games/dirt-town/images/image-10",
+      "kind": "screenshot",
+      "edition": "Flower Hill pre-release gameplay · exact build undisclosed",
+      "title": "Sand haul & more objective panel overlooking the worksite"
+    },
+    "wiki-machine-excavator": {
+      "title": "Excavator model image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/machines/excavator/",
+      "imageUrl": "https://dirttowngame.wiki/media/machines/excavator.webp",
+      "kind": "reference"
+    },
+    "wiki-machine-crawler-dozer": {
+      "title": "Crawler Dozer model image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/machines/crawler-dozer/",
+      "imageUrl": "https://dirttowngame.wiki/media/machines/crawler-dozer.webp",
+      "kind": "reference"
+    },
+    "wiki-machine-large-wheel-loader": {
+      "title": "Large Wheel Loader model image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/machines/large-wheel-loader/",
+      "imageUrl": "https://dirttowngame.wiki/media/machines/large-wheel-loader.webp",
+      "kind": "reference"
+    },
+    "wiki-machine-articulated-hauler": {
+      "title": "Articulated Hauler model image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/machines/articulated-hauler/",
+      "imageUrl": "https://dirttowngame.wiki/media/machines/articulated-hauler.webp",
+      "kind": "reference"
+    },
+    "wiki-machine-single-drum-roller": {
+      "title": "Single Drum Roller model image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/machines/single-drum-roller/",
+      "imageUrl": "https://dirttowngame.wiki/media/machines/single-drum-roller.webp",
+      "kind": "reference"
+    },
+    "wiki-machine-pickup-truck": {
+      "title": "Pickup Truck model image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/machines/pickup/",
+      "imageUrl": "https://dirttowngame.wiki/media/machines/pickup.webp",
+      "kind": "reference"
+    },
+    "wiki-machine-hooklift-truck": {
+      "title": "Hooklift Truck model image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/machines/hooklift-truck/",
+      "imageUrl": "https://dirttowngame.wiki/media/machines/hooklift-truck.webp",
+      "kind": "reference"
+    },
+    "wiki-machine-dirt-bike": {
+      "title": "Dirt Bike model image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/machines/dirt-bike/",
+      "imageUrl": "https://dirttowngame.wiki/media/machines/dirt-bike.webp",
+      "kind": "reference"
+    },
+    "wiki-machine-track-feeder": {
+      "title": "Track Feeder model image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/machines/track-feeder/",
+      "imageUrl": "https://dirttowngame.wiki/media/machines/track-feeder.webp",
+      "kind": "reference"
+    },
+    "wiki-machine-wheeled-crusher": {
+      "title": "Wheeled Crusher model image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/machines/wheeled-crusher/",
+      "imageUrl": "https://dirttowngame.wiki/media/machines/wheeled-crusher.webp",
+      "kind": "reference"
+    },
+    "wiki-machine-screener": {
+      "title": "Screener model image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/machines/screener/",
+      "imageUrl": "https://dirttowngame.wiki/media/machines/screener.webp",
+      "kind": "reference"
+    },
+    "wiki-machine-forward-station": {
+      "title": "Forward Station model image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/machines/forward-station/",
+      "imageUrl": "https://dirttowngame.wiki/media/machines/forward-station.webp",
+      "kind": "reference"
+    },
+    "wiki-machine-wheel-loader": {
+      "title": "Wheel Loader model image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/machines/wheel-loader/",
+      "imageUrl": "https://dirttowngame.wiki/media/machines/wheel-loader.webp",
+      "kind": "reference"
+    },
+    "wiki-attachment-breaker": {
+      "title": "Breaker reference image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/attachments/breaker/",
+      "imageUrl": "https://dirttowngame.wiki/media/attachments/breaker.webp",
+      "kind": "reference"
+    },
+    "wiki-attachment-rock-claw": {
+      "title": "Rock Claw reference image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/attachments/rock-claw/",
+      "imageUrl": "https://dirttowngame.wiki/media/attachments/rock-claw.webp",
+      "kind": "reference"
+    },
+    "wiki-attachment-tiltrotator": {
+      "title": "Tiltrotator reference image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/attachments/tiltrotator/",
+      "imageUrl": "https://dirttowngame.wiki/media/attachments/tiltrotator.webp",
+      "kind": "reference"
+    },
+    "wiki-attachment-rock-bucket": {
+      "title": "Rock Bucket reference image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/attachments/rock-bucket/",
+      "imageUrl": "https://dirttowngame.wiki/media/attachments/rock-bucket.webp",
+      "kind": "reference"
+    },
+    "wiki-attachment-planing-bucket": {
+      "title": "Planing Bucket reference image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/attachments/planing-bucket/",
+      "imageUrl": "https://dirttowngame.wiki/media/attachments/planing-bucket.webp",
+      "kind": "reference"
+    },
+    "wiki-attachment-digging-bucket": {
+      "title": "Digging Bucket reference image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/attachments/digging-bucket/",
+      "imageUrl": "https://dirttowngame.wiki/media/attachments/digging-bucket.webp",
+      "kind": "reference"
+    },
+    "wiki-attachment-loader-planing-bucket": {
+      "title": "Loader Planing Bucket reference image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/attachments/loader-planing-bucket/",
+      "imageUrl": "https://dirttowngame.wiki/media/attachments/loader-planing-bucket.webp",
+      "kind": "reference"
+    },
+    "wiki-attachment-loader-rock-bucket": {
+      "title": "Loader Rock Bucket reference image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/attachments/loader-rock-bucket/",
+      "imageUrl": "https://dirttowngame.wiki/media/attachments/loader-rock-bucket.webp",
+      "kind": "reference"
+    },
+    "wiki-attachment-large-loader-bucket": {
+      "title": "Large Loader Bucket reference image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/attachments/large-loader-bucket/",
+      "imageUrl": "https://dirttowngame.wiki/media/attachments/large-loader-bucket.webp",
+      "kind": "reference"
+    },
+    "wiki-attachment-tipper-body": {
+      "title": "Tipper Body reference image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/attachments/tipper/",
+      "imageUrl": "https://dirttowngame.wiki/media/attachments/tipper.webp",
+      "kind": "reference"
+    },
+    "wiki-attachment-creek-pipe": {
+      "title": "Creek Pipe reference image",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access reference · image capture build undisclosed",
+      "url": "https://dirttowngame.wiki/attachments/creek-pipe/",
+      "imageUrl": "https://dirttowngame.wiki/media/attachments/creek-pipe.webp",
+      "kind": "reference"
+    },
+    "wiki-valley-map": {
+      "title": "Valley interactive map overview",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access launch reference · wiki page capture",
+      "url": "https://dirttowngame.wiki/guides/valley-100-percent/",
+      "imageUrl": "https://dirttowngame.wiki/media/guides/valley-100-percent/fig1.webp",
+      "kind": "reference"
+    },
+    "wiki-valley-fleet": {
+      "title": "Valley fleet and attachment placements",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access launch reference · wiki page capture",
+      "url": "https://dirttowngame.wiki/guides/valley-100-percent/",
+      "imageUrl": "https://dirttowngame.wiki/media/guides/valley-100-percent/fig3.webp",
+      "kind": "reference"
+    },
+    "wiki-flower-hill-fleet": {
+      "title": "Flower Hill starting equipment",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access launch reference · wiki page capture",
+      "url": "https://dirttowngame.wiki/guides/flower-hill-100-percent/",
+      "imageUrl": "https://dirttowngame.wiki/media/guides/flower-hill-100-percent/fig1.webp",
+      "kind": "reference"
+    },
+    "wiki-flower-hill-ground": {
+      "title": "Flower Hill ground layers",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access launch reference · wiki page capture",
+      "url": "https://dirttowngame.wiki/guides/flower-hill-100-percent/",
+      "imageUrl": "https://dirttowngame.wiki/media/guides/flower-hill-100-percent/fig2.webp",
+      "kind": "reference"
+    },
+    "wiki-rescue-hero": {
+      "title": "Excavator recovery scene from the Wiki guide",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access guide artwork · capture build undisclosed",
+      "url": "https://dirttowngame.wiki/guides/valley-excavator-rescue/",
+      "imageUrl": "https://dirttowngame.wiki/media/guides/valley-excavator-rescue/hero-1280.webp",
+      "kind": "reference"
+    },
+    "wiki-rescue-objective": {
+      "title": "Excavator rescue objective and map entry",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access launch reference · wiki page capture",
+      "url": "https://dirttowngame.wiki/guides/valley-excavator-rescue/",
+      "imageUrl": "https://dirttowngame.wiki/media/guides/valley-excavator-rescue/fig1.webp",
+      "kind": "reference"
+    },
+    "wiki-valley-mission-list": {
+      "title": "Valley objectives and payout reference",
+      "author": "Dirt Town Wiki",
+      "edition": "Early Access launch reference · wiki page capture",
+      "url": "https://dirttowngame.wiki/guides/valley-100-percent/",
+      "imageUrl": "https://dirttowngame.wiki/media/guides/valley-100-percent/fig2.webp",
+      "kind": "reference"
+    },
+    "tiltrotatorOfficial": {
+      "title": "Tiltrotator in action",
+      "author": "Dirt Town / Skyturns",
+      "edition": "Developer gameplay preview · exact build undisclosed",
+      "url": "https://www.youtube.com/watch?v=_bppaNNUl8I",
+      "videoId": "_bppaNNUl8I",
+      "kind": "video"
+    },
+    "demoTrailer": {
+      "title": "Official Dirt Town Demo trailer",
+      "author": "Dirt Town / Skyturns",
+      "edition": "November Demo trailer · pre-dates the December 8 Demo update",
+      "date": "2026-11-13",
+      "url": "https://www.youtube.com/watch?v=a1ctX3s-CG4",
+      "videoId": "a1ctX3s-CG4",
+      "kind": "video"
+    }
+  },
+  "views": {
+    "/media": [
+      "launch",
+      "tour",
+      "demo",
+      "flowerHillCab",
+      "cabExcavator",
+      "wheelLoaderStill",
+      "haulerStill",
+      "pickupStill",
+      "flowerHillRiver",
+      "flowerHillTask",
+      "demoTrailer"
+    ],
+    "/machines/excavator": [
+      "wiki-machine-excavator"
+    ],
+    "/machines/crawler-dozer": [
+      "flowerHillCab",
+      "wiki-machine-crawler-dozer"
+    ],
+    "/machines/large-wheel-loader": [
+      "wiki-machine-large-wheel-loader"
+    ],
+    "/machines/articulated-hauler": [
+      "wiki-machine-articulated-hauler"
+    ],
+    "/machines/single-drum-roller": [
+      "wiki-machine-single-drum-roller"
+    ],
+    "/machines/pickup-truck": [
+      "wiki-machine-pickup-truck"
+    ],
+    "/machines/hooklift-truck": [
+      "wiki-machine-hooklift-truck"
+    ],
+    "/machines/dirt-bike": [
+      "wiki-machine-dirt-bike"
+    ],
+    "/machines/track-feeder": [
+      "wiki-machine-track-feeder"
+    ],
+    "/machines/wheeled-crusher": [
+      "wiki-machine-wheeled-crusher"
+    ],
+    "/machines/screener": [
+      "wiki-machine-screener"
+    ],
+    "/machines/forward-station": [
+      "wiki-machine-forward-station"
+    ],
+    "/machines/wheel-loader": [
+      "wiki-machine-wheel-loader"
+    ],
+    "/wiki/attachments/breaker": [
+      "wiki-attachment-breaker"
+    ],
+    "/wiki/attachments/rock-claw": [
+      "wiki-attachment-rock-claw"
+    ],
+    "/wiki/attachments/tiltrotator": [
+      "wiki-attachment-tiltrotator",
+      "tiltrotatorOfficial"
+    ],
+    "/wiki/attachments/rock-bucket": [
+      "wiki-attachment-rock-bucket"
+    ],
+    "/wiki/attachments/planing-bucket": [
+      "wiki-attachment-planing-bucket"
+    ],
+    "/wiki/attachments/digging-bucket": [
+      "wiki-attachment-digging-bucket"
+    ],
+    "/wiki/attachments/loader-planing-bucket": [
+      "wiki-attachment-loader-planing-bucket"
+    ],
+    "/wiki/attachments/loader-rock-bucket": [
+      "wiki-attachment-loader-rock-bucket"
+    ],
+    "/wiki/attachments/large-loader-bucket": [
+      "wiki-attachment-large-loader-bucket"
+    ],
+    "/wiki/attachments/tipper-body": [
+      "wiki-attachment-tipper-body"
+    ],
+    "/wiki/attachments/creek-pipe": [
+      "wiki-attachment-creek-pipe"
+    ],
+    "/maps/valley": [
+      "wiki-valley-map",
+      "wiki-valley-fleet",
+      "wiki-valley-mission-list"
+    ],
+    "/maps/flower-hill": [
+      "wiki-flower-hill-fleet",
+      "wiki-flower-hill-ground"
+    ],
+    "/missions/rescue-the-excavator": [
+      "wiki-rescue-hero",
+      "wiki-rescue-objective"
+    ],
+    "/missions": [
+      "wiki-valley-mission-list"
+    ],
+    "/missions/crusher": [
+      "wiki-machine-wheeled-crusher"
+    ],
+    "/missions/sand-haul-and-more": [
+      "wiki-flower-hill-fleet"
+    ],
+    "/guides/flower-hill-demo": [
+      "demoTrailer",
+      "demo"
+    ],
+    "/updates/early-access-launch": [
+      "launch"
+    ]
+  }
+}

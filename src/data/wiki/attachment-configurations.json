@@ -1,0 +1,194 @@
+[
+  {
+    "slug": "pallet-forks",
+    "title": "Pallet Forks",
+    "type": "Forks",
+    "fit": [
+      "large-wheel-loader",
+      "wheel-loader"
+    ],
+    "machine": "large-wheel-loader",
+    "available": false,
+    "price": null,
+    "site": null,
+    "source": "https://dirttowngame.wiki/attachments/pallet-forks/",
+    "description": "Configured for the Large Wheel Loader and Wheel Loader. Early Access launch availability was unconfirmed."
+  },
+  {
+    "slug": "wheel-loader-bucket",
+    "title": "Wheel Loader Bucket",
+    "type": "Bucket",
+    "fit": [
+      "wheel-loader"
+    ],
+    "machine": "wheel-loader",
+    "available": false,
+    "price": null,
+    "site": null,
+    "source": "https://dirttowngame.wiki/attachments/bucket/",
+    "description": "The standard bucket configured for the smaller Wheel Loader. The loader was outside the launch roster."
+  },
+  {
+    "slug": "flipper-bucket",
+    "title": "Flipper Bucket",
+    "type": "Bucket",
+    "fit": [
+      "large-wheel-loader",
+      "wheel-loader"
+    ],
+    "machine": "large-wheel-loader",
+    "available": false,
+    "price": null,
+    "site": null,
+    "source": "https://dirttowngame.wiki/attachments/flipper-bucket/",
+    "description": "A wide bucket configured for both wheel loaders. Early Access launch availability was unconfirmed."
+  },
+  {
+    "slug": "jib",
+    "title": "Jib",
+    "type": "Lift",
+    "fit": [
+      "large-wheel-loader",
+      "wheel-loader"
+    ],
+    "machine": "large-wheel-loader",
+    "available": false,
+    "price": null,
+    "site": null,
+    "source": "https://dirttowngame.wiki/attachments/loader-jib/",
+    "description": "A lifting jib configured for the Large Wheel Loader and Wheel Loader. Early Access launch availability was unconfirmed."
+  },
+  {
+    "slug": "angle-plow",
+    "title": "Angle Plow",
+    "type": "Plow",
+    "fit": [
+      "large-wheel-loader",
+      "wheel-loader"
+    ],
+    "machine": "large-wheel-loader",
+    "available": false,
+    "price": null,
+    "site": null,
+    "source": "https://dirttowngame.wiki/attachments/plow/",
+    "description": "An angled blade configured for both wheel loaders. Early Access launch availability was unconfirmed."
+  },
+  {
+    "slug": "truck-plow",
+    "title": "Truck Plow",
+    "type": "Plow",
+    "fit": [
+      "hooklift-truck"
+    ],
+    "machine": "hooklift-truck",
+    "available": false,
+    "price": null,
+    "site": null,
+    "source": "https://dirttowngame.wiki/attachments/truck-snow-plow/",
+    "description": "A plow configured for the Hooklift Truck. Early Access launch availability was unconfirmed."
+  },
+  {
+    "slug": "reversible-plow",
+    "title": "Reversible Plow",
+    "type": "Plow",
+    "fit": [
+      "farm-tractor"
+    ],
+    "machine": "farm-tractor",
+    "available": false,
+    "price": null,
+    "site": null,
+    "source": "https://dirttowngame.wiki/attachments/reversible-plow/",
+    "description": "A reversible blade configured for the Farm Tractor, which was outside the launch roster."
+  },
+  {
+    "slug": "front-loader",
+    "title": "Front Loader",
+    "type": "Loader",
+    "fit": [
+      "farm-tractor"
+    ],
+    "machine": "farm-tractor",
+    "available": false,
+    "price": null,
+    "site": null,
+    "source": "https://dirttowngame.wiki/attachments/front-loader/",
+    "description": "The Farm Tractor’s front lift assembly, used as the mounting point for the configured bucket and forks."
+  },
+  {
+    "slug": "front-loader-bucket",
+    "title": "Front Loader Bucket",
+    "type": "Bucket",
+    "fit": [
+      "farm-tractor"
+    ],
+    "machine": "farm-tractor",
+    "available": false,
+    "price": null,
+    "site": null,
+    "source": "https://dirttowngame.wiki/attachments/euro-bucket/",
+    "description": "The bucket configured for the Farm Tractor’s front loader. The tractor was outside the launch roster."
+  },
+  {
+    "slug": "front-loader-forks",
+    "title": "Front Loader Forks",
+    "type": "Forks",
+    "fit": [
+      "farm-tractor"
+    ],
+    "machine": "farm-tractor",
+    "available": false,
+    "price": null,
+    "site": null,
+    "source": "https://dirttowngame.wiki/attachments/euro-forks/",
+    "description": "The forks configured for the Farm Tractor’s front loader. The tractor was outside the launch roster."
+  },
+  {
+    "slug": "tipping-trailer",
+    "title": "Tipping Trailer",
+    "type": "Trailer",
+    "fit": [
+      "farm-tractor",
+      "large-wheel-loader",
+      "articulated-hauler",
+      "pickup-truck"
+    ],
+    "machine": "farm-tractor",
+    "available": false,
+    "price": null,
+    "site": null,
+    "source": "https://dirttowngame.wiki/attachments/tipping-trailer/",
+    "description": "Compare the towing fits for this trailer, including the pickup and hauler. Early Access launch availability was unconfirmed."
+  },
+  {
+    "slug": "bale-trailer",
+    "title": "Bale Trailer",
+    "type": "Trailer",
+    "fit": [
+      "farm-tractor",
+      "large-wheel-loader",
+      "articulated-hauler",
+      "pickup-truck"
+    ],
+    "machine": "farm-tractor",
+    "available": false,
+    "price": null,
+    "site": null,
+    "source": "https://dirttowngame.wiki/attachments/bale-trailer/",
+    "description": "Check the towing fits and deck dimensions for this trailer. Early Access launch availability was unconfirmed."
+  },
+  {
+    "slug": "flatrack",
+    "title": "Flatrack",
+    "type": "Container",
+    "fit": [
+      "hooklift-truck"
+    ],
+    "machine": "hooklift-truck",
+    "available": false,
+    "price": null,
+    "site": null,
+    "source": "https://dirttowngame.wiki/attachments/flatrack/",
+    "description": "A flat deck configured for the Hooklift Truck. Early Access launch availability was unconfirmed."
+  }
+]

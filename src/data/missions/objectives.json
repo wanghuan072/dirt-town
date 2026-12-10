@@ -1,0 +1,105 @@
+{
+  "sand-haul-and-more": [
+    [
+      "Deliver sand to the gravel pad",
+      "40 t",
+      "12,000"
+    ],
+    [
+      "Find the pickup",
+      "Locate the truck",
+      "0"
+    ],
+    [
+      "Jump the river",
+      "Complete the pickup jump",
+      "1,250"
+    ],
+    [
+      "Move the boulder",
+      "Reach the hill objective",
+      "1,500"
+    ]
+  ],
+  "ore": [
+    [
+      "Central Ironstone",
+      "50 t",
+      "Material sale"
+    ],
+    [
+      "Northwest Azurite",
+      "50 t",
+      "Material sale"
+    ],
+    [
+      "Northeast Ironstone",
+      "50 t",
+      "Material sale"
+    ]
+  ],
+  "rescue-the-excavator": [
+    [
+      "Recover the excavator",
+      "Get it onto dry ground",
+      "Unlocks the excavator"
+    ]
+  ],
+  "quartz": [
+    [
+      "East Quartz Pillar",
+      "Remove 90% above ground",
+      "—"
+    ],
+    [
+      "Southwest Quartz Pillar",
+      "Remove 90% above ground",
+      "—"
+    ],
+    [
+      "West Quartz Pillar",
+      "Remove 90% above ground",
+      "—"
+    ]
+  ],
+  "swamp": [
+    [
+      "Drain around the east quartz pillar",
+      "Dry three quarters of the previously flooded ground",
+      "—"
+    ]
+  ],
+  "the-gap": [
+    [
+      "Pickup jump",
+      "Cross the gap and land on its wheels",
+      "—"
+    ]
+  ],
+  "crusher": [
+    [
+      "Crush rock",
+      "30 t of gravel",
+      "—"
+    ]
+  ],
+  "up-the-hill-part-2": [
+    [
+      "Recover the boulder",
+      "Reach the hilltop clearing with the boulder intact",
+      "—"
+    ]
+  ],
+  "sand-beach": [
+    [
+      "Clear the shore",
+      "Remove trees and topsoil",
+      "6,600"
+    ],
+    [
+      "Cover the beach",
+      "Place half a metre of sand",
+      "15,000"
+    ]
+  ]
+}

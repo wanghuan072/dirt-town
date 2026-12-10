@@ -1,0 +1,128 @@
+[
+  {
+    "slug": "sand-haul-and-more",
+    "title": "Sand Haul & More",
+    "region": "Flower Hill",
+    "price": 14750,
+    "description": "Haul 40 tonnes of sand, then find the hidden pickup. The later Flower Hill tasks use the truck jump and the hilltop boulder.",
+    "steps": [
+      "Use the large wheel loader to deliver 40 tonnes of sand to the 9 × 9 m gravel pad at X 78.2143 m, Z 152.701 m.",
+      "Find the pickup at X 6.1 m, Z −93.8 m and use it for the river jump.",
+      "Move the boulder into the 35.5 × 22 m hill target centered at X 21.273 m, Z 16.897 m."
+    ],
+    "source": "https://dirttowngame.wiki/guides/flower-hill-100-percent/"
+  },
+  {
+    "slug": "ore",
+    "title": "Ore",
+    "region": "Valley",
+    "price": null,
+    "description": "Deliver 50 tonnes from each of Valley’s three marked deposits. Keep the two ironstone deliveries separate.",
+    "steps": [
+      "Scout the central and northeast ironstone deposits and the northwest azurite deposit. The job tracks 50 tonnes from each deposit separately.",
+      "Build a viable access route before setting up regular loaded trips.",
+      "Tip the load into the tracked feeder's hopper at the load-out near the southeast camp. Check the matching line on the job sheet after the load is sold."
+    ],
+    "source": "https://dirttowngame.wiki/guides/valley-100-percent/"
+  },
+  {
+    "slug": "rescue-the-excavator",
+    "title": "Valley Excavator Rescue",
+    "region": "Valley",
+    "price": null,
+    "description": "Find the excavator in the Valley swamp and pull it onto dry ground. Once the job registers, you can call the machine from the Forward Station.",
+    "steps": [
+      "Locate the site excavator near X 28.9 m, Z 54.3 m in the Early Access snapshot.",
+      "The launch reference lists the rescue area center at X 20.6464 m, Z 57.2151 m and its footprint as 55.5 × 93.75 m at 48.7118° yaw. The center marks the objective area; use the separate excavator marker to find the machine.",
+      "Bring the crawler dozer or large wheel loader to firm ground at the edge of the rescue swamp. Equip the tow chain from the on-foot tool belt and attach it to both machines.",
+      "Drive, tow or winch the excavator onto dry ground. Confirm the Excavator objective completes, then use the Forward Station to call the unlocked machine. The launch reference lists the station hitched to the starting pickup at X 372.0 m, Z 186.4 m."
+    ],
+    "source": "https://dirttowngame.wiki/guides/valley-excavator-rescue/"
+  },
+  {
+    "slug": "quartz",
+    "title": "Quartz",
+    "description": "Visit the three marked Valley pillars and clear the quartz required at each location.",
+    "steps": [
+      "Find the east, southwest and west pillars on the job sheet. The east pillar sits inside the area covered by the Swamp drainage contract.",
+      "Use the drill, dynamite and detonator to remove 90% of each pillar above ground. Check the three progress counters separately."
+    ],
+    "region": "Valley",
+    "price": null,
+    "source": "https://dirttowngame.wiki/guides/valley-100-percent/"
+  },
+  {
+    "slug": "swamp",
+    "title": "Swamp",
+    "description": "Open drainage around the eastern quartz pillar and check the marked area as the water falls.",
+    "steps": [
+      "Go to the eastern quartz pillar. The excavator recovery takes place in another swamp on Valley.",
+      "The 91.5 × 192 m drainage objective is centered at X 410.25 m, Z −336 m. Scout a downhill outlet and follow the job sheet until 75% of the flooded area is dry."
+    ],
+    "region": "Valley",
+    "price": null,
+    "source": "https://dirttowngame.wiki/guides/valley-100-percent/"
+  },
+  {
+    "slug": "the-gap",
+    "title": "The Gap",
+    "description": "Line the pickup up with the marked approach. Cross the gap and land upright on the far side.",
+    "steps": [
+      "Locate the jump trigger at X 69.8755 m, Z −389.459 m. Inspect the approach and landing area before making a run.",
+      "Confirm the objective registers after landing."
+    ],
+    "region": "Valley",
+    "price": null,
+    "source": "https://dirttowngame.wiki/guides/valley-100-percent/"
+  },
+  {
+    "slug": "crusher",
+    "title": "Crusher",
+    "description": "Feed 30 tonnes of rock into the Valley crusher and leave room to collect gravel from the belt.",
+    "steps": [
+      "Find the wheeled crusher trailer at X −48.5 m, Z 215.8 m and leave maneuvering room near the feed area.",
+      "Deliver rock in manageable loads and check the tracked tonnage."
+    ],
+    "region": "Valley",
+    "price": null,
+    "source": "https://dirttowngame.wiki/guides/valley-100-percent/"
+  },
+  {
+    "slug": "up-the-hill-part-2",
+    "title": "Up the Hill Part 2",
+    "description": "Scout a route with room to turn before moving the boulder to the hilltop clearing.",
+    "steps": [
+      "Survey a route to the 10.75 × 10.5 m hilltop clearing at X 129.951 m, Z −385.182 m.",
+      "Move the boulder into the clearing intact. The mission brief suggests anchors and a helper."
+    ],
+    "region": "Valley",
+    "price": null,
+    "source": "https://dirttowngame.wiki/guides/valley-100-percent/"
+  },
+  {
+    "slug": "sand-beach",
+    "title": "Sand Beach",
+    "description": "Clear the marked shore first, then spread a half-metre layer of sand across the target area.",
+    "steps": [
+      "Clear the trees and surface soil from the marked 60.5 × 29.75 m area at X 107.988 m, Z −564.687 m.",
+      "Cover the entire marked patch with 0.5 m of sand at 80% purity or better. Check coverage in the mission meter."
+    ],
+    "region": "Valley",
+    "price": 21600,
+    "source": "https://dirttowngame.wiki/guides/valley-100-percent/",
+    "notice": {
+      "title": "Known issue in public build 27184849",
+      "text": "The December 7 announcement reports an unresolved sand mission issue. Community tracking identifies Valley’s Sand Beach. The 21,600 figure is the configured target reward. Check your current build before committing to the haul.",
+      "sources": [
+        [
+          "https://steamcommunity.com/games/5275590/announcements/detail/689775938650507252",
+          "Developer announcement"
+        ],
+        [
+          "https://dirttown.info/guides/valley-walkthrough-and-missions",
+          "Community mission tracking"
+        ]
+      ]
+    }
+  }
+]

@@ -1,0 +1,13 @@
+:root{--primary:#ffbf32;--primary-hover:#f0ad19;--green:#355a2b;--green-dark:#233e26;--paper:#f8eedc;--surface:#fff7e7;--ink:#2d1812;--muted:#655646;--line:#e2d2b5;--heading:'Plus Jakarta Sans Variable',system-ui,sans-serif;--body:'Nunito Sans Variable',system-ui,sans-serif;--shadow:0 2px 7px #66441218}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font-family:var(--body);line-height:1.48}
+h1,h2,h3,h4,p{margin:0}
+h1,h2,h3,h4{font-family:var(--heading);line-height:1.16;font-weight:850;letter-spacing:-.035em}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button,select,summary{cursor:pointer}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid #207aa7;outline-offset:3px}
+.container{width:calc(100% - 40px);max-width:1400px;margin-inline:auto}
+.skip-link{position:fixed;transform:translateY(-150%);z-index:3000;background:white;padding:10px}
+.skip-link:focus{transform:none}

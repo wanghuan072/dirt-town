@@ -1,0 +1,7209 @@
+{
+  "machines": {
+    "excavator": {
+      "file": "machines/excavator.toml",
+      "groups": {
+        "body": {
+          "mass": 31500,
+          "com_y": -0.279,
+          "base_half": [
+            0.93,
+            0.279,
+            1.767
+          ],
+          "house_half": [
+            1.3904,
+            0.9626,
+            2.3018
+          ],
+          "house_offset": [
+            0.0,
+            1.2881,
+            -0.9998
+          ],
+          "house_under_friction": 0.0,
+          "house_com": [
+            0.0,
+            1.1253,
+            -1.5066
+          ],
+          "cab_seat": [
+            0.9085,
+            1.8259,
+            0.3384
+          ]
+        },
+        "wheels": {
+          "axle_y": -0.372,
+          "radius": 0.372,
+          "width": 0.93,
+          "seat": 0.002,
+          "ground_hold": 2.0,
+          "friction": 1.0,
+          "keyed": 1.0,
+          "wear": 3,
+          "flat_length": 0.6572,
+          "shear_gain": 1
+        },
+        "tracks": {
+          "x": 1.2741,
+          "road_wheels": 7,
+          "wheel_spacing": 0.6572,
+          "longitudinal_friction": 2.25,
+          "lateral_friction": 0.85
+        },
+        "drive": {
+          "rimpull": 1230000,
+          "stroke_s": 0.52,
+          "pivot_speed": 1.0,
+          "turn_speed": 0.65,
+          "brake_rise_s": 0.1,
+          "power": 299000,
+          "top_speed": 3.675,
+          "engine_min_rpm": 900,
+          "engine_max_rpm": 1900,
+          "ranges": [
+            0.5,
+            0.75
+          ],
+          "range_rpm": [
+            1500,
+            1500
+          ],
+          "load_rpm": 400,
+          "push_free": 0.3,
+          "load_push": 0.75,
+          "range_start": 0,
+          "auto_idle_s": 4.0,
+          "start_s": 0.95,
+          "flood_center": [
+            1.0045,
+            1.832,
+            -0.9485
+          ],
+          "flood_half": [
+            0.1585,
+            0.1955,
+            0.1585
+          ]
+        },
+        "arm": {
+          "foot": [
+            -0.2232,
+            1.395,
+            0.3069
+          ],
+          "boom_length": 5.9985,
+          "stick_length": 2.976,
+          "boom_min_deg": -45,
+          "boom_max_deg": 65,
+          "boom_rate": 0.269,
+          "stick_min_deg": 35,
+          "stick_max_deg": 165,
+          "stick_rate": 0.448,
+          "bucket_min_deg": -40,
+          "bucket_max_deg": 120,
+          "bucket_rate": 1.005,
+          "rise_s": 0.15,
+          "pump_power": 161000,
+          "pump_s": 0.15,
+          "hold_gain": 2,
+          "hold_release": 0.1,
+          "hold_press": 300000,
+          "hold_step": 0.02,
+          "hold_offset_max": 3.0,
+          "slew_rate": 0.67625,
+          "slew_torque": 373957.5,
+          "slew_brake": 2000000,
+          "boom_start_deg": 30,
+          "stick_start_deg": 120,
+          "bucket_start_deg": 100,
+          "boom_force": 131440,
+          "stick_force": 97648,
+          "bucket_force": 191700,
+          "house_mass": 13700,
+          "boom_mass": 1330,
+          "stick_mass": 885,
+          "bucket_lug": [
+            0.0565,
+            0.6215
+          ],
+          "link_length": 0.5794,
+          "thumb_pivot": [
+            2.524,
+            -0.331
+          ],
+          "thumb_length": 2.26,
+          "thumb_half_width": 0.4068,
+          "thumb_drop_deg": 8,
+          "thumb_min_deg": 0,
+          "thumb_max_deg": 180,
+          "thumb_rate": 0.9,
+          "thumb_hold_deg": 5,
+          "thumb_start_deg": 0,
+          "thumb_force": 61000,
+          "thumb_mass": 325,
+          "thumb_friction": 5
+        },
+        "bucket": {
+          "width": 1.397,
+          "wall_inset": 0.0405,
+          "rim_rise": 0.339,
+          "mass": 800,
+          "sharpness": 0.03,
+          "heap": 0.25,
+          "teeth": 5,
+          "tooth_pitch": 0.2712,
+          "tooth_length": 0.226,
+          "tooth_width": 0.0565,
+          "tooth_thickness": 0.0339,
+          "tooth_inset": 0.0339,
+          "tooth_sharpness": 0.01,
+          "tooth_bevel": 0.1,
+          "lip_bevel": 0.12,
+          "tooth_cut_margin": 0.12,
+          "load_half_width": 0.6328,
+          "floor_y": -0.9605,
+          "back_z": 0.0678,
+          "lip_z": 1.7176,
+          "guard_back": [
+            -0.0226,
+            -0.452
+          ],
+          "guard_front": [
+            0.0678,
+            -0.226
+          ],
+          "strike_lip": [
+            1.7176,
+            0.0
+          ],
+          "bracket_mass": 145
+        },
+        "coupler": {
+          "drop": 0.4068,
+          "pitch": 0.678,
+          "pin_diameter": 0.078,
+          "pin_half_length": 0.2554,
+          "mass": 290,
+          "curl": 10.0,
+          "jaw_x": [
+            0.0904,
+            0.1921
+          ],
+          "wedge": [
+            0.0791,
+            0.5141,
+            0.8079,
+            0.4543,
+            0.5424
+          ],
+          "wedge_travel": 0.2938,
+          "wedge_drawn_travel": 0.2147,
+          "wedge_stroke_s": 0.6,
+          "lock_reach": 0.3,
+          "assist_s": 0.5,
+          "turn_s": 1.0,
+          "ask_reach": 4.0,
+          "keep_reach": 8.0
+        },
+        "tiltrotator": {
+          "tilt_at": [
+            0.4502,
+            0.339
+          ],
+          "rotate_drop": 0.1977,
+          "lower_at": [
+            -0.1864,
+            -0.339
+          ],
+          "frame_mass": 361,
+          "tilt_mass": 289,
+          "rotor_mass": 433,
+          "inertia_scale": 10,
+          "curl_max_deg": 117,
+          "tilt_max_deg": 40,
+          "hold_torque": 43290,
+          "hold_damping": 2,
+          "grade_gain": 10,
+          "grade_dead": 0.005,
+          "grade_least": 0.3,
+          "tilt_rate": 0.375,
+          "tilt_torque": 86580,
+          "rotate_rate": 0.6,
+          "rotate_torque": 23080,
+          "grip_pin": [
+            0.2938,
+            0.4972,
+            0.096
+          ],
+          "grip_closed_deg": 8.0,
+          "grip_open_deg": 100.0,
+          "grip_rate": 1.5,
+          "grip_torque": 17320,
+          "switch_reach": 1.0,
+          "grip_mass": [
+            48,
+            24
+          ]
+        },
+        "hose_look": {
+          "radius": 0.02,
+          "pitch": 0.05,
+          "gap": 0.25,
+          "handle": 0.4,
+          "hold_grow": 4,
+          "loose_over": 0.35,
+          "loose_reach": 1.1,
+          "guard_color": [
+            0.95,
+            0.72,
+            0.08
+          ]
+        },
+        "cab": {
+          "fov_deg": 80,
+          "rev_full": 2100,
+          "lever_deg": 20,
+          "lever_s": 0.08,
+          "pedal_deg": 14,
+          "seat_hz": 1.6,
+          "seat_damping": 0.35,
+          "seat_travel": 0.03
+        },
+        "camera": {
+          "house_share": 1.0,
+          "bucket_share": 0.5,
+          "aim_y": 1.6
+        },
+        "keys": {
+          "ramp_from": 0.17,
+          "ramp_s": 0.3,
+          "release_to": 0.7,
+          "release_s": 0.4
+        },
+        "soil": {
+          "rolling_resistance": 0.05,
+          "compact_depth": 0.6
+        },
+        "wipers": {
+          "sweep_deg": 77,
+          "period_s": 1.3
+        },
+        "warning_light": {
+          "at": [
+            1.2085,
+            2.1604,
+            -0.4066
+          ]
+        }
+      }
+    },
+    "crawler-dozer": {
+      "file": "machines/dozer.toml",
+      "groups": {
+        "body": {
+          "mass": 16714,
+          "com_y": -0.48,
+          "base_half": [
+            0.9,
+            0.5,
+            1.8
+          ],
+          "cab_seat": [
+            0.0,
+            1.81,
+            -1.02
+          ]
+        },
+        "wheels": {
+          "axle_y": -0.58,
+          "radius": 0.4,
+          "width": 0.84,
+          "seat": 0.002,
+          "friction": 1.0,
+          "keyed": 1.0,
+          "wear": 3,
+          "flat_length": 0.445142857,
+          "shear_gain": 1
+        },
+        "tracks": {
+          "x": 1.08,
+          "road_wheels": 8,
+          "wheel_spacing": 0.445142857,
+          "longitudinal_friction": 2.25,
+          "lateral_friction": 1.0
+        },
+        "drive": {
+          "rimpull": 390000,
+          "stroke_s": 0.52,
+          "load_sense": 1.0,
+          "pivot_speed": 0.57,
+          "turn_speed": 0.34,
+          "brake_rise_s": 0.1,
+          "power": 150000,
+          "top_speed": 2.6,
+          "engine_min_rpm": 800,
+          "engine_max_rpm": 2200,
+          "ranges": [
+            0.4,
+            0.7,
+            1.0
+          ],
+          "range_rpm": [
+            1300,
+            1800,
+            1800
+          ],
+          "load_rpm": 500,
+          "push_free": 0.3,
+          "load_push": 0.75,
+          "range_start": 2,
+          "start_s": 0.83,
+          "flood_center": [
+            0.23,
+            1.58,
+            0.93
+          ],
+          "flood_half": [
+            0.09,
+            0.065,
+            0.09
+          ]
+        },
+        "arm": {
+          "pivot": [
+            0.0,
+            -0.44,
+            0.798
+          ],
+          "length": 2.04,
+          "end_offset": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "lift_start_deg": 0.0,
+          "lift_min_deg": -16,
+          "lift_max_deg": 25,
+          "lift_rate": 0.5,
+          "hold_gain": 10,
+          "hold_release": 0.1,
+          "hold_step": 0.02,
+          "hold_offset_max": 3.0,
+          "mass": 1200,
+          "lift_force": 180000,
+          "float_force": 5000
+        },
+        "blade": {
+          "width": 4.08,
+          "height": 1.263,
+          "thickness": 0.1,
+          "mass": 1256,
+          "sharpness": 0.02,
+          "pitch_lever": 0.8,
+          "tilt_lever": 1.7,
+          "pitch_min_deg": -6,
+          "pitch_max_deg": 6,
+          "pitch_rate": 0.5,
+          "pitch_force": 140000,
+          "angle_max_deg": 24,
+          "angle_rate": 0.5,
+          "tilt_min_deg": -8.5,
+          "tilt_max_deg": 8.5,
+          "tilt_rate": 0.4,
+          "tilt_force": 120000
+        },
+        "tow": {
+          "hitch": [
+            0.0,
+            -0.18,
+            -2.342
+          ],
+          "ask_reach": 4.0,
+          "keep_reach": 8.0
+        },
+        "soil": {
+          "rolling_resistance": 0.05,
+          "compact_depth": 0.6
+        },
+        "wipers": {
+          "sweep_deg": 93,
+          "period_s": 1.3
+        },
+        "mesh": {
+          "offset": [
+            0.0,
+            -0.98,
+            1.558
+          ]
+        },
+        "cab": {
+          "fov_deg": 80,
+          "lever_deg": 18,
+          "lever_s": 0.08,
+          "pedal_deg": 14,
+          "seat_hz": 1.6,
+          "seat_damping": 0.35,
+          "seat_travel": 0.03,
+          "gauge_sweep_deg": 270,
+          "rev_full": 2500,
+          "gauge_s": 0.15,
+          "key_length": 0.045,
+          "key_damping": 0.08,
+          "key_max_deg": 100
+        },
+        "indicators": {
+          "screen": true,
+          "bars": true,
+          "screen_from_needle": [
+            -0.105,
+            0.072,
+            0.0035
+          ],
+          "screen_half": [
+            0.146,
+            0.096
+          ],
+          "bar_at": [
+            0.4,
+            0.33,
+            -0.1
+          ],
+          "bar_turn_deg": 20,
+          "bar_height": 0.28,
+          "bar_width": 0.05,
+          "step": 0.05
+        }
+      }
+    },
+    "large-wheel-loader": {
+      "file": "machines/large_loader.toml",
+      "groups": {
+        "body": {
+          "mass_front": 6390,
+          "mass_rear": 15280,
+          "rear_com_z": -1.353,
+          "front_half": [
+            1.1,
+            0.605,
+            1.045
+          ],
+          "rear_half": [
+            1.21,
+            0.792,
+            2.145
+          ],
+          "hinge_front_z": -1.32,
+          "hinge_rear_z": 0.88,
+          "cab_seat": [
+            0.0,
+            1.753,
+            0.4935
+          ]
+        },
+        "wheels": {
+          "front_axle_z": 0.44,
+          "rear_axle_z": -0.88,
+          "axle_y": -0.2981,
+          "hub_y": -0.4642,
+          "track": 2.266,
+          "radius": 0.9229,
+          "width": 0.66,
+          "tyre_freq": 2.5,
+          "tyre_damping": 0.6,
+          "rim_radius": 0.3175,
+          "friction": 1.0,
+          "wear": 4,
+          "keyed": 1.0,
+          "tyre_pressure": 300,
+          "shear_gain": 1
+        },
+        "drive": {
+          "rimpull": 243000,
+          "rise_s": 0.5,
+          "brake_rise_s": 0.1,
+          "power": 194000,
+          "climb_boost": 3.0,
+          "top_speed": 14.0,
+          "ranges": [
+            0.15,
+            0.3,
+            0.55,
+            1.0
+          ],
+          "range_start": 3,
+          "engine_brake": 0,
+          "engine_drag": 62500,
+          "engine_drag_speed": 2.0,
+          "engine_drag_downshift": 0.45,
+          "shuttle_brake": 1.0,
+          "engine_min_rpm": 800,
+          "engine_max_rpm": 2000,
+          "start_s": 0.45,
+          "flood_center": [
+            0.0,
+            1.468,
+            -0.682
+          ],
+          "flood_half": [
+            0.187,
+            0.055,
+            0.187
+          ],
+          "stall_rpm": 1500,
+          "gear_ratios": [
+            6.75,
+            3.37,
+            1.81,
+            1.1
+          ],
+          "reverse_ratios": [
+            -1.1
+          ],
+          "differential_ratio": 25,
+          "steer_max_deg": 40,
+          "steer_rate": 0.9,
+          "steer_torque": 245000,
+          "roll_max_deg": 13,
+          "roll_rate": 1.0,
+          "roll_friction": 0.03,
+          "roll_spring": 10.0,
+          "roll_spring_from_deg": 8,
+          "roll_spring_to_deg": 15
+        },
+        "arm": {
+          "pivot": [
+            0.0,
+            0.9989,
+            -0.4099
+          ],
+          "length": 3.140561,
+          "lift_min_deg": -41.075,
+          "lift_max_deg": 43.925,
+          "lift_rate": 0.395,
+          "mass": 2430,
+          "tilt_lever": 1.8,
+          "tilt_min_deg": -55,
+          "tilt_max_deg": 45,
+          "tilt_rate": 0.94,
+          "lift_force": 278600,
+          "lift_rev": 0.35,
+          "lift_strain_rev": 0.45,
+          "float_force": 23600,
+          "float_damping": 83400,
+          "tilt_damping": 8.0,
+          "tilt_force": 343700,
+          "hold_gain": 5,
+          "hold_release": 0.1,
+          "hold_step": 0.02,
+          "hold_offset_max": 3.0,
+          "hold_ride": 0.5,
+          "hold_tip_deg": 10
+        },
+        "bucket": {
+          "half_width": 1.3599,
+          "depth": 1.457,
+          "wall_height": 0.88,
+          "heap": 0.0,
+          "sharpness": 0.02,
+          "load_half_width": 1.5111,
+          "floor_y": 0.0275,
+          "back_z": -0.1389,
+          "lip_z": 1.3633,
+          "guard_back": [
+            0.046,
+            1.0999
+          ],
+          "guard_front": [
+            0.5398,
+            1.3421
+          ],
+          "strike_lip": [
+            1.3633,
+            -0.0144
+          ]
+        },
+        "blade": {
+          "width": 4.29,
+          "height": 1.1,
+          "thickness": 0.07,
+          "sharpness": 0.02,
+          "friction": 0.05,
+          "angle_max_deg": 35,
+          "angle_rate": 0.6
+        },
+        "attachments": {
+          "bucket_mass": 1670,
+          "plow_mass": 550,
+          "plow_frame_mass": 110,
+          "bucket_offset": [
+            0.0,
+            -0.2191,
+            0.4069
+          ],
+          "plow_offset": [
+            0.0,
+            -0.3487,
+            1.1474
+          ],
+          "plow_pivot": [
+            0.0,
+            -0.0487,
+            0.8474
+          ],
+          "plow_float_min_deg": -45.3
+        },
+        "bracket": {
+          "bar": [
+            0.0,
+            0.5353,
+            0.1705
+          ],
+          "mass": 625,
+          "release_lift_deg": -50.1,
+          "ear_color": [
+            0.48,
+            0.5,
+            0.52
+          ],
+          "ear_x": 0.5115,
+          "seat_radius": 0.0726,
+          "lock_reach": 0.3,
+          "assist_s": 0.5,
+          "ask_reach": 4.0,
+          "keep_reach": 8.0
+        },
+        "tow": {
+          "hitch": [
+            0.0,
+            -0.2695,
+            -2.9612
+          ],
+          "ask_reach": 4.0,
+          "keep_reach": 8.0
+        },
+        "cab": {
+          "fov_deg": 80,
+          "wheel_ratio": 15,
+          "lever_deg": 15,
+          "lever_s": 0.08,
+          "pedal_deg": 16,
+          "seat_hz": 1.6,
+          "seat_damping": 0.35,
+          "seat_travel": 0.03,
+          "gauge_sweep_deg": 270,
+          "rev_full": 2500,
+          "speed_full_kmh": 60,
+          "gauge_s": 0.15
+        },
+        "wipers": {
+          "sweep_deg": 55,
+          "period_s": 1.3
+        },
+        "mesh": {
+          "driveshaft_turns": 4.0
+        },
+        "warning_light": {
+          "at": [
+            0.655,
+            2.223,
+            0.0535
+          ]
+        },
+        "soil": {
+          "rolling_resistance": 0.03,
+          "compact_depth": 0.6
+        }
+      }
+    },
+    "articulated-hauler": {
+      "file": "machines/hauler.toml",
+      "groups": {
+        "body": {
+          "mass_front": 9000,
+          "mass_rear": 5500,
+          "front_half": [
+            1.0,
+            0.45,
+            1.45
+          ],
+          "rear_half": [
+            0.55,
+            0.4,
+            2.075
+          ],
+          "cab_half": [
+            0.75,
+            0.7,
+            0.85
+          ],
+          "cab_offset": [
+            0.0,
+            1.1,
+            -0.5
+          ],
+          "cab_seat": [
+            0.0,
+            1.5,
+            -0.7
+          ],
+          "front_nose": [
+            1.0,
+            0.45
+          ],
+          "rear_nose": [
+            0.8,
+            0.35
+          ],
+          "hinge_front_z": -1.75,
+          "hinge_rear_z": 2.525
+        },
+        "wheels": {
+          "front_axle_z": -0.425,
+          "mid_axle_z": 0.405,
+          "rear_axle_z": -1.405,
+          "axle_y": -0.2613,
+          "track": 2.18,
+          "radius": 0.84,
+          "width": 0.6,
+          "mass": 400,
+          "suspension_min": 0.0,
+          "suspension_max": 0.2,
+          "suspension_freq": 2.2,
+          "suspension_damping": 0.6,
+          "tyre_freq": 2.2,
+          "tyre_damping": 0.6,
+          "rim_radius": 0.3175,
+          "friction": 1.0,
+          "wear": 4,
+          "tyre_pressure": 300,
+          "shear_gain": 1
+        },
+        "drive": {
+          "rimpull": 150000,
+          "rise_s": 0.5,
+          "brake_rise_s": 0.1,
+          "power": 170000,
+          "climb_boost": 3.0,
+          "top_speed": 14.0,
+          "ranges": [
+            0.15,
+            0.3,
+            0.55,
+            1.0
+          ],
+          "range_start": 3,
+          "engine_brake": 0,
+          "engine_drag": 35000,
+          "engine_drag_speed": 2.0,
+          "engine_drag_downshift": 0.45,
+          "shuttle_brake": 0.7,
+          "engine_min_rpm": 700,
+          "engine_max_rpm": 2100,
+          "start_s": 0.45,
+          "flood_center": [
+            0.4,
+            1.26,
+            -1.55
+          ],
+          "flood_half": [
+            0.13,
+            0.11,
+            0.13
+          ],
+          "stall_rpm": 1500,
+          "gear_ratios": [
+            6.0,
+            3.4,
+            2.0,
+            1.1
+          ],
+          "reverse_ratios": [
+            -1.1
+          ],
+          "differential_ratio": 25,
+          "steer_max_deg": 45,
+          "steer_rate": 0.6,
+          "steer_torque": 250000,
+          "roll_max_deg": 15,
+          "roll_spring": 10.0,
+          "roll_spring_from_deg": 0.5,
+          "roll_spring_to_deg": 3,
+          "roll_spring_max": 0.3
+        },
+        "bogie": {
+          "x": 0.62,
+          "y": -0.43,
+          "pitch_max_deg": 20,
+          "hub_y": -0.4613,
+          "rate": 0.6
+        },
+        "bed": {
+          "pivot": [
+            0.0,
+            0.55,
+            -2.075
+          ],
+          "floor_half_width": 0.7,
+          "rail_half_width": 1.3,
+          "floor_y": 0.1,
+          "knee_y": 0.73,
+          "rail_y": 1.01,
+          "front_z": 3.58,
+          "chute_z": -0.45,
+          "lip_z": -1.2,
+          "lip_rise": 0.3,
+          "front_lean_deg": 11.7,
+          "thickness": 0.08,
+          "mass": 3000,
+          "tip_max_deg": 56,
+          "tip_rate": 0.25,
+          "tip_force": 300000,
+          "tip_lever": 1.5,
+          "tip_rev": 0.35,
+          "tip_strain_rev": 0.45
+        },
+        "tailgate": {
+          "pivot": [
+            0.0,
+            0.745,
+            0.421
+          ],
+          "chain_eye": [
+            1.52,
+            0.698,
+            1.141
+          ],
+          "chain_anchor": [
+            0.6525,
+            0.244,
+            -0.495
+          ],
+          "chain_slack": 0.35,
+          "foot": [
+            0.0,
+            0.22,
+            -1.2
+          ],
+          "bend": [
+            0.0,
+            0.46,
+            -1.2
+          ],
+          "top": [
+            0.0,
+            1.1,
+            -0.746
+          ],
+          "half_width": 1.43,
+          "thickness": 0.06,
+          "open_deg": 2
+        },
+        "soil": {
+          "rolling_resistance": 0.03,
+          "compact_depth": 0.6
+        },
+        "camera": {
+          "speed_full": 12,
+          "distance_scale": 1.2
+        },
+        "tow": {
+          "hitch": [
+            0.0,
+            -0.25,
+            -2.145
+          ],
+          "ask_reach": 4.0,
+          "keep_reach": 8.0
+        },
+        "cab": {
+          "fov_deg": 80,
+          "wheel_ratio": 12,
+          "lever_deg": 20,
+          "lever_s": 0.08,
+          "pedal_deg": 16,
+          "seat_hz": 1.6,
+          "seat_damping": 0.35,
+          "seat_travel": 0.03,
+          "gauge_sweep_deg": 270,
+          "rev_full": 2500,
+          "speed_full_kmh": 60,
+          "gauge_s": 0.15,
+          "key_length": 0.045,
+          "key_damping": 0.08,
+          "key_max_deg": 100
+        },
+        "wipers": {
+          "sweep_deg": 120,
+          "period_s": 1.3
+        },
+        "warning_light": {
+          "at": [
+            -0.38,
+            3.22,
+            0.84
+          ]
+        }
+      }
+    },
+    "single-drum-roller": {
+      "file": "machines/compactor.toml",
+      "groups": {
+        "body": {
+          "mass_front": 6450,
+          "mass_rear": 5175,
+          "front_half": [
+            1.13,
+            0.4,
+            1.18
+          ],
+          "rear_half": [
+            0.75,
+            0.4,
+            1.48
+          ],
+          "cab_half": [
+            0.95,
+            0.47,
+            1.73
+          ],
+          "cab_offset": [
+            0.0,
+            0.6975,
+            0.45
+          ],
+          "cab_seat": [
+            0.0,
+            1.78,
+            1.22
+          ],
+          "hinge_front_z": -1.58,
+          "hinge_rear_z": 1.66
+        },
+        "wheels": {
+          "rear_axle_z": 0.18,
+          "radius": 0.79,
+          "width": 0.616,
+          "track": 1.67,
+          "axle_y": 0.0377,
+          "mass": 300,
+          "suspension_min": 0.0,
+          "suspension_max": 0.12,
+          "suspension_freq": 2.5,
+          "suspension_damping": 0.6,
+          "friction": 1.0,
+          "wear": 4,
+          "tyre_pressure": 250,
+          "shear_gain": 1
+        },
+        "drum": {
+          "axle_z": -0.07,
+          "axle_y": -0.0023,
+          "radius": 0.75,
+          "width": 2.13,
+          "berm": 0.1
+        },
+        "drive": {
+          "rimpull": 80000,
+          "rise_s": 0.5,
+          "brake_rise_s": 0.1,
+          "power": 70000,
+          "top_speed": 3.33,
+          "ranges": [
+            0.21,
+            0.31,
+            0.42,
+            0.63,
+            1.0
+          ],
+          "range_start": 4,
+          "engine_brake": 0,
+          "engine_drag": 40000,
+          "engine_drag_speed": 1.0,
+          "shuttle_brake": 0.7,
+          "engine_min_rpm": 800,
+          "engine_max_rpm": 2200,
+          "start_s": 0.55,
+          "flood_center": [
+            0.0,
+            0.745,
+            -0.6475
+          ],
+          "flood_half": [
+            0.4,
+            0.325,
+            0.6285
+          ],
+          "stall_rpm": 1600,
+          "gear_ratios": [
+            4.0,
+            2.6,
+            1.6,
+            1.0
+          ],
+          "reverse_ratios": [
+            -1.0
+          ],
+          "differential_ratio": 25,
+          "steer_max_deg": 36,
+          "steer_rate": 0.5,
+          "steer_torque": 150000,
+          "roll_max_deg": 10
+        },
+        "tow": {
+          "hitch": [
+            0.0,
+            0.0175,
+            -1.593
+          ],
+          "ask_reach": 4.0,
+          "keep_reach": 8.0
+        },
+        "vibration": {
+          "pack_s": 0.2,
+          "level_s": 0.3,
+          "drum_mm": 12,
+          "frame_mm": 5,
+          "rear_mm": 1.5,
+          "rise_s": 1.5,
+          "fall_s": 0.5,
+          "key_deg": 8,
+          "press_reach_s": 0.12,
+          "press_hold_s": 0.1,
+          "thumb_reach_deg": 60,
+          "thumb_bend_deg": 70
+        },
+        "cab": {
+          "fov_deg": 80,
+          "wheel_ratio": 15,
+          "lever_deg": 20,
+          "lever_s": 0.12
+        },
+        "soil": {
+          "rolling_resistance": 0.03,
+          "compact_depth": 0.6
+        }
+      }
+    },
+    "pickup-truck": {
+      "file": "machines/truck.toml",
+      "groups": {
+        "body": {
+          "mass": 2600,
+          "chassis_half": [
+            1.0,
+            0.29,
+            2.8
+          ],
+          "front_nose": [
+            0.85,
+            0.45
+          ],
+          "mesh_offset": [
+            0.0,
+            -0.91,
+            0.26
+          ],
+          "cab_half": [
+            0.95,
+            0.46,
+            0.64
+          ],
+          "cab_offset": [
+            0.0,
+            0.75,
+            0.76
+          ],
+          "hood_half": [
+            0.93,
+            0.215,
+            0.6
+          ],
+          "hood_offset": [
+            0.0,
+            0.505,
+            2.0
+          ],
+          "cab_seat": [
+            0.42,
+            0.92,
+            0.62
+          ],
+          "sill_seat": 0,
+          "center_of_mass": [
+            0.0,
+            -0.31,
+            0.26
+          ]
+        },
+        "bed": {
+          "cargo": true
+        },
+        "wheels": {
+          "front_axle_z": 1.9235,
+          "rear_axle_z": -1.4035,
+          "axle_y": -0.243,
+          "track": 1.67,
+          "radius": 0.49,
+          "width": 0.31,
+          "mass": 90,
+          "suspension_min": 0.05,
+          "suspension_max": 0.304,
+          "suspension_freq": 1.4,
+          "suspension_damping": 0.4,
+          "tyre_freq": 3.3,
+          "friction": 1.0,
+          "longitudinal_friction": 0.5,
+          "lateral_friction": 0.5,
+          "slide_shear": 1.0,
+          "wear": 2,
+          "tyre_pressure": 200,
+          "shear_gain": 5
+        },
+        "drive": {
+          "engine_torque": 650,
+          "engine_min_rpm": 700,
+          "engine_max_rpm": 4500,
+          "start_s": 1.4,
+          "flood_center": [
+            0.0,
+            0.605,
+            1.97
+          ],
+          "flood_half": [
+            0.6,
+            0.075,
+            0.43
+          ],
+          "gear_ratios": [
+            4.0,
+            2.4,
+            1.5
+          ],
+          "reverse_ratios": [
+            -4.0
+          ],
+          "differential_ratio": 5.5,
+          "four_wheel_drive": true,
+          "limited_slip": 1.4,
+          "steer_max_deg": 35,
+          "steer_rate": 2.0,
+          "brake_torque": 5000,
+          "max_speed": 28,
+          "torque_curve": [
+            0.8,
+            1.0,
+            0.8
+          ],
+          "torque_peak_at": 0.66,
+          "shift_up_frac": 0.95,
+          "shift_down_idle": 1.5,
+          "engine_inertia": 0.6
+        },
+        "soil": {
+          "rolling_resistance": 0.025,
+          "compact_depth": 0.6
+        },
+        "winch": {
+          "mount": [
+            0.0,
+            -0.025,
+            2.875
+          ],
+          "rated": 73000,
+          "rate": 0.24,
+          "free_rate": 1.35,
+          "slack_n": 2000,
+          "spool_n": 30,
+          "max_length": 25,
+          "rope_radius": 0.0125,
+          "rope_kg_m": 1.0,
+          "rope_kn": 3600,
+          "remote_mount": [
+            1.0,
+            0.55,
+            0.18
+          ],
+          "slide_rate": 1.0,
+          "slide_bite": 500,
+          "clip_look_deg": 8.0,
+          "clip_offer_m": 2.0,
+          "home_m": 0.12,
+          "home_ease_s": 0.3
+        },
+        "rings": {
+          "length": 0.09,
+          "damping": 0.12,
+          "max_deg": 170,
+          "tug": 10
+        },
+        "cab": {
+          "fov_deg": 80,
+          "wheel_ratio": 5.3,
+          "shift_reach_s": 0.25,
+          "shift_throw_s": 0.3,
+          "shift_sweep_deg": 16,
+          "shift_pull_deg": 6,
+          "shift_lift": 0.04,
+          "wheel_rate_deg": 365,
+          "pedal_deg": 12,
+          "lever_s": 0.08,
+          "seat_travel": 0,
+          "gauge_sweep_deg": 270,
+          "speed_full_kmh": 145,
+          "rev_full": 4500,
+          "gauge_s": 0.15,
+          "hand_over_deg": 120,
+          "hand_down_deg": 105,
+          "hand_gap_deg": 30,
+          "hand_move_s": 0.22,
+          "hand_still_s": 0.6,
+          "hand_fast_from": 200,
+          "hand_fast_at": 365,
+          "hand_down_fast_deg": 150,
+          "hand_move_fast_s": 0.14,
+          "hand_lift_over": 0.06,
+          "hand_lift_under": 0.02,
+          "hand_open": 0.8,
+          "hand_elbow": 0.6,
+          "belt_length": 0.08,
+          "belt_damping": 0.15,
+          "belt_max_deg": 35
+        },
+        "camera": {
+          "speed_full": 25
+        },
+        "wipers": {
+          "sweep_deg": 118,
+          "period_s": 1.3
+        },
+        "warning_light": {
+          "at": [
+            0.0,
+            2.235,
+            0.23
+          ]
+        },
+        "tow": {
+          "hitch": [
+            0.0,
+            -0.34,
+            -3.09
+          ],
+          "ask_reach": 4.0,
+          "keep_reach": 8.0
+        }
+      }
+    },
+    "hooklift-truck": {
+      "file": "machines/hooklift.toml",
+      "groups": {
+        "body": {
+          "mass": 10500,
+          "chassis_half": [
+            1.0,
+            0.3,
+            4.13
+          ],
+          "mesh_offset": [
+            0.0,
+            -1.02,
+            0.095
+          ],
+          "cab_half": [
+            1.1,
+            0.92,
+            1.15
+          ],
+          "cab_offset": [
+            0.0,
+            1.22,
+            2.88
+          ],
+          "cab_seat": [
+            0.55,
+            1.45,
+            3.3
+          ],
+          "center_of_mass": [
+            0.0,
+            -0.1,
+            0.62
+          ]
+        },
+        "wheels": {
+          "front_axle_z": 2.6375,
+          "mid_axle_z": -1.7625,
+          "rear_axle_z": -3.1325,
+          "axle_y": -0.3196,
+          "track": 2.06,
+          "radius": 0.54,
+          "width": 0.315,
+          "tandem_width": 0.63,
+          "tandem_track": 1.86,
+          "lift_height": 0.18,
+          "lift_rate": 0.1,
+          "mass": 140,
+          "suspension_min": 0.05,
+          "suspension_max": 0.2708,
+          "suspension_freq": 1.5,
+          "suspension_damping": 0.4,
+          "tyre_freq": 3.0,
+          "friction": 1.0,
+          "wear": 3,
+          "tyre_pressure": 700
+        },
+        "drive": {
+          "engine_torque": 2000,
+          "engine_min_rpm": 600,
+          "engine_max_rpm": 2100,
+          "start_s": 1.4,
+          "flood_center": [
+            1.0,
+            1.695,
+            1.665
+          ],
+          "flood_half": [
+            0.11,
+            0.125,
+            0.09
+          ],
+          "gear_ratios": [
+            6.0,
+            3.6,
+            2.2,
+            1.4,
+            1.0
+          ],
+          "reverse_ratios": [
+            -6.0
+          ],
+          "differential_ratio": 4.5,
+          "four_wheel_drive": false,
+          "axles": 3,
+          "limited_slip": 1.4,
+          "steer_max_deg": 35,
+          "steer_rate": 1.0,
+          "brake_torque": 9000,
+          "max_speed": 22,
+          "engine_inertia": 3,
+          "ranges": [
+            0.075,
+            0.35,
+            1.0
+          ],
+          "range_start": 2,
+          "range_box": true
+        },
+        "soil": {
+          "rolling_resistance": 0.02,
+          "compact_depth": 0.6
+        },
+        "arm": {
+          "tip_pivot": [
+            0.0,
+            0.06,
+            -3.915
+          ],
+          "leg_pivot": [
+            0.0,
+            0.15,
+            -2.955
+          ],
+          "lock_at": [
+            0.0,
+            0.3,
+            -2.725
+          ],
+          "lock_lift": 0.1,
+          "extend": 1.75,
+          "tip_max_deg": 55,
+          "swing_max_deg": 140,
+          "tip_mass": 800,
+          "leg_mass": 1000,
+          "slide_mass": 500,
+          "ram_base": [
+            0.22,
+            0.15,
+            1.245
+          ],
+          "ram_pin": [
+            0.22,
+            0.0,
+            1.2
+          ],
+          "ram_force": 900000,
+          "swing_lever": 0.8,
+          "tip_lever": 1.0,
+          "swing_rate": 0.25,
+          "tip_rate": 0.15,
+          "slide_force": 200000,
+          "slide_rate": 0.4,
+          "ram_damping": 3,
+          "sharpness": 0.15,
+          "hook_point": [
+            0.0,
+            1.82,
+            4.07
+          ],
+          "hook_inner": 0.085,
+          "hook_outer": 0.18,
+          "hook_half_width": 0.07,
+          "mouth_from_deg": -35,
+          "mouth_to_deg": 49,
+          "latch_open_deg": 120
+        },
+        "plow": {
+          "mount": [
+            0.0,
+            -1.02,
+            4.304
+          ],
+          "reach": 0.4,
+          "facing_deg": 15
+        },
+        "implements": {
+          "ask_reach": 4.0,
+          "keep_reach": 8.0
+        },
+        "wipers": {
+          "sweep_deg": 118,
+          "period_s": 1.3
+        }
+      }
+    },
+    "dirt-bike": {
+      "file": "machines/dirtbike.toml",
+      "groups": {
+        "dirtbike": {
+          "mass": 190,
+          "wheelbase": 1.43,
+          "thrust": 4840,
+          "power": 35000,
+          "brake": 1500,
+          "frame_half": [
+            0.16,
+            0.24,
+            0.48
+          ],
+          "crash_front": [
+            5,
+            6,
+            7
+          ],
+          "front_friction": 1.0,
+          "front_kg": 12,
+          "fork_friction_nm": 3,
+          "com": [
+            0.0,
+            0.18,
+            -0.03
+          ],
+          "pitch_inertia": 50,
+          "rider_shift": 0.1,
+          "rider_shift_back": 0.75,
+          "rider_hold_shift": 0.6,
+          "shift_fade_deg": 20,
+          "air_lean_dps2": 380,
+          "wet_keep": 0.7,
+          "rider_hold_deg": 10,
+          "rider_hold_dps": 60,
+          "lean_rate": 3.63,
+          "lean_ease_s": 0.25,
+          "tug_s": 0.3,
+          "lean_release": 0.85,
+          "rider_lean_deg": 15,
+          "rider_lean_back_deg": 40,
+          "rider_lean_back_hips_m": 0.15,
+          "rider_counter_lean": 0,
+          "wheel_inertia": 0.5,
+          "cd_area": 0.6,
+          "gear_speeds": [
+            11,
+            15,
+            19.5,
+            24,
+            28,
+            33
+          ],
+          "shift_up_frac": 0.95,
+          "shift_down_frac": 0.5,
+          "shift_time": 0.15,
+          "limiter_band": 300,
+          "engine_inertia": 0.01,
+          "air_mix": 0,
+          "air_from": 0.2,
+          "air_band": 0.5,
+          "tip_from_deg": 30,
+          "tip_band_deg": 26,
+          "tip_hold_deg": 27,
+          "tip_fade_deg": 15,
+          "endo_from_deg": 30,
+          "endo_band_deg": 10,
+          "endo_hold_deg": 0,
+          "endo_fade_deg": 10,
+          "tip_mix": 0.03,
+          "endo_mix": 0.06,
+          "engine_brake": 220,
+          "pitch_mix": 0.15,
+          "pitch_mix_lean": 0.05,
+          "max_bank_deg": 55,
+          "bank_rate_dps": 180,
+          "roll_rate_dps": 180,
+          "roll_lag_s": 0,
+          "roll_spring_hz": 1.5,
+          "max_steer_deg": 35,
+          "max_yaw_dps": 80,
+          "steer_show_deg": 10,
+          "yaw_inertia": 40,
+          "side_slip": 0.14,
+          "side_grip": 0.7,
+          "turn_mix": 0.35,
+          "side_mix": 0.165,
+          "slide_yaw": 0,
+          "handbrake": 2500,
+          "handbrake_front": 175,
+          "handbrake_slide": 0.5,
+          "handbrake_yaw": 0.3,
+          "limit_from": 1,
+          "limit_speed": 5,
+          "limit_slip_deg": 10,
+          "limit_hold": 0.15,
+          "limit_turn_mix": 0.5,
+          "limit_rear_give": 0.3,
+          "limit_counter_deg": 15,
+          "air_turn_mix": 0.165,
+          "scrub_yaw": 1.0,
+          "scrub_slide": 0.5,
+          "whip_yaw_dps": 270,
+          "whip_yaw_dps2": 240,
+          "whip_lay_deg": 35,
+          "knob_pressure": 350,
+          "rear_print": 0.04,
+          "rear_print_pack": 0.8,
+          "bear_cone_deg": 72,
+          "hold_dv": 17.55,
+          "walk_back_ms": 1.5,
+          "walk_back_n": 700,
+          "walk_stride_m": 1.36,
+          "walk_lift": 1.275,
+          "walk_stand": 0.0,
+          "walk_reach": 0.93,
+          "walk_toe_deg": 35,
+          "walk_twist_deg": 55,
+          "walk_look_deg": 60,
+          "walk_look_band_m": 1.0,
+          "walk_look_s": 0.6,
+          "walk_s": 0.3,
+          "catch_friction": 0.6,
+          "upturn_deg": 65,
+          "crash_friction": 0.6,
+          "crash_land": 43.92,
+          "crashes": true,
+          "rider_mass": 80,
+          "crash_kick": 2,
+          "up_speed": 0.5,
+          "up_after_s": 3,
+          "cargo_friction": 0.9
+        },
+        "rider": {
+          "up_hz": 2.5,
+          "fore_hz": 1.5,
+          "side_hz": 1.5,
+          "damping": 0.55,
+          "travel_m": 0.161,
+          "hips_share": 0.35,
+          "chest_m": 0.45,
+          "head_keep": 0.6,
+          "stand_up_hz": 1.6,
+          "stand_travel_m": 0.22,
+          "weighs": true,
+          "look_s": 1.0,
+          "back_look_s": 0.35,
+          "stand_jolt": 1.0,
+          "react_g": 1.2,
+          "stand_from_ms": 3,
+          "hold_s": 1.2,
+          "back_from_deg": 12,
+          "back_full_deg": 25,
+          "corner_full_dps": 35,
+          "corner_fade_ms": 9,
+          "corner_until_ms": 16,
+          "stand_s": 0.35,
+          "sit_s": 0.6,
+          "corner_s": 0.3,
+          "foot_clear_m": 0.1,
+          "dab_from_ms": 0.5,
+          "dab_s": 0.4,
+          "dab_out_m": 0.34,
+          "dab_ahead_m": 0.05,
+          "dab_ankle_m": 0.13,
+          "dab_toe_deg": 20,
+          "dab_hips_m": 0.08,
+          "dab_lean_deg": 8,
+          "brace_s": 0.3,
+          "brace_up_m": 0.06,
+          "brace_take_s": 0.15,
+          "gaze_s": 0.5,
+          "gaze_most_deg": 45,
+          "gaze_lag_s": 0.2,
+          "mount_s": 0.8,
+          "mount_ease_s": 0.25,
+          "get_off_ms": 1.0,
+          "kick_rise_s": 0.35,
+          "kick_down_s": 0.3,
+          "kick_stroke_deg": 100,
+          "kick_back_s": 0.2,
+          "kick_sit_s": 0.4,
+          "kick_land_s": 0.1
+        },
+        "wheels": {
+          "axle_y": -0.2,
+          "radius": 0.33,
+          "width": 0.12,
+          "mass": 6,
+          "suspension_min": 0.03,
+          "suspension_max": 0.28,
+          "suspension_freq": 2.4,
+          "suspension_damping": 0.8,
+          "friction": 1.1,
+          "longitudinal_friction": 1.3,
+          "lateral_friction": 1.3,
+          "wear": 1,
+          "bump_stiffness": 150000,
+          "bump_damping": 6000,
+          "roost_angle_deg": 40,
+          "tyre_pressure": 100,
+          "shear_gain": 10
+        },
+        "drive": {
+          "engine_min_rpm": 1400,
+          "engine_max_rpm": 8000,
+          "start_s": 0.13,
+          "flood_center": [
+            0.0,
+            0.09,
+            -0.36
+          ],
+          "flood_half": [
+            0.1,
+            0.09,
+            0.15
+          ]
+        },
+        "soil": {
+          "rolling_resistance": 0.015,
+          "compact_depth": 0.08
+        },
+        "camera": {
+          "speed_full": 30,
+          "distance_scale": 0.5
+        },
+        "stand": {
+          "foot": [
+            0.3,
+            -0.6375,
+            -0.1
+          ],
+          "axis": [
+            0.9102,
+            0.3895,
+            0.1405
+          ],
+          "fold_deg": 103.34,
+          "cargo_com": [
+            0.1,
+            -0.5,
+            -0.03
+          ],
+          "catch_deg": 3.0
+        }
+      }
+    },
+    "track-feeder": {
+      "file": "machines/feeder.toml",
+      "groups": {
+        "body": {
+          "mass": 20500,
+          "base_half": [
+            0.85,
+            0.25,
+            1.7
+          ]
+        },
+        "wheels": {
+          "axle_y": -0.3,
+          "radius": 0.36,
+          "width": 0.4,
+          "suspension_min": 0.05,
+          "suspension_max": 0.15,
+          "suspension_freq": 3.0,
+          "suspension_damping": 0.8,
+          "friction": 1.0,
+          "wear": 3,
+          "flat_length": 0.546667,
+          "shear_gain": 1
+        },
+        "tracks": {
+          "x": 1.175,
+          "road_wheels": 7,
+          "wheel_spacing": 0.546667,
+          "longitudinal_friction": 1.5,
+          "lateral_friction": 0.75
+        },
+        "drive": {
+          "rimpull": 176000,
+          "stroke_s": 0.3,
+          "brake_rise_s": 0.1,
+          "power": 51750,
+          "top_speed": 0.92,
+          "engine_min_rpm": 900,
+          "engine_max_rpm": 2200,
+          "stall_rpm": 1700,
+          "start_s": 0.45,
+          "flood_center": [
+            -1.45,
+            0.9,
+            -2.6
+          ],
+          "flood_half": [
+            0.015,
+            0.275,
+            0.6
+          ]
+        },
+        "chassis": {
+          "pivot": [
+            0.0,
+            0.19,
+            0.8
+          ],
+          "mass": 9500,
+          "com": [
+            0.0,
+            0.35,
+            -4.0
+          ],
+          "tilt_min_deg": -3,
+          "tilt_max_deg": 5,
+          "tilt_start_deg": 0,
+          "tilt_rate": 0.05,
+          "tilt_torque": 1500000,
+          "frame_center": [
+            0,
+            -0.15,
+            2.6374
+          ],
+          "frame_half": [
+            0.78,
+            0.21,
+            2.8874
+          ],
+          "pack_center": [
+            -1.15,
+            0.725,
+            -2.675
+          ],
+          "pack_half": [
+            0.29,
+            0.675,
+            0.825
+          ]
+        },
+        "hopper": {
+          "u": [
+            -0.2,
+            4.35
+          ],
+          "wall_h": 1.25,
+          "wall_x": 1.4,
+          "skirt_x": 0.58,
+          "plate": 0.06,
+          "wing_max_deg": 106.2,
+          "wing_rate": 0.6,
+          "wing": 1.16,
+          "wing_x": 2.21,
+          "heap_deg": 38
+        },
+        "feed": {
+          "rate_lps": 160,
+          "belt_area_m2": 0.08,
+          "feeder_area_m2": 0.4,
+          "buffer_l": 30,
+          "rider_lift_m": 0.07,
+          "feeder_rider_lift_m": 0.06,
+          "hood_front_m": 0.4,
+          "hood_foot_m": -0.47,
+          "rock_d_m": 2.0,
+          "rock_w_m": 2.5,
+          "transfer_back_m": 0.35,
+          "hood_back_m": 0.45
+        },
+        "boom": {
+          "pin": [
+            0.0,
+            0.82,
+            -0.67
+          ],
+          "mass": 3500,
+          "half": [
+            0.8,
+            0.35,
+            5.4
+          ],
+          "center": [
+            0.0,
+            0.0,
+            4.2
+          ],
+          "raise_min_deg": 2,
+          "raise_max_deg": 25,
+          "raise_start_deg": 18,
+          "raise_rate": 0.06,
+          "raise_torque": 1200000
+        },
+        "head": {
+          "hinge": [
+            0.0,
+            0.55,
+            9.6
+          ],
+          "mass": 1500,
+          "half": [
+            0.75,
+            0.35,
+            3.93
+          ],
+          "center": [
+            0.0,
+            -0.55,
+            3.93
+          ],
+          "fold_max_deg": 178,
+          "fold_rate": 0.24,
+          "fold_torque": 400000
+        },
+        "belt": {
+          "speed": 2.5,
+          "feeder_speed": 0.5,
+          "takeup_rate": 0.1,
+          "rise_s": 0.3
+        },
+        "cab": {
+          "stand": [
+            1.37,
+            0.225,
+            -2.65
+          ],
+          "yaw_deg": -90,
+          "eye": 1.62,
+          "eye_ahead": 0.08,
+          "view_yaw_deg": 20,
+          "lever_deg": 20,
+          "lever_s": 0.08,
+          "fov_deg": 80,
+          "hand_ease_s": 0.25,
+          "hand_linger_s": 1.0,
+          "hand_lift_m": 0.07,
+          "hand_back_m": 0.06,
+          "elbow": [
+            0.5,
+            -1.0,
+            -0.35
+          ],
+          "elbow_share": 0.7
+        },
+        "camera": {
+          "distance_scale": 1.8
+        },
+        "soil": {
+          "rolling_resistance": 0.05,
+          "compact_depth": 0.6
+        }
+      }
+    },
+    "wheeled-crusher": {
+      "file": "machines/wheeled_crusher.toml",
+      "groups": {
+        "frame": {
+          "mass": 15000,
+          "center_of_mass": [
+            0.0,
+            1.85,
+            0.3
+          ],
+          "eye": [
+            0.0,
+            1.04,
+            5.3
+          ],
+          "reach": 0.3,
+          "reach_y": 0.5,
+          "draw_rate": 0.5,
+          "yaw_max_deg": 75,
+          "pitch_max_deg": 25,
+          "roll_max_deg": 15,
+          "rails_half": [
+            0.65,
+            0.16,
+            2.875
+          ],
+          "rails_at": [
+            0.0,
+            1.02,
+            0.075
+          ],
+          "drawbar_half": [
+            0.25,
+            0.07,
+            1.175
+          ],
+          "drawbar_at": [
+            0.0,
+            1.0,
+            4.125
+          ],
+          "jack_half": [
+            0.15,
+            0.25,
+            0.15
+          ],
+          "jack_at": [
+            0.0,
+            0.95,
+            3.25
+          ],
+          "leg_travel": 1.0,
+          "leg_rate": 0.1
+        },
+        "wheels": {
+          "radius": 0.672,
+          "width": 0.6,
+          "rim_radius": 0.337,
+          "track": 2.0,
+          "hub_y": 0.672,
+          "axle_z": [
+            0.78,
+            -0.78
+          ],
+          "mass": 150,
+          "bogie_rate": 0.6,
+          "bogie_max_deg": 15,
+          "brake_torque": 12000
+        },
+        "hopper": {
+          "mouth_half": [
+            0.85,
+            0.55
+          ],
+          "mouth_y": 2.4,
+          "top_half": [
+            1.39,
+            1.4
+          ],
+          "top_y": 2.89,
+          "flare": [
+            0.15,
+            0.2
+          ],
+          "flare_end": [
+            0.4,
+            0.2
+          ],
+          "plate": 0.06
+        },
+        "legs": {
+          "x": 1.2,
+          "z": [
+            -2.55,
+            3.05
+          ],
+          "foot_half": [
+            0.34,
+            0.25,
+            0.34
+          ],
+          "pad_pivot": 0.06,
+          "pad_max_deg": 15,
+          "pad_rate_deg": 60,
+          "foot_up": 0.5,
+          "travel": 1.0,
+          "rate": 0.1,
+          "out_m": 0.6,
+          "out_rate": 0.5,
+          "lift_m": 0.03,
+          "tolerance_m": 0.01
+        },
+        "run": {
+          "jaw_rpm": 280,
+          "spin_up_s": 4,
+          "swing_deg": 2,
+          "belt_speed": 3.0,
+          "shake_mm": 15,
+          "shake_hz": 12,
+          "shake_axis": [
+            0.0,
+            0.954,
+            0.298
+          ],
+          "walk_mps": 0.3,
+          "hop_mps": 0.9,
+          "hop_s": 0.35,
+          "hop_spin": 0.8,
+          "hop_in": 0.5,
+          "hop_starved": 2.0,
+          "starved_s": 3.0
+        },
+        "engine": {
+          "idle_rpm": 900,
+          "rated_rpm": 1900,
+          "stall_rpm": 1500,
+          "start_s": 2.0
+        },
+        "jaw": {
+          "fixed_top": [
+            2.34,
+            -0.55
+          ],
+          "fixed_foot": [
+            1.32,
+            -0.18
+          ],
+          "swing_top": [
+            2.34,
+            0.55
+          ],
+          "swing_foot": [
+            1.32,
+            -0.03
+          ]
+        },
+        "crush": {
+          "rate_lps": 240,
+          "yield": 2.0,
+          "break_parts": 3,
+          "break_least_m3": 0.8,
+          "whole_m3": 0.8,
+          "break_s": 1.5,
+          "break_lift_m": 0.2,
+          "break_throw": 0.1,
+          "draw_lps": 120,
+          "mouth_w_m": 2.1,
+          "mouth_d_m": 1.7,
+          "mouth_reach_m": 0.3,
+          "mouth_lift_m": 0.6,
+          "main_area_m2": 0.14,
+          "rider_lift_m": 0.05,
+          "hood_front_m": 0.55,
+          "hood_foot_m": -0.5
+        },
+        "panel": {
+          "control_at": [
+            1.48,
+            1.72,
+            0.5
+          ],
+          "button_at": [
+            1.49,
+            1.75,
+            1.54
+          ],
+          "button_press": 0.02,
+          "reach": 1.4,
+          "reach_up": 2.5
+        }
+      }
+    },
+    "screener": {
+      "file": "machines/screener.toml",
+      "groups": {
+        "frame": {
+          "mass": 9000,
+          "center_of_mass": [
+            0.0,
+            1.43,
+            0.11
+          ],
+          "eye": [
+            0.0,
+            1.04,
+            5.4
+          ],
+          "reach": 0.3,
+          "reach_y": 0.5,
+          "draw_rate": 0.5,
+          "yaw_max_deg": 75,
+          "pitch_max_deg": 25,
+          "roll_max_deg": 15,
+          "rails_half": [
+            0.58,
+            0.1,
+            2.05
+          ],
+          "rails_at": [
+            0.0,
+            0.58,
+            0.2
+          ],
+          "drawbar_half": [
+            0.4,
+            0.08,
+            1.05
+          ],
+          "drawbar_at": [
+            0.0,
+            0.58,
+            3.25
+          ],
+          "jack_half": [
+            0.15,
+            0.25,
+            0.15
+          ],
+          "jack_at": [
+            0.66,
+            0.95,
+            4.4
+          ],
+          "leg_travel": 1.0,
+          "leg_rate": 0.1
+        },
+        "wheels": {
+          "radius": 0.8,
+          "width": 0.6,
+          "rim_radius": 0.401,
+          "track": 2.92,
+          "hub_y": 0.8,
+          "axle_z": [
+            -0.5
+          ],
+          "mass": 350,
+          "brake_torque": 14000
+        },
+        "hopper": {
+          "z": -0.2,
+          "mouth_half": [
+            0.95,
+            1.65
+          ],
+          "mouth_y": 1.86,
+          "top_half": [
+            1.0,
+            1.7
+          ],
+          "top_y": 2.14,
+          "flare": [
+            0.18,
+            0.14
+          ],
+          "flare_end": [
+            0.12,
+            0.14
+          ],
+          "plate": 0.06,
+          "tilt_deg": 20
+        },
+        "legs": {
+          "x": 1.34,
+          "z": [
+            -1.6,
+            2.25
+          ],
+          "foot_half": [
+            0.34,
+            0.25,
+            0.34
+          ],
+          "pad_pivot": 0.06,
+          "pad_max_deg": 15,
+          "pad_rate_deg": 60,
+          "foot_up": 0.5,
+          "travel": 1.25,
+          "rate": 0.12,
+          "lift_m": 0.03,
+          "tolerance_m": 0.01
+        },
+        "run": {
+          "spin_up_s": 4,
+          "belt_speed": 2.0,
+          "shake_mm": 12,
+          "shake_hz": 12,
+          "shake_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "walk_mps": 0.3,
+          "hop_mps": 0.9,
+          "hop_s": 0.35,
+          "hop_spin": 0.8,
+          "hop_in": 0.0
+        },
+        "engine": {
+          "idle_rpm": 900,
+          "rated_rpm": 1900,
+          "stall_rpm": 1500,
+          "start_s": 2.0
+        },
+        "screen": {
+          "overs_s": 6,
+          "fines_s": 2.5,
+          "deck_m3": 0.8,
+          "draw_lps": 120,
+          "main_area_m2": 0.08,
+          "rider_lift_m": 0.05,
+          "hood_front_m": 0.55,
+          "hood_foot_m": -0.5,
+          "fold_pivot": [
+            0.0,
+            0.98,
+            2.42
+          ],
+          "fold_axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "fold_deg": 56,
+          "fold_rate_deg": 8
+        },
+        "panel": {
+          "control_at": [
+            1.31,
+            1.55,
+            1.78
+          ],
+          "button_at": [
+            1.23,
+            1.1,
+            0.72
+          ],
+          "fold_at": [
+            -1.23,
+            1.1,
+            1.02
+          ],
+          "button_press": 0.02,
+          "reach": 1.4,
+          "reach_up": 2.5
+        }
+      }
+    },
+    "forward-station": {
+      "file": "machines/forward_station.toml",
+      "groups": {
+        "frame": {
+          "mass": 2000,
+          "center_of_mass": [
+            0.0,
+            1.25,
+            0.21
+          ],
+          "eye": [
+            0.0,
+            0.57,
+            4.2
+          ],
+          "reach": 0.3,
+          "reach_y": 0.5,
+          "draw_rate": 0.5,
+          "yaw_max_deg": 75,
+          "pitch_max_deg": 30,
+          "roll_max_deg": 20,
+          "rails_half": [
+            1.22,
+            0.075,
+            2.3
+          ],
+          "rails_at": [
+            0.0,
+            0.855,
+            0.4
+          ],
+          "drawbar_half": [
+            0.08,
+            0.06,
+            0.63
+          ],
+          "drawbar_at": [
+            0.0,
+            0.63,
+            3.33
+          ],
+          "rack_half": [
+            1.219,
+            1.2955,
+            1.4955
+          ],
+          "rack_at": [
+            0.0,
+            2.2255,
+            -0.4045
+          ],
+          "jack_half": [
+            0.1,
+            0.03,
+            0.1
+          ],
+          "jack_at": [
+            0.0,
+            0.48,
+            3.45
+          ],
+          "leg_travel": 1.0,
+          "leg_rate": 0.1
+        },
+        "wheels": {
+          "radius": 0.4,
+          "width": 0.3,
+          "rim_radius": 0.22,
+          "track": 2.0,
+          "tyre_freq": 3.0,
+          "tyre_pressure": 350,
+          "hub_y": 0.4,
+          "axle_z": [
+            0.5,
+            -0.5
+          ],
+          "mass": 40,
+          "bogie_rate": 0.6,
+          "bogie_max_deg": 4,
+          "brake_torque": 3000
+        }
+      }
+    },
+    "wheel-loader": {
+      "file": "machines/medium_loader.toml",
+      "groups": {
+        "body": {
+          "mass_front": 2900,
+          "mass_rear": 7120,
+          "rear_com_z": -1.0,
+          "front_half": [
+            0.9,
+            0.5,
+            0.85
+          ],
+          "rear_half": [
+            0.98,
+            0.65,
+            1.8
+          ],
+          "hinge_front_z": -0.8,
+          "hinge_rear_z": 1.0,
+          "cab_seat": [
+            0.0,
+            1.73,
+            0.35
+          ]
+        },
+        "wheels": {
+          "front_axle_z": 0.4,
+          "rear_axle_z": -0.8,
+          "axle_y": -0.241,
+          "hub_y": -0.366,
+          "track": 1.9,
+          "radius": 0.75,
+          "width": 0.53,
+          "tyre_freq": 3.0,
+          "tyre_damping": 0.6,
+          "rim_radius": 0.3175,
+          "friction": 1.0,
+          "wear": 4,
+          "keyed": 1.0,
+          "tyre_pressure": 300,
+          "shear_gain": 1
+        },
+        "drive": {
+          "rimpull": 120000,
+          "rise_s": 0.5,
+          "brake_rise_s": 0.1,
+          "power": 95000,
+          "top_speed": 14.0,
+          "ranges": [
+            0.15,
+            0.3,
+            0.55,
+            1.0
+          ],
+          "range_start": 3,
+          "engine_brake": 0,
+          "engine_drag": 30000,
+          "engine_drag_speed": 2.0,
+          "engine_min_rpm": 800,
+          "engine_max_rpm": 2000,
+          "start_s": 0.45,
+          "flood_center": [
+            0.0,
+            1.095,
+            -0.8
+          ],
+          "flood_half": [
+            0.25,
+            0.075,
+            0.4
+          ],
+          "stall_rpm": 1500,
+          "gear_ratios": [
+            6.75,
+            3.37,
+            1.81,
+            1.1
+          ],
+          "reverse_ratios": [
+            -1.1
+          ],
+          "differential_ratio": 25,
+          "steer_max_deg": 40,
+          "steer_rate": 0.9,
+          "steer_torque": 160000,
+          "roll_max_deg": 13,
+          "roll_rate": 1.0,
+          "roll_friction": 0.03,
+          "roll_spring": 10.0,
+          "roll_spring_from_deg": 8,
+          "roll_spring_to_deg": 15
+        },
+        "arm": {
+          "pivot": [
+            0.0,
+            0.9,
+            -0.25
+          ],
+          "length": 2.383044,
+          "lift_min_deg": -42,
+          "lift_max_deg": 48.5,
+          "lift_rate": 0.2925,
+          "mass": 950,
+          "tilt_lever": 1.8,
+          "tilt_min_deg": -56,
+          "tilt_max_deg": 46,
+          "tilt_rate": 0.94,
+          "lift_force": 130000,
+          "lift_rev": 0.35,
+          "lift_strain_rev": 0.45,
+          "float_force": 17000,
+          "float_damping": 60000,
+          "tilt_force": 160400,
+          "hold_gain": 3,
+          "hold_release": 0.1,
+          "hold_step": 0.02,
+          "hold_offset_max": 3.0,
+          "hold_ride": 0.5,
+          "hold_tip_deg": 10
+        },
+        "bucket": {
+          "half_width": 1.17,
+          "depth": 1.25,
+          "wall_height": 0.8,
+          "heap": 0.0,
+          "sharpness": 0.02,
+          "load_half_width": 1.3,
+          "floor_y": 0.025,
+          "back_z": 0.01,
+          "lip_z": 1.265,
+          "guard_back": [
+            -0.043,
+            0.498
+          ],
+          "guard_front": [
+            0.667,
+            0.988
+          ],
+          "strike_lip": [
+            1.265,
+            -0.03
+          ]
+        },
+        "blade": {
+          "width": 4.29,
+          "height": 1.1,
+          "thickness": 0.07,
+          "sharpness": 0.02,
+          "friction": 0.05,
+          "angle_max_deg": 35,
+          "angle_rate": 0.6
+        },
+        "attachments": {
+          "bucket_mass": 900,
+          "plow_mass": 550,
+          "plow_frame_mass": 110,
+          "bucket_offset": [
+            0.0,
+            -0.32,
+            0.36
+          ],
+          "plow_offset": [
+            0.0,
+            -0.45,
+            1.1
+          ],
+          "plow_pivot": [
+            0.0,
+            -0.15,
+            0.8
+          ],
+          "plow_float_min_deg": -48
+        },
+        "bracket": {
+          "bar": [
+            0.0,
+            0.366,
+            0.15
+          ],
+          "mass": 450,
+          "release_lift_deg": -51,
+          "ear_color": [
+            0.48,
+            0.5,
+            0.52
+          ],
+          "ear_x": 0.465,
+          "seat_radius": 0.066,
+          "lock_reach": 0.3,
+          "assist_s": 0.5,
+          "ask_reach": 4.0,
+          "keep_reach": 8.0
+        },
+        "wipers": {
+          "sweep_deg": 91,
+          "period_s": 1.3
+        },
+        "warning_light": {
+          "at": [
+            -0.4,
+            2.255,
+            -0.04
+          ]
+        },
+        "soil": {
+          "rolling_resistance": 0.03,
+          "compact_depth": 0.6
+        },
+        "flipper": {
+          "mass": 1180,
+          "sharpness": 0.02,
+          "edge_sharpness": 0.05,
+          "load_half_width": 1.027,
+          "floor_y": 0.025,
+          "back_z": -0.057,
+          "lip_z": 1.508,
+          "guard_back": [
+            -0.033,
+            0.506
+          ],
+          "guard_front": [
+            0.605,
+            1.354
+          ],
+          "strike_lip": [
+            1.508,
+            -0.075
+          ],
+          "hinge_at": [
+            1.7341,
+            0.0,
+            1.4909
+          ],
+          "hinge_yaw_deg": 20.0,
+          "hinge_min_deg": 0,
+          "hinge_max_deg": 172,
+          "travel": 0.16,
+          "edge_at": [
+            1.64,
+            0.01,
+            1.589
+          ],
+          "tip_max_deg": 17.0,
+          "hinge_rate": 0.8,
+          "hinge_torque": 150000,
+          "hinge_mass": 3,
+          "flap_mass": 3,
+          "edge_mass": 10,
+          "slide_stiffness": 20000,
+          "slide_damping": 2000,
+          "tip_stiffness": 8000,
+          "tip_damping": 600
+        },
+        "forks": {
+          "mass": 500,
+          "sharpness": 0.085,
+          "size": [
+            1.9,
+            0.802,
+            1.485
+          ],
+          "heel": [
+            0,
+            -0.395,
+            0.42
+          ],
+          "tine_at": [
+            0.6,
+            0.305,
+            0.405
+          ],
+          "tine_travel": [
+            0.25,
+            0.85
+          ],
+          "tine_mass": 25,
+          "tine_rate": 0.15,
+          "tine_force": 20000
+        },
+        "jib": {
+          "mass": 350,
+          "heel": [
+            0,
+            -0.37,
+            1.0
+          ],
+          "eye": [
+            0,
+            0.74,
+            2.94
+          ]
+        }
+      }
+    },
+    "farm-tractor": {
+      "file": "machines/tractor.toml",
+      "groups": {
+        "body": {
+          "mass": 4400,
+          "chassis_half": [
+            0.34,
+            0.34,
+            1.7
+          ],
+          "mesh_offset": [
+            0.0,
+            -0.84,
+            -0.14
+          ],
+          "cab_half": [
+            0.63,
+            0.765,
+            0.785
+          ],
+          "cab_offset": [
+            0.0,
+            1.105,
+            -0.875
+          ],
+          "bonnet_half": [
+            0.5,
+            0.375,
+            0.875
+          ],
+          "bonnet_offset": [
+            0.0,
+            0.585,
+            0.785
+          ],
+          "cab_seat": [
+            0.0,
+            0.75,
+            -0.95
+          ],
+          "center_of_mass": [
+            0.0,
+            0.15,
+            -0.39
+          ]
+        },
+        "wheels": {
+          "front_axle_z": 1.11,
+          "rear_axle_z": -1.39,
+          "axle_y": -0.005,
+          "hub_y": -0.005,
+          "track": 1.8,
+          "radius": 0.835,
+          "width": 0.43,
+          "mass": 180,
+          "front_track": 1.6,
+          "front_radius": 0.63,
+          "front_width": 0.38,
+          "front_rim_radius": 0.305,
+          "front_hub_y": -0.21,
+          "roll_max_deg": 10,
+          "roll_rate": 2.0,
+          "roll_friction": 0.05,
+          "tyre_freq": 2.0,
+          "tyre_damping": 0.5,
+          "rim_radius": 0.48,
+          "friction": 1.0,
+          "wear": 3,
+          "tyre_pressure": 120,
+          "shear_gain": 5
+        },
+        "drive": {
+          "engine_torque": 420,
+          "engine_min_rpm": 800,
+          "engine_max_rpm": 2300,
+          "start_s": 1.4,
+          "flood_center": [
+            0.0,
+            0.845,
+            0.75
+          ],
+          "flood_half": [
+            0.35,
+            0.075,
+            0.8
+          ],
+          "gear_ratios": [
+            2.4,
+            1.65,
+            1.15,
+            0.8
+          ],
+          "reverse_ratios": [
+            -2.4
+          ],
+          "differential_ratio": 30,
+          "four_wheel_drive": true,
+          "limited_slip": 1.4,
+          "steer_max_deg": 45,
+          "steer_rate": 1.2,
+          "brake_torque": 5000,
+          "max_speed": 8.3,
+          "torque_curve": [
+            0.8,
+            1.0,
+            0.75
+          ],
+          "torque_peak_at": 0.5,
+          "shift_up_frac": 0.85,
+          "shift_down_idle": 1.5,
+          "engine_inertia": 0.8,
+          "ranges": [
+            0.4,
+            1.0
+          ],
+          "range_start": 1,
+          "range_box": true
+        },
+        "soil": {
+          "rolling_resistance": 0.03,
+          "compact_depth": 0.6
+        },
+        "linkage": {
+          "lower_pivot": [
+            0.3,
+            -0.39,
+            -1.59
+          ],
+          "lower_len": 1.0,
+          "ball_x": 0.4125,
+          "rod_at": 0.55,
+          "shaft": [
+            0.0,
+            0.41,
+            -1.7
+          ],
+          "arm_x": 0.37,
+          "arm_len": 0.42,
+          "theta_low_deg": -14.5,
+          "theta_high_deg": 45,
+          "arm_low_deg": -30,
+          "rate_deg": 15,
+          "top_pin": [
+            0.0,
+            0.16,
+            -1.78
+          ],
+          "top_len": 0.806
+        },
+        "plow": {
+          "mass": 950,
+          "axis": [
+            0.0,
+            0.2,
+            -0.41
+          ],
+          "mast": 0.61,
+          "lift_force": 35000,
+          "press_force": 15000,
+          "hold_force": 300000,
+          "hold_torque": 150000,
+          "flip_torque": 20000,
+          "flip_rate_deg": 60,
+          "sharpness": 0.02,
+          "reach": 0.5,
+          "landside_x": [
+            -0.285,
+            0.115,
+            0.515
+          ],
+          "tip": [
+            0.8,
+            1.7,
+            2.6
+          ],
+          "share_y": -0.65,
+          "plate_len": 0.8,
+          "plate_h": 0.7,
+          "plate_t": 0.06,
+          "yaw_deg": 35,
+          "lean_deg": 8,
+          "dig_deg": 4,
+          "landside_len": 0.7,
+          "landside_h": 0.6,
+          "beam_front": [
+            -0.754,
+            0.2,
+            -0.62
+          ],
+          "beam_back": [
+            0.495,
+            0.2,
+            -3.35
+          ],
+          "beam_half": 0.07,
+          "head_half": [
+            0.42,
+            0.3,
+            0.2
+          ],
+          "wheel_pivot": [
+            0.5681,
+            0.2,
+            -3.595
+          ],
+          "wheel_hub": [
+            0.7681,
+            -0.295,
+            -4.09
+          ],
+          "wheel_radius": 0.3,
+          "link_bind_deg": 45,
+          "ram_base": [
+            0.0,
+            0.82,
+            -0.4
+          ],
+          "crank_pin": [
+            0.2,
+            0.2,
+            -0.45
+          ]
+        },
+        "loader": {
+          "arm_pivot": [
+            0.565,
+            1.11,
+            0.21
+          ],
+          "top_pin": [
+            0.565,
+            1.3899,
+            0.2027
+          ],
+          "lift_base": [
+            0.565,
+            0.58,
+            0.16
+          ],
+          "lift_pin": [
+            0.565,
+            0.66,
+            1.13
+          ],
+          "elbow": [
+            0.565,
+            0.61,
+            1.86
+          ],
+          "plate_pivot": [
+            0.565,
+            0.76,
+            1.91
+          ],
+          "plate_top": [
+            0.565,
+            0.9556,
+            1.7376
+          ],
+          "plate_ram": [
+            0.705,
+            1.0624,
+            1.8946
+          ],
+          "bucket_pin": [
+            0.565,
+            -0.52,
+            2.46
+          ],
+          "tool_pin": [
+            0.705,
+            -0.3489,
+            2.4865
+          ],
+          "crank_pivot": [
+            0.705,
+            -0.4275,
+            2.2634
+          ],
+          "crank_ram": [
+            0.705,
+            -0.098,
+            2.427
+          ],
+          "crank_link": [
+            0.705,
+            -0.1736,
+            2.2363
+          ],
+          "tilt_ram": [
+            1.1986,
+            1.418
+          ],
+          "carrier_bar": [
+            0.0,
+            -0.002,
+            2.523
+          ],
+          "carrier_mass": 70,
+          "ear_x": 0.44,
+          "seat_radius": 0.096,
+          "lock_reach": 0.3,
+          "assist_s": 0.5,
+          "bracket_pin": [
+            0.565,
+            0.36,
+            0.18
+          ],
+          "stand_pivot": [
+            0.84,
+            -0.4275,
+            2.2634
+          ],
+          "stand_foot": [
+            0.84,
+            -0.758,
+            1.598
+          ],
+          "stand_deploy_deg": 88.44,
+          "stand_foot_half": [
+            0.08,
+            0.03,
+            0.06
+          ],
+          "frame_mass": 180,
+          "arm_mass": 380,
+          "bucket_mass": 250,
+          "arm_low_deg": -7.5,
+          "arm_flat_deg": -3.53,
+          "arm_high_deg": 70,
+          "lift_rate_deg": 14,
+          "tilt_rate_deg": 27,
+          "lift_torque": 55000,
+          "tilt_torque": 20000,
+          "ram_damping": 3,
+          "reach": 0.3,
+          "reach_y": 0.2,
+          "set_down_deg": 10,
+          "tower_half": [
+            0.065,
+            0.6,
+            0.195
+          ],
+          "tower_at": [
+            0.575,
+            -0.25,
+            -0.025
+          ],
+          "heel": [
+            0.0,
+            -0.705,
+            2.571
+          ],
+          "half_width": 1.0,
+          "depth": 0.72,
+          "wall_height": 0.78,
+          "heap": 0.15,
+          "sharpness": 0.02,
+          "load_half_width": 0.99,
+          "floor_y": 0.0,
+          "back_z": 0.02,
+          "lip_z": 0.72,
+          "guard_back": [
+            0.035,
+            0.78
+          ],
+          "guard_front": [
+            0.21,
+            0.8
+          ],
+          "strike_lip": [
+            0.72,
+            0.0
+          ],
+          "forks_mass": 150,
+          "forks_sharpness": 0.06,
+          "tine_at": [
+            0.32,
+            0.775,
+            0.1305
+          ],
+          "tine_travel": [
+            0.18,
+            0.58
+          ],
+          "tine_mass": 15,
+          "tine_rate": 0.12,
+          "tine_force": 10000
+        },
+        "trailer": {
+          "hitch": [
+            0.0,
+            -0.23,
+            -2.05
+          ]
+        },
+        "implements": {
+          "ask_reach": 4.0,
+          "keep_reach": 8.0
+        },
+        "camera": {
+          "speed_full": 8
+        },
+        "wipers": {
+          "sweep_deg": 133,
+          "period_s": 1.3
+        }
+      }
+    },
+    "tracked-carrier": {
+      "file": "machines/bandvagn.toml",
+      "groups": {
+        "body": {
+          "front_mass": 3100,
+          "rear_mass": 2100,
+          "com_y": -0.1,
+          "roll_mix": 0.02,
+          "roll_give_deg": 30,
+          "roll_give_band_deg": 10,
+          "base_half": [
+            0.8,
+            0.3,
+            1.14
+          ],
+          "cab_half": [
+            0.82,
+            0.66,
+            1.3
+          ],
+          "cab_hit_half": [
+            0.87,
+            0.66,
+            1.3
+          ],
+          "base_nose": [
+            0.3,
+            0.5
+          ],
+          "cab_nose": [
+            0.2,
+            0.5
+          ],
+          "cab_offset": [
+            0.0,
+            0.93,
+            0.0
+          ],
+          "cab_seat": [
+            0.48,
+            1.32,
+            0.46
+          ],
+          "sill_seat": 0
+        },
+        "paint_tints": {
+          "body": [
+            0.896243869,
+            0.373426734,
+            0.168018288
+          ],
+          "roof": [
+            0.891143312,
+            0.901306452,
+            0.854305825
+          ],
+          "stripe": [
+            0.968576617,
+            0.959346601,
+            0.843389171
+          ]
+        },
+        "wheels": {
+          "axle_y": -0.305,
+          "radius": 0.245,
+          "width": 0.62,
+          "suspension_min": 0.03,
+          "suspension_max": 0.17,
+          "suspension_freq": 2.6,
+          "suspension_damping": 0.8,
+          "friction": 1.0,
+          "wear": 1,
+          "flat_length": 0.363,
+          "shear_gain": 5
+        },
+        "tracks": {
+          "x": 0.615,
+          "road_wheels": 5,
+          "wheel_spacing": 0.47,
+          "front_wheel_z": -0.23,
+          "rear_wheel_z": -0.28,
+          "idler_ahead": 0.48,
+          "idler_y": -0.12,
+          "idler_radius": 0.225,
+          "longitudinal_friction": 1.5,
+          "lateral_friction": 1.0,
+          "inertia": 3.0,
+          "damping": 0.2,
+          "brake_torque": 2200
+        },
+        "drive": {
+          "rimpull": 40000,
+          "power": 120000,
+          "top_speed": 21.6,
+          "engine_min_rpm": 800,
+          "engine_max_rpm": 4500,
+          "start_s": 0.9,
+          "flood_center": [
+            0.0,
+            1.2,
+            -0.185
+          ],
+          "flood_half": [
+            0.28,
+            0.35,
+            1.245
+          ],
+          "stall_rpm": 2200,
+          "gear_ratios": [
+            3.5,
+            2.0,
+            1.1
+          ],
+          "reverse_ratios": [
+            -3.5
+          ]
+        },
+        "articulation": {
+          "front_z": -1.94,
+          "rear_z": 1.95,
+          "y": 0.06,
+          "steer_max_deg": 35,
+          "pitch_max_deg": 25,
+          "roll_max_deg": 30,
+          "steer_rate": 0.8,
+          "steer_torque": 35000,
+          "roll_damp": 3000
+        },
+        "float": {
+          "density": 1000,
+          "linear_drag": 0.5,
+          "angular_drag": 0.01,
+          "paddle": 80
+        },
+        "soil": {
+          "rolling_resistance": 0.025,
+          "compact_depth": 0.6
+        },
+        "tow": {
+          "hitch": [
+            0.0,
+            -0.045,
+            -1.715
+          ],
+          "ask_reach": 4.0,
+          "keep_reach": 8.0
+        },
+        "cab": {
+          "fov_deg": 80,
+          "wheel_ratio": 8,
+          "lever_deg": 25,
+          "pedal_deg": 16,
+          "lever_s": 0.08,
+          "seat_travel": 0,
+          "belt_length": 0.08,
+          "belt_damping": 0.15,
+          "belt_max_deg": 35,
+          "gauge_sweep_deg": 270,
+          "rev_full": 5000,
+          "speed_full_kmh": 80,
+          "gauge_s": 0.15
+        },
+        "camera": {
+          "speed_full": 18,
+          "elevation_offset_deg": 12
+        },
+        "wipers": {
+          "sweep_deg": 137,
+          "period_s": 1.3
+        }
+      }
+    },
+    "snowmobile": {
+      "file": "machines/snowmobile.toml",
+      "groups": {
+        "snowmobile": {
+          "mass": 320,
+          "thrust": 5000,
+          "power": 50000,
+          "cd_area": 1.0,
+          "brake_n": 3000,
+          "ski_share": 0.2,
+          "ski_travel": 0.26,
+          "frame_half": [
+            0.3,
+            0.215,
+            0.62
+          ],
+          "frame_center": [
+            0.0,
+            0.085,
+            0.05
+          ],
+          "com": [
+            0.0,
+            -0.1,
+            -0.094
+          ],
+          "pitch_inertia": 150,
+          "rider_shift": 0.3,
+          "rider_lean_deg": 20,
+          "rider_ease_deg": 5,
+          "rider_show_in_s": 0.05,
+          "rider_show_out_s": 0.25,
+          "lean_time_s": 0.3,
+          "max_bank_deg": 45,
+          "bank_rate_dps": 180,
+          "max_steer_deg": 35,
+          "turn_reach": 0.2,
+          "steer_show_deg": 10,
+          "yaw_inertia": 180,
+          "side_slip": 0.14,
+          "side_grip": 0.7,
+          "turn_mix": 0.165,
+          "air_turn_mix": 0.165,
+          "bank_slope": 1.0,
+          "roll_inertia": 40,
+          "rider_side_shift": 0.3,
+          "belt_give": 0.02,
+          "roll_mix": 0.15,
+          "air_roll_mix": 0.15,
+          "soft_roll_mix": 0.35,
+          "carve_lean": 0.6,
+          "soft_density": 0.25,
+          "firm_density": 0.45,
+          "counter_steer_deg": 8,
+          "counter_steer_at_deg": 10,
+          "counter_steer_hold_deg": 5,
+          "counter_steer_at_dps": 45,
+          "soft_rate": 4,
+          "belt_inertia": 0.16,
+          "engine_inertia": 0.03,
+          "top_speed": 45,
+          "limiter_band": 300,
+          "shift_time": 0.4,
+          "pitch_mix": 0.05,
+          "bear_cone_deg": 72,
+          "crash_dv": 6,
+          "crash_land": 40,
+          "crash_hold_s": 0.3,
+          "crashes": false,
+          "crash_roll_deg": 75,
+          "rider_mass": 80,
+          "crash_kick": 2,
+          "up_speed": 2,
+          "up_after_s": 1.5,
+          "cargo_friction": 0.9,
+          "ski_hinge_deg": 30,
+          "ski_mass": 5,
+          "ski_hinge_freq": 3,
+          "ski_hinge_damping": 0.5,
+          "ski_slide_snow": 0.06,
+          "ski_slide_bare": 0.5,
+          "air_mix": 0,
+          "air_from": 0.2,
+          "air_band": 0.5,
+          "tip_mix": 0.06,
+          "tip_from_deg": 30,
+          "tip_band_deg": 26,
+          "tip_hold_deg": 27,
+          "tip_fade_deg": 15,
+          "endo_from_deg": 30,
+          "endo_band_deg": 10,
+          "endo_hold_deg": 0,
+          "endo_fade_deg": 10,
+          "engine_brake": 220,
+          "ski_length": 0.93,
+          "ski_width": 0.16,
+          "ski_print": 0.1,
+          "ski_print_pack": 0.8,
+          "belt_print": 0.05,
+          "belt_print_pack": 0.8,
+          "ski_height": 0.04,
+          "ski_tip_ahead": 0.525,
+          "ski_tip_rise": 0.158,
+          "ski_tip_radius": 0.08,
+          "drive_ahead": 0.785,
+          "drive_rise": 0.365,
+          "drive_radius": 0.125,
+          "stance": 1.09,
+          "ski_z": 0.86,
+          "ski_y": -0.41,
+          "track_z": -0.73,
+          "station_spacing": 0.49,
+          "hull_width": 0.45,
+          "hull_drag": 1.0
+        },
+        "wheels": {
+          "axle_y": -0.285,
+          "radius": 0.115,
+          "width": 0.35,
+          "flat_length": 0.49,
+          "keyed": 1,
+          "friction": 1.1,
+          "wear": 1,
+          "roost_angle_deg": 40,
+          "roost_max_deg": 10,
+          "spray_share": 0.3,
+          "spray_from_mps": 3,
+          "spray_full_mps": 15,
+          "spray_speed": 0.7,
+          "suspension_min": 0.03,
+          "suspension_max": 0.29,
+          "suspension_freq": 2.4,
+          "suspension_damping": 0.8,
+          "bump_stiffness": 150000,
+          "bump_damping": 6000,
+          "shear_gain": 5
+        },
+        "soil": {
+          "rolling_resistance": 0.015,
+          "compact_depth": 0.08
+        },
+        "drive": {
+          "engine_min_rpm": 1400,
+          "engine_max_rpm": 8000,
+          "start_s": 0.7,
+          "flood_center": [
+            0.0,
+            0.11,
+            0.525
+          ],
+          "flood_half": [
+            0.15,
+            0.07,
+            0.175
+          ]
+        },
+        "camera": {
+          "speed_full": 35,
+          "distance_scale": 0.6
+        }
+      }
+    }
+  },
+  "attachments": {
+    "breaker": {
+      "file": "machines/breaker.toml",
+      "groups": {
+        "bucket": {
+          "hammer": true,
+          "width": 0.52,
+          "mass": 2600,
+          "bracket_mass": 290,
+          "sharpness": 0.015,
+          "teeth": 0,
+          "heap": 0,
+          "load_half_width": 0.01,
+          "floor_y": -0.01,
+          "back_z": 0.4,
+          "lip_z": 2.98,
+          "guard_back": [
+            0.4,
+            0.01
+          ],
+          "guard_front": [
+            2.98,
+            0.01
+          ],
+          "strike_lip": [
+            2.98,
+            0.0
+          ],
+          "stand_deg": 4.0
+        },
+        "hammer": {
+          "blow_hz": 6.0,
+          "stroke": 0.04,
+          "return_share": 0.5,
+          "shake": 0.004,
+          "reach": 0.1,
+          "bite_s": 1.0,
+          "bite_radius": 0.6,
+          "bite_height": 4.0,
+          "soft_bite_s": 0.25,
+          "soft_bite_radius": 0.15,
+          "split_s": 1.15,
+          "split_min_s": 0.46,
+          "throw_share": 0.05,
+          "piece_volume": 0.6,
+          "face_push": 2.5,
+          "split_pieces_min": 2,
+          "split_pieces_max": 3,
+          "split_piece_min": 0.6,
+          "split_piece_share": 0.6,
+          "spring_travel": 0.12,
+          "spring_stiffness": 1500000.0,
+          "spring_damping": 5000.0,
+          "blow_kick": 1500,
+          "rock_press_g": 3,
+          "blow_nudge": 3.12,
+          "blow_nudge_jitter": 0.5,
+          "billow_count": 3,
+          "billow_size": 0.06,
+          "billow_grow": 0.5,
+          "billow_life": 2.5,
+          "billow_rise": 0.3,
+          "billow_alpha": 0.5,
+          "ring_count": 6,
+          "ring_size": 0.08,
+          "ring_speed": 2.5,
+          "chip_count": 48,
+          "chip_size": 0.03,
+          "chip_speed": 3.0
+        }
+      }
+    },
+    "rock-claw": {
+      "file": "machines/rock_claw.toml",
+      "groups": {
+        "bucket": {
+          "width": 1.15,
+          "mass": 450,
+          "bracket_mass": 145,
+          "sharpness": 0.08,
+          "teeth": 0,
+          "heap": 0,
+          "load_half_width": 0.01,
+          "floor_y": -0.01,
+          "back_z": 0.4,
+          "lip_z": 2.4277,
+          "guard_back": [
+            0.4,
+            0.01
+          ],
+          "guard_front": [
+            2.4277,
+            0.01
+          ],
+          "strike_lip": [
+            2.4277,
+            0.0
+          ],
+          "stand_deg": 90.0
+        },
+        "claw": {
+          "rotor_at": [
+            0.0,
+            0.339,
+            0.36
+          ],
+          "close_deg": 63.63,
+          "rotor_mass": 400,
+          "jaw_a_mass": 350,
+          "jaw_b_mass": 250,
+          "catch_mass": 200,
+          "grip_lead": 0.9,
+          "grip_s": 0.17,
+          "bridge_m": 0.03,
+          "squeeze_share": 0.25
+        }
+      }
+    },
+    "tiltrotator": {
+      "file": "machines/excavator.toml",
+      "groups": {
+        "tiltrotator": {
+          "tilt_at": [
+            0.4502,
+            0.339
+          ],
+          "rotate_drop": 0.1977,
+          "lower_at": [
+            -0.1864,
+            -0.339
+          ],
+          "frame_mass": 361,
+          "tilt_mass": 289,
+          "rotor_mass": 433,
+          "inertia_scale": 10,
+          "curl_max_deg": 117,
+          "tilt_max_deg": 40,
+          "hold_torque": 43290,
+          "hold_damping": 2,
+          "grade_gain": 10,
+          "grade_dead": 0.005,
+          "grade_least": 0.3,
+          "tilt_rate": 0.375,
+          "tilt_torque": 86580,
+          "rotate_rate": 0.6,
+          "rotate_torque": 23080,
+          "grip_pin": [
+            0.2938,
+            0.4972,
+            0.096
+          ],
+          "grip_closed_deg": 8.0,
+          "grip_open_deg": 100.0,
+          "grip_rate": 1.5,
+          "grip_torque": 17320,
+          "switch_reach": 1.0,
+          "grip_mass": [
+            48,
+            24
+          ]
+        }
+      }
+    },
+    "rock-bucket": {
+      "file": "machines/rock_bucket.toml",
+      "groups": {
+        "bucket": {
+          "mass": 800,
+          "teeth": 5,
+          "tooth_pitch": 0.339,
+          "tooth_inset": -0.025
+        }
+      }
+    },
+    "planing-bucket": {
+      "file": "machines/planing_bucket.toml",
+      "groups": {
+        "bucket": {
+          "width": 2.3052,
+          "mass": 1226,
+          "bracket_mass": 290,
+          "sharpness": 0.02,
+          "teeth": 0,
+          "heap": 0.25,
+          "load_half_width": 1.0961,
+          "floor_y": -1.5368,
+          "back_z": 0.0565,
+          "lip_z": 1.3842,
+          "guard_back": [
+            0.1356,
+            -0.5424
+          ],
+          "guard_front": [
+            0.4633,
+            -0.6215
+          ],
+          "strike_lip": [
+            1.3842,
+            0.0
+          ],
+          "stand_deg": 76.37
+        }
+      }
+    },
+    "digging-bucket": {
+      "file": "machines/excavator.toml",
+      "groups": {
+        "bucket": {
+          "width": 1.397,
+          "wall_inset": 0.0405,
+          "rim_rise": 0.339,
+          "mass": 800,
+          "sharpness": 0.03,
+          "heap": 0.25,
+          "teeth": 5,
+          "tooth_pitch": 0.2712,
+          "tooth_length": 0.226,
+          "tooth_width": 0.0565,
+          "tooth_thickness": 0.0339,
+          "tooth_inset": 0.0339,
+          "tooth_sharpness": 0.01,
+          "tooth_bevel": 0.1,
+          "lip_bevel": 0.12,
+          "tooth_cut_margin": 0.12,
+          "load_half_width": 0.6328,
+          "floor_y": -0.9605,
+          "back_z": 0.0678,
+          "lip_z": 1.7176,
+          "guard_back": [
+            -0.0226,
+            -0.452
+          ],
+          "guard_front": [
+            0.0678,
+            -0.226
+          ],
+          "strike_lip": [
+            1.7176,
+            0.0
+          ],
+          "bracket_mass": 145
+        }
+      }
+    },
+    "loader-planing-bucket": {
+      "file": "machines/loader_planing_bucket.toml",
+      "groups": {
+        "bucket": {
+          "half_width": 1.4116,
+          "depth": 1.6883,
+          "wall_height": 0.715,
+          "heap": 0.0,
+          "sharpness": 0.02,
+          "load_half_width": 1.5684,
+          "floor_y": 0.0332,
+          "back_z": -0.0845,
+          "lip_z": 1.6883,
+          "guard_back": [
+            -0.0845,
+            0.5663
+          ],
+          "guard_front": [
+            0.0298,
+            0.6527
+          ],
+          "strike_lip": [
+            1.6883,
+            0.0164
+          ]
+        },
+        "attachments": {
+          "bucket_mass": 1860
+        }
+      }
+    },
+    "loader-rock-bucket": {
+      "file": "machines/loader_rock_bucket.toml",
+      "groups": {
+        "bucket": {
+          "half_width": 1.3599,
+          "depth": 1.62,
+          "wall_height": 0.88,
+          "heap": 0.0,
+          "sharpness": 0.02,
+          "rock_friction": 0.3,
+          "load_half_width": 1.5111,
+          "floor_y": 0.0659,
+          "back_z": -0.0579,
+          "lip_z": 1.36,
+          "guard_back": [
+            0.046,
+            1.1
+          ],
+          "guard_front": [
+            0.5398,
+            1.3421
+          ],
+          "strike_lip": [
+            1.36,
+            -0.0091
+          ]
+        },
+        "attachments": {
+          "bucket_mass": 1670
+        }
+      }
+    },
+    "large-loader-bucket": {
+      "file": "machines/large_loader.toml",
+      "groups": {
+        "bucket": {
+          "half_width": 1.3599,
+          "depth": 1.457,
+          "wall_height": 0.88,
+          "heap": 0.0,
+          "sharpness": 0.02,
+          "load_half_width": 1.5111,
+          "floor_y": 0.0275,
+          "back_z": -0.1389,
+          "lip_z": 1.3633,
+          "guard_back": [
+            0.046,
+            1.0999
+          ],
+          "guard_front": [
+            0.5398,
+            1.3421
+          ],
+          "strike_lip": [
+            1.3633,
+            -0.0144
+          ]
+        },
+        "attachments": {
+          "bucket_mass": 1670,
+          "plow_mass": 550,
+          "plow_frame_mass": 110,
+          "bucket_offset": [
+            0.0,
+            -0.2191,
+            0.4069
+          ],
+          "plow_offset": [
+            0.0,
+            -0.3487,
+            1.1474
+          ],
+          "plow_pivot": [
+            0.0,
+            -0.0487,
+            0.8474
+          ],
+          "plow_float_min_deg": -45.3
+        }
+      }
+    },
+    "blade": {
+      "file": "machines/dozer.toml",
+      "groups": {
+        "blade": {
+          "width": 4.08,
+          "height": 1.263,
+          "thickness": 0.1,
+          "mass": 1256,
+          "sharpness": 0.02,
+          "pitch_lever": 0.8,
+          "tilt_lever": 1.7,
+          "pitch_min_deg": -6,
+          "pitch_max_deg": 6,
+          "pitch_rate": 0.5,
+          "pitch_force": 140000,
+          "angle_max_deg": 24,
+          "angle_rate": 0.5,
+          "tilt_min_deg": -8.5,
+          "tilt_max_deg": 8.5,
+          "tilt_rate": 0.4,
+          "tilt_force": 120000
+        }
+      }
+    },
+    "winch": {
+      "file": "machines/truck.toml",
+      "groups": {
+        "winch": {
+          "mount": [
+            0.0,
+            -0.025,
+            2.875
+          ],
+          "rated": 73000,
+          "rate": 0.24,
+          "free_rate": 1.35,
+          "slack_n": 2000,
+          "spool_n": 30,
+          "max_length": 25,
+          "rope_radius": 0.0125,
+          "rope_kg_m": 1.0,
+          "rope_kn": 3600,
+          "remote_mount": [
+            1.0,
+            0.55,
+            0.18
+          ],
+          "slide_rate": 1.0,
+          "slide_bite": 500,
+          "clip_look_deg": 8.0,
+          "clip_offer_m": 2.0,
+          "home_m": 0.12,
+          "home_ease_s": 0.3
+        }
+      }
+    },
+    "tipper-body": {
+      "file": "machines/tipper.toml",
+      "groups": {
+        "general": {
+          "mass": 2600,
+          "bar": [
+            0.0,
+            1.65,
+            2.968
+          ],
+          "friction": 0.3
+        },
+        "load": {
+          "half_width": 1.21,
+          "floor_y": 0.3,
+          "top_y": 1.12,
+          "front_z": 2.5,
+          "rear_z": -2.54
+        },
+        "tailgate": {
+          "hinge": [
+            0.0,
+            1.12,
+            -2.57
+          ],
+          "mass": 300,
+          "thickness": 0.06,
+          "sharpness": 0.15,
+          "open_deg": 2,
+          "chain_deg": [
+            15,
+            25,
+            35,
+            45,
+            55,
+            70
+          ],
+          "chain": 5,
+          "lip_hinge": [
+            0.0,
+            0.2,
+            -2.66
+          ],
+          "lip_down_deg": -95,
+          "lip_mass": 60,
+          "lip_rate_deg": 80,
+          "lip_torque": 4000,
+          "chain_post": [
+            1.36,
+            0.82,
+            -2.57
+          ],
+          "chain_gate": [
+            1.155,
+            0.66,
+            -2.635
+          ],
+          "link_pitch": 0.07
+        }
+      }
+    },
+    "creek-pipe": {
+      "file": "machines/pipe.toml",
+      "groups": {
+        "pipe": {
+          "length": 10.67,
+          "bore": 1.6,
+          "mass": 1400,
+          "friction": 0.6,
+          "rest_seconds": 0.5,
+          "rest_speed": 0.05,
+          "bed_m": 0.15,
+          "hold_kn_m3": 25.0,
+          "roll_drag": 0.1,
+          "ground_gap": 0.3,
+          "full_m": 0.03,
+          "soil_m": 0.03,
+          "mouth_reach": 3.0,
+          "mouth_clear": 0.25,
+          "bear_kn": 40.0,
+          "gone_m": 3.0,
+          "billet": 0.12
+        }
+      }
+    },
+    "pallet-forks": {
+      "file": "machines/medium_loader.toml",
+      "groups": {
+        "forks": {
+          "mass": 500,
+          "sharpness": 0.085,
+          "size": [
+            1.9,
+            0.802,
+            1.485
+          ],
+          "heel": [
+            0,
+            -0.395,
+            0.42
+          ],
+          "tine_at": [
+            0.6,
+            0.305,
+            0.405
+          ],
+          "tine_travel": [
+            0.25,
+            0.85
+          ],
+          "tine_mass": 25,
+          "tine_rate": 0.15,
+          "tine_force": 20000
+        },
+        "shop": {
+          "unlisted_price": 5000.0
+        }
+      }
+    },
+    "wheel-loader-bucket": {
+      "file": "machines/medium_loader.toml",
+      "groups": {
+        "bucket": {
+          "half_width": 1.17,
+          "depth": 1.25,
+          "wall_height": 0.8,
+          "heap": 0.0,
+          "sharpness": 0.02,
+          "load_half_width": 1.3,
+          "floor_y": 0.025,
+          "back_z": 0.01,
+          "lip_z": 1.265,
+          "guard_back": [
+            -0.043,
+            0.498
+          ],
+          "guard_front": [
+            0.667,
+            0.988
+          ],
+          "strike_lip": [
+            1.265,
+            -0.03
+          ]
+        },
+        "attachments": {
+          "bucket_mass": 900,
+          "plow_mass": 550,
+          "plow_frame_mass": 110,
+          "bucket_offset": [
+            0.0,
+            -0.32,
+            0.36
+          ],
+          "plow_offset": [
+            0.0,
+            -0.45,
+            1.1
+          ],
+          "plow_pivot": [
+            0.0,
+            -0.15,
+            0.8
+          ],
+          "plow_float_min_deg": -48
+        }
+      }
+    },
+    "flipper-bucket": {
+      "file": "machines/medium_loader.toml",
+      "groups": {
+        "flipper": {
+          "mass": 1180,
+          "sharpness": 0.02,
+          "edge_sharpness": 0.05,
+          "load_half_width": 1.027,
+          "floor_y": 0.025,
+          "back_z": -0.057,
+          "lip_z": 1.508,
+          "guard_back": [
+            -0.033,
+            0.506
+          ],
+          "guard_front": [
+            0.605,
+            1.354
+          ],
+          "strike_lip": [
+            1.508,
+            -0.075
+          ],
+          "hinge_at": [
+            1.7341,
+            0.0,
+            1.4909
+          ],
+          "hinge_yaw_deg": 20.0,
+          "hinge_min_deg": 0,
+          "hinge_max_deg": 172,
+          "travel": 0.16,
+          "edge_at": [
+            1.64,
+            0.01,
+            1.589
+          ],
+          "tip_max_deg": 17.0,
+          "hinge_rate": 0.8,
+          "hinge_torque": 150000,
+          "hinge_mass": 3,
+          "flap_mass": 3,
+          "edge_mass": 10,
+          "slide_stiffness": 20000,
+          "slide_damping": 2000,
+          "tip_stiffness": 8000,
+          "tip_damping": 600
+        }
+      }
+    },
+    "jib": {
+      "file": "machines/medium_loader.toml",
+      "groups": {
+        "jib": {
+          "mass": 350,
+          "heel": [
+            0,
+            -0.37,
+            1.0
+          ],
+          "eye": [
+            0,
+            0.74,
+            2.94
+          ]
+        }
+      }
+    },
+    "angle-plow": {
+      "file": "machines/large_loader.toml",
+      "groups": {
+        "blade": {
+          "width": 4.29,
+          "height": 1.1,
+          "thickness": 0.07,
+          "sharpness": 0.02,
+          "friction": 0.05,
+          "angle_max_deg": 35,
+          "angle_rate": 0.6
+        },
+        "attachments": {
+          "bucket_mass": 1670,
+          "plow_mass": 550,
+          "plow_frame_mass": 110,
+          "bucket_offset": [
+            0.0,
+            -0.2191,
+            0.4069
+          ],
+          "plow_offset": [
+            0.0,
+            -0.3487,
+            1.1474
+          ],
+          "plow_pivot": [
+            0.0,
+            -0.0487,
+            0.8474
+          ],
+          "plow_float_min_deg": -45.3
+        }
+      }
+    },
+    "truck-plow": {
+      "file": "machines/truck_plow.toml",
+      "groups": {
+        "general": {
+          "mount_mass": 250,
+          "blade_mass": 1000,
+          "friction": 0.5,
+          "blade_com": [
+            0.0,
+            0.5,
+            0.1
+          ],
+          "kingpin": [
+            -0.0108,
+            0,
+            1.07
+          ],
+          "lift_max": 0.45,
+          "lift_force": 40000,
+          "lift_rate": 0.25,
+          "angle_max_deg": 35,
+          "angle_torque": 80000,
+          "angle_rate": 0.35,
+          "sharpness": 0.06,
+          "edge_at": [
+            0.0,
+            0.0,
+            0.03
+          ],
+          "blade_width": 3.5,
+          "blade_height": 1.4,
+          "blade_thickness": 0.12,
+          "castor_left": [
+            0.7213,
+            0.185,
+            -0.4766
+          ],
+          "castor_right": [
+            -0.7757,
+            0.185,
+            -0.3816
+          ]
+        },
+        "wheels": {
+          "radius": 0.2,
+          "width": 0.15,
+          "mass": 15,
+          "rim_radius": 0.12,
+          "tyre_freq": 3.0,
+          "tyre_damping": 0.7
+        },
+        "drawn": {
+          "upper_foot": [
+            0.45,
+            0.9,
+            0.16
+          ],
+          "lower_foot": [
+            0.45,
+            0.42,
+            0.16
+          ],
+          "upper_eye_y": 0.88,
+          "lower_eye_y": 0.38,
+          "lift_base": [
+            0,
+            1.08,
+            0.2
+          ],
+          "cross_at": 0.45,
+          "lift_pin_up": 0.05,
+          "angle_foot_left": [
+            0.78,
+            0.62,
+            0.16
+          ],
+          "angle_foot_right": [
+            -0.78,
+            0.62,
+            0.16
+          ],
+          "angle_lug_left": [
+            0.3986,
+            0.6,
+            -0.0353
+          ],
+          "angle_lug_right": [
+            -0.3998,
+            0.6,
+            0.0153
+          ]
+        }
+      }
+    },
+    "reversible-plow": {
+      "file": "machines/tractor.toml",
+      "groups": {
+        "plow": {
+          "mass": 950,
+          "axis": [
+            0.0,
+            0.2,
+            -0.41
+          ],
+          "mast": 0.61,
+          "lift_force": 35000,
+          "press_force": 15000,
+          "hold_force": 300000,
+          "hold_torque": 150000,
+          "flip_torque": 20000,
+          "flip_rate_deg": 60,
+          "sharpness": 0.02,
+          "reach": 0.5,
+          "landside_x": [
+            -0.285,
+            0.115,
+            0.515
+          ],
+          "tip": [
+            0.8,
+            1.7,
+            2.6
+          ],
+          "share_y": -0.65,
+          "plate_len": 0.8,
+          "plate_h": 0.7,
+          "plate_t": 0.06,
+          "yaw_deg": 35,
+          "lean_deg": 8,
+          "dig_deg": 4,
+          "landside_len": 0.7,
+          "landside_h": 0.6,
+          "beam_front": [
+            -0.754,
+            0.2,
+            -0.62
+          ],
+          "beam_back": [
+            0.495,
+            0.2,
+            -3.35
+          ],
+          "beam_half": 0.07,
+          "head_half": [
+            0.42,
+            0.3,
+            0.2
+          ],
+          "wheel_pivot": [
+            0.5681,
+            0.2,
+            -3.595
+          ],
+          "wheel_hub": [
+            0.7681,
+            -0.295,
+            -4.09
+          ],
+          "wheel_radius": 0.3,
+          "link_bind_deg": 45,
+          "ram_base": [
+            0.0,
+            0.82,
+            -0.4
+          ],
+          "crank_pin": [
+            0.2,
+            0.2,
+            -0.45
+          ]
+        }
+      }
+    },
+    "front-loader": {
+      "file": "machines/tractor.toml",
+      "groups": {
+        "loader": {
+          "arm_pivot": [
+            0.565,
+            1.11,
+            0.21
+          ],
+          "top_pin": [
+            0.565,
+            1.3899,
+            0.2027
+          ],
+          "lift_base": [
+            0.565,
+            0.58,
+            0.16
+          ],
+          "lift_pin": [
+            0.565,
+            0.66,
+            1.13
+          ],
+          "elbow": [
+            0.565,
+            0.61,
+            1.86
+          ],
+          "plate_pivot": [
+            0.565,
+            0.76,
+            1.91
+          ],
+          "plate_top": [
+            0.565,
+            0.9556,
+            1.7376
+          ],
+          "plate_ram": [
+            0.705,
+            1.0624,
+            1.8946
+          ],
+          "bucket_pin": [
+            0.565,
+            -0.52,
+            2.46
+          ],
+          "tool_pin": [
+            0.705,
+            -0.3489,
+            2.4865
+          ],
+          "crank_pivot": [
+            0.705,
+            -0.4275,
+            2.2634
+          ],
+          "crank_ram": [
+            0.705,
+            -0.098,
+            2.427
+          ],
+          "crank_link": [
+            0.705,
+            -0.1736,
+            2.2363
+          ],
+          "tilt_ram": [
+            1.1986,
+            1.418
+          ],
+          "carrier_bar": [
+            0.0,
+            -0.002,
+            2.523
+          ],
+          "carrier_mass": 70,
+          "ear_x": 0.44,
+          "seat_radius": 0.096,
+          "lock_reach": 0.3,
+          "assist_s": 0.5,
+          "bracket_pin": [
+            0.565,
+            0.36,
+            0.18
+          ],
+          "stand_pivot": [
+            0.84,
+            -0.4275,
+            2.2634
+          ],
+          "stand_foot": [
+            0.84,
+            -0.758,
+            1.598
+          ],
+          "stand_deploy_deg": 88.44,
+          "stand_foot_half": [
+            0.08,
+            0.03,
+            0.06
+          ],
+          "frame_mass": 180,
+          "arm_mass": 380,
+          "bucket_mass": 250,
+          "arm_low_deg": -7.5,
+          "arm_flat_deg": -3.53,
+          "arm_high_deg": 70,
+          "lift_rate_deg": 14,
+          "tilt_rate_deg": 27,
+          "lift_torque": 55000,
+          "tilt_torque": 20000,
+          "ram_damping": 3,
+          "reach": 0.3,
+          "reach_y": 0.2,
+          "set_down_deg": 10,
+          "tower_half": [
+            0.065,
+            0.6,
+            0.195
+          ],
+          "tower_at": [
+            0.575,
+            -0.25,
+            -0.025
+          ],
+          "heel": [
+            0.0,
+            -0.705,
+            2.571
+          ],
+          "half_width": 1.0,
+          "depth": 0.72,
+          "wall_height": 0.78,
+          "heap": 0.15,
+          "sharpness": 0.02,
+          "load_half_width": 0.99,
+          "floor_y": 0.0,
+          "back_z": 0.02,
+          "lip_z": 0.72,
+          "guard_back": [
+            0.035,
+            0.78
+          ],
+          "guard_front": [
+            0.21,
+            0.8
+          ],
+          "strike_lip": [
+            0.72,
+            0.0
+          ],
+          "forks_mass": 150,
+          "forks_sharpness": 0.06,
+          "tine_at": [
+            0.32,
+            0.775,
+            0.1305
+          ],
+          "tine_travel": [
+            0.18,
+            0.58
+          ],
+          "tine_mass": 15,
+          "tine_rate": 0.12,
+          "tine_force": 10000
+        }
+      }
+    },
+    "front-loader-bucket": {
+      "file": "machines/tractor.toml",
+      "groups": {
+        "loader": {
+          "arm_pivot": [
+            0.565,
+            1.11,
+            0.21
+          ],
+          "top_pin": [
+            0.565,
+            1.3899,
+            0.2027
+          ],
+          "lift_base": [
+            0.565,
+            0.58,
+            0.16
+          ],
+          "lift_pin": [
+            0.565,
+            0.66,
+            1.13
+          ],
+          "elbow": [
+            0.565,
+            0.61,
+            1.86
+          ],
+          "plate_pivot": [
+            0.565,
+            0.76,
+            1.91
+          ],
+          "plate_top": [
+            0.565,
+            0.9556,
+            1.7376
+          ],
+          "plate_ram": [
+            0.705,
+            1.0624,
+            1.8946
+          ],
+          "bucket_pin": [
+            0.565,
+            -0.52,
+            2.46
+          ],
+          "tool_pin": [
+            0.705,
+            -0.3489,
+            2.4865
+          ],
+          "crank_pivot": [
+            0.705,
+            -0.4275,
+            2.2634
+          ],
+          "crank_ram": [
+            0.705,
+            -0.098,
+            2.427
+          ],
+          "crank_link": [
+            0.705,
+            -0.1736,
+            2.2363
+          ],
+          "tilt_ram": [
+            1.1986,
+            1.418
+          ],
+          "carrier_bar": [
+            0.0,
+            -0.002,
+            2.523
+          ],
+          "carrier_mass": 70,
+          "ear_x": 0.44,
+          "seat_radius": 0.096,
+          "lock_reach": 0.3,
+          "assist_s": 0.5,
+          "bracket_pin": [
+            0.565,
+            0.36,
+            0.18
+          ],
+          "stand_pivot": [
+            0.84,
+            -0.4275,
+            2.2634
+          ],
+          "stand_foot": [
+            0.84,
+            -0.758,
+            1.598
+          ],
+          "stand_deploy_deg": 88.44,
+          "stand_foot_half": [
+            0.08,
+            0.03,
+            0.06
+          ],
+          "frame_mass": 180,
+          "arm_mass": 380,
+          "bucket_mass": 250,
+          "arm_low_deg": -7.5,
+          "arm_flat_deg": -3.53,
+          "arm_high_deg": 70,
+          "lift_rate_deg": 14,
+          "tilt_rate_deg": 27,
+          "lift_torque": 55000,
+          "tilt_torque": 20000,
+          "ram_damping": 3,
+          "reach": 0.3,
+          "reach_y": 0.2,
+          "set_down_deg": 10,
+          "tower_half": [
+            0.065,
+            0.6,
+            0.195
+          ],
+          "tower_at": [
+            0.575,
+            -0.25,
+            -0.025
+          ],
+          "heel": [
+            0.0,
+            -0.705,
+            2.571
+          ],
+          "half_width": 1.0,
+          "depth": 0.72,
+          "wall_height": 0.78,
+          "heap": 0.15,
+          "sharpness": 0.02,
+          "load_half_width": 0.99,
+          "floor_y": 0.0,
+          "back_z": 0.02,
+          "lip_z": 0.72,
+          "guard_back": [
+            0.035,
+            0.78
+          ],
+          "guard_front": [
+            0.21,
+            0.8
+          ],
+          "strike_lip": [
+            0.72,
+            0.0
+          ],
+          "forks_mass": 150,
+          "forks_sharpness": 0.06,
+          "tine_at": [
+            0.32,
+            0.775,
+            0.1305
+          ],
+          "tine_travel": [
+            0.18,
+            0.58
+          ],
+          "tine_mass": 15,
+          "tine_rate": 0.12,
+          "tine_force": 10000
+        }
+      }
+    },
+    "front-loader-forks": {
+      "file": "machines/tractor.toml",
+      "groups": {
+        "loader": {
+          "arm_pivot": [
+            0.565,
+            1.11,
+            0.21
+          ],
+          "top_pin": [
+            0.565,
+            1.3899,
+            0.2027
+          ],
+          "lift_base": [
+            0.565,
+            0.58,
+            0.16
+          ],
+          "lift_pin": [
+            0.565,
+            0.66,
+            1.13
+          ],
+          "elbow": [
+            0.565,
+            0.61,
+            1.86
+          ],
+          "plate_pivot": [
+            0.565,
+            0.76,
+            1.91
+          ],
+          "plate_top": [
+            0.565,
+            0.9556,
+            1.7376
+          ],
+          "plate_ram": [
+            0.705,
+            1.0624,
+            1.8946
+          ],
+          "bucket_pin": [
+            0.565,
+            -0.52,
+            2.46
+          ],
+          "tool_pin": [
+            0.705,
+            -0.3489,
+            2.4865
+          ],
+          "crank_pivot": [
+            0.705,
+            -0.4275,
+            2.2634
+          ],
+          "crank_ram": [
+            0.705,
+            -0.098,
+            2.427
+          ],
+          "crank_link": [
+            0.705,
+            -0.1736,
+            2.2363
+          ],
+          "tilt_ram": [
+            1.1986,
+            1.418
+          ],
+          "carrier_bar": [
+            0.0,
+            -0.002,
+            2.523
+          ],
+          "carrier_mass": 70,
+          "ear_x": 0.44,
+          "seat_radius": 0.096,
+          "lock_reach": 0.3,
+          "assist_s": 0.5,
+          "bracket_pin": [
+            0.565,
+            0.36,
+            0.18
+          ],
+          "stand_pivot": [
+            0.84,
+            -0.4275,
+            2.2634
+          ],
+          "stand_foot": [
+            0.84,
+            -0.758,
+            1.598
+          ],
+          "stand_deploy_deg": 88.44,
+          "stand_foot_half": [
+            0.08,
+            0.03,
+            0.06
+          ],
+          "frame_mass": 180,
+          "arm_mass": 380,
+          "bucket_mass": 250,
+          "arm_low_deg": -7.5,
+          "arm_flat_deg": -3.53,
+          "arm_high_deg": 70,
+          "lift_rate_deg": 14,
+          "tilt_rate_deg": 27,
+          "lift_torque": 55000,
+          "tilt_torque": 20000,
+          "ram_damping": 3,
+          "reach": 0.3,
+          "reach_y": 0.2,
+          "set_down_deg": 10,
+          "tower_half": [
+            0.065,
+            0.6,
+            0.195
+          ],
+          "tower_at": [
+            0.575,
+            -0.25,
+            -0.025
+          ],
+          "heel": [
+            0.0,
+            -0.705,
+            2.571
+          ],
+          "half_width": 1.0,
+          "depth": 0.72,
+          "wall_height": 0.78,
+          "heap": 0.15,
+          "sharpness": 0.02,
+          "load_half_width": 0.99,
+          "floor_y": 0.0,
+          "back_z": 0.02,
+          "lip_z": 0.72,
+          "guard_back": [
+            0.035,
+            0.78
+          ],
+          "guard_front": [
+            0.21,
+            0.8
+          ],
+          "strike_lip": [
+            0.72,
+            0.0
+          ],
+          "forks_mass": 150,
+          "forks_sharpness": 0.06,
+          "tine_at": [
+            0.32,
+            0.775,
+            0.1305
+          ],
+          "tine_travel": [
+            0.18,
+            0.58
+          ],
+          "tine_mass": 15,
+          "tine_rate": 0.12,
+          "tine_force": 10000
+        }
+      }
+    },
+    "tipping-trailer": {
+      "file": "machines/tipping_trailer.toml",
+      "groups": {
+        "frame": {
+          "mass": 1300,
+          "center_of_mass": [
+            0.0,
+            0.7,
+            0.4
+          ],
+          "eye": [
+            0.0,
+            0.55,
+            4.05
+          ],
+          "reach": 0.3,
+          "reach_y": 0.5,
+          "draw_rate": 0.5,
+          "yaw_max_deg": 75,
+          "pitch_max_deg": 30,
+          "roll_max_deg": 20,
+          "rails_half": [
+            0.55,
+            0.1,
+            2.05
+          ],
+          "rails_at": [
+            0.0,
+            0.72,
+            0.3
+          ],
+          "drawbar_half": [
+            0.08,
+            0.06,
+            0.85
+          ],
+          "drawbar_at": [
+            0.0,
+            0.62,
+            3.2
+          ],
+          "jack_half": [
+            0.1,
+            0.03,
+            0.1
+          ],
+          "jack_at": [
+            0.0,
+            0.33,
+            3.55
+          ],
+          "leg_travel": 0.85,
+          "leg_rate": 0.1
+        },
+        "wheels": {
+          "radius": 0.43,
+          "width": 0.4,
+          "rim_radius": 0.2,
+          "track": 1.75,
+          "hub_y": 0.43,
+          "axle_z": [
+            0.5,
+            -0.5
+          ],
+          "mass": 60,
+          "bogie_rate": 0.6,
+          "bogie_max_deg": 20,
+          "brake_torque": 3000
+        },
+        "bed": {
+          "mass": 700,
+          "hinge": [
+            0.0,
+            0.86,
+            -1.7
+          ],
+          "floor_y": 0.92,
+          "top_y": 1.52,
+          "half_width": 1.05,
+          "front_z": 2.55,
+          "rear_z": -1.65,
+          "thickness": 0.04,
+          "tip_max_deg": 50,
+          "tip_rate_deg": 3.5,
+          "tip_torque": 250000,
+          "sharpness": 0.02
+        },
+        "tailgate": {
+          "mass": 60,
+          "hinge": [
+            0.0,
+            1.54,
+            -1.69
+          ],
+          "latch_deg": 2,
+          "open_max_deg": 100
+        },
+        "ram": {
+          "frame_pin": [
+            0.0,
+            0.45,
+            2.55
+          ],
+          "bed_pin": [
+            0.0,
+            1.4,
+            2.62
+          ],
+          "stages": 6,
+          "stage_len": 0.95
+        }
+      }
+    },
+    "bale-trailer": {
+      "file": "machines/bale_trailer.toml",
+      "groups": {
+        "frame": {
+          "mass": 1800,
+          "center_of_mass": [
+            0.0,
+            0.8,
+            1.3
+          ],
+          "eye": [
+            0.0,
+            0.55,
+            6.6
+          ],
+          "reach": 0.3,
+          "reach_y": 0.5,
+          "draw_rate": 0.5,
+          "yaw_max_deg": 75,
+          "pitch_max_deg": 30,
+          "roll_max_deg": 20,
+          "rails_half": [
+            1.25,
+            0.1,
+            4.0
+          ],
+          "rails_at": [
+            0.0,
+            1.0,
+            1.1
+          ],
+          "drawbar_half": [
+            0.08,
+            0.06,
+            0.7
+          ],
+          "drawbar_at": [
+            0.0,
+            0.62,
+            5.85
+          ],
+          "jack_half": [
+            0.1,
+            0.03,
+            0.1
+          ],
+          "jack_at": [
+            0.0,
+            0.33,
+            6.1
+          ],
+          "leg_travel": 0.85,
+          "leg_rate": 0.1,
+          "rack_half": [
+            1.25,
+            0.65,
+            0.06
+          ],
+          "rack_at": [
+            0.0,
+            1.75,
+            5.03
+          ]
+        },
+        "wheels": {
+          "radius": 0.43,
+          "width": 0.4,
+          "rim_radius": 0.2,
+          "track": 1.8,
+          "hub_y": 0.43,
+          "axle_z": [
+            0.5,
+            -0.5
+          ],
+          "mass": 60,
+          "bogie_rate": 0.6,
+          "bogie_max_deg": 20,
+          "brake_torque": 3000
+        }
+      }
+    },
+    "flatrack": {
+      "file": "machines/flatrack.toml",
+      "groups": {
+        "general": {
+          "mass": 1800,
+          "bar": [
+            0.0,
+            1.67,
+            3.05
+          ],
+          "friction": 0.3
+        }
+      }
+    }
+  },
+  "materials": {
+    "azurite": {
+      "file": "materials/materials.toml",
+      "gameId": "blue_ore_2",
+      "groups": {
+        "soil physics": {
+          "default": false,
+          "repose_deg": 42.0,
+          "slide_deg": 30.0,
+          "cohesion": 0.6,
+          "rate": 0.3,
+          "bulk_density": 3000,
+          "bearing": 1200000,
+          "cut": 300000,
+          "wet_bearing": 0.9,
+          "swell": 0.05,
+          "shear_friction": 1.6,
+          "shear_friction_wet": 1.4,
+          "tensile": 25000,
+          "shear_depth": 0.02,
+          "compact_pressure": 55000,
+          "regrow": 4,
+          "grain_friction": 0.85,
+          "grain_friction_dynamic": 0.68,
+          "grain_rolling": 0.85,
+          "grain_restitution": 0.1,
+          "grain_cohesion": 0.0,
+          "shade": [
+            0.11,
+            0.2,
+            0.42
+          ],
+          "light": [
+            0.4,
+            0.6,
+            0.86
+          ],
+          "shape": 2.0,
+          "vary": 0.07,
+          "vary_scale": 0.2
+        }
+      }
+    },
+    "quartz": {
+      "file": "materials/materials.toml",
+      "gameId": "quartz",
+      "groups": {
+        "soil physics": {
+          "repose_deg": 89.0,
+          "cohesion": 100.0,
+          "rate": 0.0,
+          "bulk_density": 3400,
+          "bearing": 5000000,
+          "cut": 5000000,
+          "swell": 0.0,
+          "shear_friction": 1.5,
+          "shear_friction_keyed": 0.7,
+          "shear_depth": 0.0,
+          "tensile": 5000000,
+          "hard": true,
+          "infiltration": 1e-05,
+          "fertile": false,
+          "grain_friction": 0.9,
+          "grain_friction_dynamic": 0.72,
+          "grain_rolling": 0.9,
+          "grain_restitution": 0.05,
+          "grain_cohesion": 0.0,
+          "stone": 1.0,
+          "shade": [
+            0.62,
+            0.66,
+            0.76
+          ],
+          "light": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "vary": 0.05,
+          "clod": 0.5,
+          "clod_density": 0.08,
+          "shine": 2.0,
+          "clod_color": [
+            0.8,
+            0.88,
+            0.96
+          ]
+        }
+      }
+    },
+    "ironstone": {
+      "file": "materials/materials.toml",
+      "gameId": "rusty_ore",
+      "groups": {
+        "soil physics": {
+          "repose_deg": 42.0,
+          "slide_deg": 30.0,
+          "cohesion": 0.6,
+          "rate": 0.3,
+          "bulk_density": 3000,
+          "bearing": 1200000,
+          "cut": 300000,
+          "wet_bearing": 0.9,
+          "swell": 0.05,
+          "shear_friction": 1.6,
+          "shear_friction_wet": 1.4,
+          "tensile": 25000,
+          "shear_depth": 0.02,
+          "compact_pressure": 55000,
+          "regrow": 4,
+          "grain_friction": 0.85,
+          "grain_friction_dynamic": 0.68,
+          "grain_rolling": 0.85,
+          "grain_restitution": 0.1,
+          "grain_cohesion": 0.0,
+          "shade": [
+            0.38,
+            0.12,
+            0.09
+          ],
+          "light": [
+            0.88,
+            0.47,
+            0.22
+          ],
+          "shape": 2.0,
+          "vary": 0.07,
+          "vary_scale": 0.2
+        }
+      }
+    },
+    "northeast-ironstone": {
+      "file": "materials/materials.toml",
+      "gameId": "rusty_ore_2",
+      "groups": {
+        "soil physics": {
+          "default": false,
+          "repose_deg": 42.0,
+          "slide_deg": 30.0,
+          "cohesion": 0.6,
+          "rate": 0.3,
+          "bulk_density": 3000,
+          "bearing": 1200000,
+          "cut": 300000,
+          "wet_bearing": 0.9,
+          "swell": 0.05,
+          "shear_friction": 1.6,
+          "shear_friction_wet": 1.4,
+          "tensile": 25000,
+          "shear_depth": 0.02,
+          "compact_pressure": 55000,
+          "regrow": 4,
+          "grain_friction": 0.85,
+          "grain_friction_dynamic": 0.68,
+          "grain_rolling": 0.85,
+          "grain_restitution": 0.1,
+          "grain_cohesion": 0.0,
+          "shade": [
+            0.38,
+            0.12,
+            0.09
+          ],
+          "light": [
+            0.88,
+            0.47,
+            0.22
+          ],
+          "shape": 2.0,
+          "vary": 0.07,
+          "vary_scale": 0.2
+        }
+      }
+    },
+    "gravel": {
+      "file": "materials/materials.toml",
+      "gameId": "gravel",
+      "groups": {
+        "soil physics": {
+          "repose_deg": 38.0,
+          "slide_deg": 28.0,
+          "cohesion": 0.01,
+          "rate": 0.8,
+          "bulk_density": 1800,
+          "bearing": 600000,
+          "cut": 270000,
+          "loose_bearing": 0.15,
+          "bearing_power": 2.0,
+          "loose_cut": 0.3,
+          "cut_power": 1,
+          "wet_bearing": 0.85,
+          "swell": 0.1,
+          "shear_friction": 1.5,
+          "shear_friction_wet": 1.3,
+          "shear_depth": 0.025,
+          "compact_pressure": 55000,
+          "regrow": 4,
+          "grain_friction": 0.78,
+          "grain_friction_dynamic": 0.624,
+          "grain_rolling": 0.7,
+          "grain_restitution": 0.1,
+          "grain_cohesion": 0.0,
+          "shade": [
+            0.29,
+            0.32,
+            0.38
+          ],
+          "light": [
+            0.74,
+            0.73,
+            0.7
+          ],
+          "clod": 1.3,
+          "round": 0.4,
+          "shape": 2.0
+        }
+      }
+    },
+    "sand": {
+      "file": "materials/materials.toml",
+      "gameId": "sand",
+      "groups": {
+        "soil physics": {
+          "repose_deg": 34.0,
+          "slide_deg": 25.0,
+          "cohesion": 0.0,
+          "rate": 1.0,
+          "bulk_density": 1600,
+          "bearing": 350000,
+          "bearing_top": 0.7,
+          "bearing_top_packed": 0.7,
+          "bearing_full_m": 0.1,
+          "bearing_gain": 100000,
+          "loose_bearing": 0.257,
+          "bearing_power": 3,
+          "loose_cut": 0.3,
+          "cut_power": 1,
+          "cut": 50000,
+          "wet_bearing": 0.5,
+          "swell": 0.15,
+          "shear_friction": 1.2,
+          "shear_friction_wet": 0.9,
+          "shear_depth": 0.02,
+          "compact_pressure": 55000,
+          "regrow": 2,
+          "grain_friction": 0.55,
+          "grain_friction_dynamic": 0.44,
+          "grain_rolling": 0.6,
+          "grain_restitution": 0.05,
+          "grain_cohesion": 0.0,
+          "shade": [
+            0.53,
+            0.44,
+            0.31
+          ],
+          "light": [
+            0.98,
+            0.9,
+            0.67
+          ],
+          "shape": 2.0
+        }
+      }
+    },
+    "roadmix": {
+      "file": "materials/materials.toml",
+      "gameId": "roadmix",
+      "groups": {
+        "soil physics": {
+          "repose_deg": 38.0,
+          "cohesion": 0.1,
+          "rate": 0.8,
+          "bulk_density": 1900,
+          "bearing": 450000,
+          "cut": 396000,
+          "wet_bearing": 0.6,
+          "swell": 0.12,
+          "shear_friction": 1.4,
+          "shear_friction_wet": 1.0,
+          "tensile": 10000,
+          "shear_depth": 0.02,
+          "compact_pressure": 55000,
+          "regrow": 4,
+          "grain_friction": 0.78,
+          "grain_friction_dynamic": 0.624,
+          "grain_rolling": 0.7,
+          "grain_restitution": 0.1,
+          "grain_cohesion": 0.0,
+          "shade": [
+            0.25,
+            0.22,
+            0.22
+          ],
+          "light": [
+            0.61,
+            0.54,
+            0.46
+          ]
+        }
+      }
+    },
+    "dirt": {
+      "file": "materials/materials.toml",
+      "gameId": "dirt",
+      "groups": {
+        "soil physics": {
+          "repose_deg": 50.0,
+          "slide_deg": 28.0,
+          "cohesion": 1.2,
+          "rate": 1.0,
+          "bulk_density": 1600,
+          "bearing": 410000,
+          "bearing_top": 0.5,
+          "bearing_full_m": 0.15,
+          "bearing_gain": 200000,
+          "cut": 100000,
+          "wet_bearing": 0.35,
+          "undrained": true,
+          "swell": 0.25,
+          "shear_friction": 1.0,
+          "shear_friction_wet": 0.3,
+          "tensile": 25000,
+          "shear_depth": 0.01,
+          "shear_packed": 0.05,
+          "compact_pressure": 55000,
+          "grain_friction": 0.85,
+          "grain_friction_dynamic": 0.68,
+          "grain_rolling": 1.11,
+          "grain_restitution": 0.02,
+          "grain_cohesion": 4.0,
+          "grain_clump": true,
+          "shade": [
+            0.31,
+            0.21,
+            0.22
+          ],
+          "light": [
+            0.77,
+            0.54,
+            0.38
+          ],
+          "shape": 1.0,
+          "spread": 0.66,
+          "vary": 0.0,
+          "round": 0.0,
+          "clod": 0.5,
+          "sink": 0.908,
+          "crest_size": 0.0,
+          "crest_step": 0.256
+        }
+      }
+    },
+    "clay": {
+      "file": "materials/materials.toml",
+      "gameId": "clay",
+      "groups": {
+        "soil physics": {
+          "repose_deg": 50.0,
+          "slide_deg": 32.0,
+          "cohesion": 1.2,
+          "rate": 1.0,
+          "bulk_density": 1600,
+          "bearing": 400000,
+          "bearing_top": 0.5,
+          "bearing_full_m": 0.15,
+          "bearing_gain": 200000,
+          "cut": 100000,
+          "wet_bearing": 0.34722222,
+          "undrained": true,
+          "swell": 0.25,
+          "shear_friction": 1.0,
+          "shear_friction_wet": 0.3,
+          "tensile": 25000,
+          "shear_depth": 0.01,
+          "shear_packed": 0.05,
+          "compact_pressure": 55000,
+          "pack_max_vibrated": 0.8,
+          "grain_friction": 1.2,
+          "grain_friction_dynamic": 0.96,
+          "grain_rolling": 1.2,
+          "grain_restitution": 0.02,
+          "grain_cohesion": 40.0,
+          "grain_clump": true,
+          "grain_fit_over": 4.0,
+          "shade": [
+            0.31,
+            0.21,
+            0.22
+          ],
+          "light": [
+            0.77,
+            0.54,
+            0.38
+          ],
+          "shape": 1.0,
+          "spread": 0.66,
+          "vary": 0.0,
+          "round": 0.0,
+          "clod": 0.5,
+          "sink": 0.908,
+          "crest_size": 0.0,
+          "crest_step": 0.256
+        }
+      }
+    },
+    "asphalt": {
+      "file": "materials/materials.toml",
+      "gameId": "asphalt",
+      "groups": {
+        "soil physics": {
+          "repose_deg": 60.0,
+          "cohesion": 10.0,
+          "clod": 0.0,
+          "rate": 0.0,
+          "bulk_density": 2400,
+          "bearing": 5000000,
+          "cut": 3000000,
+          "swell": 0.0,
+          "shear_friction": 1.5,
+          "shear_friction_keyed": 0.7,
+          "shear_depth": 0.0,
+          "tensile": 1000000,
+          "hard": true,
+          "infiltration": 1e-05,
+          "grain_friction": 0.9,
+          "grain_friction_dynamic": 0.72,
+          "grain_rolling": 0.9,
+          "grain_restitution": 0.05,
+          "grain_cohesion": 0.0,
+          "shade": [
+            0.19,
+            0.2,
+            0.23
+          ],
+          "light": [
+            0.49,
+            0.48,
+            0.46
+          ]
+        }
+      }
+    },
+    "ice": {
+      "file": "materials/materials.toml",
+      "gameId": "ice",
+      "groups": {
+        "soil physics": {
+          "repose_deg": 60.0,
+          "cohesion": 10.0,
+          "rate": 0.0,
+          "bulk_density": 917,
+          "bearing": 2000000,
+          "cut": 2000000,
+          "swell": 0.0,
+          "shear_friction": 0.16,
+          "shear_friction_wet": 0.12,
+          "shear_friction_keyed": 0.5,
+          "shear_depth": 0.0,
+          "tensile": 700000,
+          "hard": true,
+          "infiltration": 0.0,
+          "wear_show": 1.0,
+          "facet": 0.0,
+          "clod": 0.0,
+          "grain_friction": 0.78,
+          "grain_friction_dynamic": 0.624,
+          "grain_rolling": 0.7,
+          "grain_restitution": 0.1,
+          "grain_cohesion": 0.0,
+          "shade": [
+            0.45,
+            0.6,
+            0.78
+          ],
+          "light": [
+            0.96,
+            0.99,
+            1.0
+          ]
+        }
+      }
+    },
+    "snow": {
+      "file": "materials/materials.toml",
+      "gameId": "snow",
+      "groups": {
+        "soil physics": {
+          "overlay": true,
+          "repose_deg": 38.0,
+          "slide_deg": 30.0,
+          "cohesion": 0.05,
+          "cohesion_loose": 0.05,
+          "rate": 1.0,
+          "bulk_density": 200,
+          "bearing": 250000,
+          "cut": 37500,
+          "bearing_power": 3.0,
+          "loose_bearing": 0.02,
+          "wet_bearing": 0.5,
+          "swell": 0.85,
+          "shear_friction": 0.6,
+          "shear_friction_wet": 0.4,
+          "shear_friction_keyed": 1.2,
+          "tensile": 2000,
+          "shear_depth": 0.03,
+          "pack_depth": 100.0,
+          "compact_pressure": 18000,
+          "pack_max": 1.0,
+          "grain_friction": 0.7,
+          "grain_friction_dynamic": 0.56,
+          "grain_rolling": 0.8,
+          "grain_restitution": 0.02,
+          "grain_cohesion": 2.0,
+          "packed_from": 0.2,
+          "shade": [
+            0.62,
+            0.68,
+            0.78
+          ],
+          "light": [
+            0.99,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "rock": {
+      "file": "materials/materials.toml",
+      "gameId": "rock",
+      "groups": {
+        "soil physics": {
+          "repose_deg": 89.0,
+          "cohesion": 100.0,
+          "rate": 0.0,
+          "bulk_density": 2700,
+          "bearing": 5000000,
+          "cut": 5000000,
+          "swell": 0.0,
+          "shear_friction": 1.5,
+          "shear_friction_keyed": 0.7,
+          "shear_depth": 0.0,
+          "tensile": 5000000,
+          "hard": true,
+          "infiltration": 1e-05,
+          "fertile": true,
+          "regrow": 4,
+          "grain_friction": 0.9,
+          "grain_friction_dynamic": 0.72,
+          "grain_rolling": 0.9,
+          "grain_restitution": 0.05,
+          "grain_cohesion": 0.0,
+          "stone": 1.0,
+          "clod_density": 0.0,
+          "shade": [
+            0.36,
+            0.36,
+            0.4
+          ],
+          "light": [
+            0.78,
+            0.76,
+            0.72
+          ]
+        }
+      }
+    },
+    "concrete": {
+      "file": "materials/materials.toml",
+      "gameId": "concrete",
+      "groups": {
+        "soil physics": {
+          "repose_deg": 60.0,
+          "cohesion": 10.0,
+          "rate": 0.0,
+          "bulk_density": 2400,
+          "bearing": 5000000,
+          "cut": 5000000,
+          "swell": 0.0,
+          "shear_friction": 1.5,
+          "shear_friction_keyed": 0.7,
+          "shear_depth": 0.0,
+          "tensile": 3000000,
+          "span": 8.0,
+          "hard": true,
+          "infiltration": 1e-05,
+          "grain_friction": 0.9,
+          "grain_friction_dynamic": 0.72,
+          "grain_rolling": 0.9,
+          "grain_restitution": 0.05,
+          "grain_cohesion": 0.0,
+          "facet": 0.15,
+          "clod": 0.0,
+          "shade": [
+            0.4,
+            0.41,
+            0.44
+          ],
+          "light": [
+            0.82,
+            0.81,
+            0.78
+          ]
+        }
+      }
+    },
+    "duff": {
+      "file": "materials/materials.toml",
+      "gameId": "duff",
+      "groups": {
+        "soil physics": {
+          "repose_deg": 45.0,
+          "slide_deg": 30.0,
+          "cohesion": 0.5,
+          "rate": 1.0,
+          "bulk_density": 1300,
+          "bearing": 250000,
+          "bearing_top": 0.5,
+          "bearing_full_m": 0.15,
+          "bearing_gain": 200000,
+          "cut": 60000,
+          "wet_bearing": 0.15,
+          "damp": 0.4,
+          "undrained": true,
+          "swell": 0.3,
+          "shear_friction": 1.0,
+          "shear_friction_wet": 0.2,
+          "tensile": 15000,
+          "shear_depth": 0.01,
+          "shear_packed": 0.05,
+          "compact_pressure": 40000,
+          "pack_max_vibrated": 0.8,
+          "grain_friction": 1.2,
+          "grain_friction_dynamic": 0.96,
+          "grain_rolling": 1.2,
+          "grain_restitution": 0.02,
+          "grain_cohesion": 30.0,
+          "shade": [
+            0.2,
+            0.13,
+            0.11
+          ],
+          "light": [
+            0.34,
+            0.26,
+            0.18
+          ],
+          "shape": 1.0,
+          "spread": 0.66,
+          "vary": 0.0,
+          "round": 0.0,
+          "clod": 0.5,
+          "clod_level": 1
+        }
+      }
+    },
+    "topsoil": {
+      "file": "materials/materials.toml",
+      "gameId": "topsoil",
+      "groups": {
+        "soil physics": {
+          "repose_deg": 45.0,
+          "slide_deg": 30.0,
+          "cohesion": 0.5,
+          "rate": 1.0,
+          "bulk_density": 1300,
+          "bearing": 250000,
+          "bearing_top": 0.5,
+          "bearing_full_m": 0.15,
+          "bearing_gain": 200000,
+          "cut": 60000,
+          "wet_bearing": 0.25,
+          "undrained": true,
+          "swell": 0.3,
+          "shear_friction": 1.0,
+          "shear_friction_wet": 0.2,
+          "tensile": 15000,
+          "shear_depth": 0.01,
+          "shear_packed": 0.05,
+          "compact_pressure": 40000,
+          "pack_max_vibrated": 0.8,
+          "grain_friction": 1.2,
+          "grain_friction_dynamic": 0.96,
+          "grain_rolling": 1.2,
+          "grain_restitution": 0.02,
+          "grain_cohesion": 30.0,
+          "shade": [
+            0.2,
+            0.13,
+            0.11
+          ],
+          "light": [
+            0.34,
+            0.26,
+            0.18
+          ],
+          "shape": 1.0,
+          "spread": 0.66,
+          "vary": 0.0,
+          "round": 0.0,
+          "clod": 0.5,
+          "clod_level": 1
+        }
+      }
+    },
+    "moraine": {
+      "file": "materials/materials.toml",
+      "gameId": "moraine",
+      "groups": {
+        "soil physics": {
+          "repose_deg": 38.0,
+          "slide_deg": 28.0,
+          "cohesion": 0.1,
+          "rate": 0.8,
+          "bulk_density": 1800,
+          "bearing": 300000,
+          "cut": 270000,
+          "wet_bearing": 0.85,
+          "swell": 0.1,
+          "shear_friction": 1.5,
+          "shear_friction_wet": 1.3,
+          "shear_depth": 0.025,
+          "compact_pressure": 55000,
+          "regrow": 2,
+          "grain_friction": 0.78,
+          "grain_friction_dynamic": 0.624,
+          "grain_rolling": 0.7,
+          "grain_restitution": 0.1,
+          "grain_cohesion": 0.0,
+          "shade": [
+            0.26,
+            0.22,
+            0.19
+          ],
+          "light": [
+            0.62,
+            0.53,
+            0.41
+          ],
+          "shape": 1.0,
+          "spread": 0.66,
+          "vary": 0.35,
+          "round": 0.0,
+          "clod": 0.5,
+          "clod_level": 1
+        }
+      }
+    },
+    "quartz-gravel": {
+      "file": "materials/materials.toml",
+      "gameId": "quartz_gravel",
+      "groups": {
+        "soil physics": {
+          "repose_deg": 38.0,
+          "slide_deg": 28.0,
+          "cohesion": 0.01,
+          "rate": 0.8,
+          "bulk_density": 3000,
+          "bearing": 600000,
+          "cut": 270000,
+          "loose_bearing": 0.15,
+          "bearing_power": 2.0,
+          "loose_cut": 0.3,
+          "cut_power": 1,
+          "wet_bearing": 0.85,
+          "swell": 0.1,
+          "shear_friction": 1.5,
+          "shear_friction_wet": 1.3,
+          "shear_depth": 0.025,
+          "compact_pressure": 55000,
+          "grain_friction": 0.78,
+          "grain_friction_dynamic": 0.624,
+          "grain_rolling": 0.7,
+          "grain_restitution": 0.1,
+          "grain_cohesion": 0.0,
+          "fertile": false,
+          "shade": [
+            0.58,
+            0.6,
+            0.68
+          ],
+          "light": [
+            0.98,
+            0.98,
+            0.98
+          ],
+          "clod": 1.3,
+          "round": 0.4,
+          "shape": 2.0,
+          "vary": 0.12,
+          "vary_scale": 0.4
+        }
+      }
+    }
+  },
+  "aliases": {
+    "tilled": "topsoil",
+    "rubble": "gravel",
+    "timber": "gravel",
+    "walk": "concrete",
+    "chert": "moraine",
+    "paint_rock": "dirt",
+    "blackjack": "gravel",
+    "space_rock": "quartz",
+    "space_gravel": "quartz_gravel",
+    "blue_ore": "rusty_ore",
+    "blue_ore_3": "rusty_ore_2"
+  },
+  "sites": {
+    "valley": {
+      "file": "sites/valley/valley.toml",
+      "sha256": "c3201a5b2131ca19836c96b04a925fdbb27214c8057acd52445bb7d2a7dd6fba",
+      "mapVersion": "2026-12-05",
+      "cellSize": 0.25,
+      "spawnInfo": {
+        "Crawler Dozer": {
+          "yaw": -132.108,
+          "state": "Owned"
+        },
+        "Articulated Hauler": {
+          "yaw": -133.718,
+          "state": "Owned"
+        },
+        "Pickup Truck": {
+          "yaw": -133.718,
+          "state": "Owned",
+          "forwardStation": true
+        },
+        "Excavator": {
+          "yaw": 179.498,
+          "state": "On site"
+        },
+        "Dirt Bike": {
+          "yaw": 139.201,
+          "state": "On site"
+        },
+        "Hooklift Truck (east)": {
+          "yaw": 180,
+          "state": "Locked facility"
+        },
+        "Hooklift Truck (west)": {
+          "yaw": 180,
+          "state": "Locked facility"
+        },
+        "Track Feeder": {
+          "yaw": -90,
+          "state": "Locked facility"
+        },
+        "Large Wheel Loader": {
+          "yaw": -126.981,
+          "state": "Owned"
+        },
+        "Rock Claw": {
+          "yaw": -102.399,
+          "state": "On site"
+        },
+        "Wheeled Crusher": {
+          "yaw": -64.6272,
+          "state": "On site"
+        },
+        "Breaker": {
+          "yaw": 127.826,
+          "state": "On site"
+        }
+      },
+      "spawnRecords": [
+        {
+          "id": "avatar",
+          "x": 368.597,
+          "z": 191.159,
+          "yaw": 336.025,
+          "ownership": ""
+        },
+        {
+          "id": "hauler",
+          "x": 386.922,
+          "z": 175.191,
+          "yaw": -133.718,
+          "ownership": "owned"
+        },
+        {
+          "id": "dozer",
+          "x": 381.604,
+          "z": 183.962,
+          "yaw": -132.108,
+          "ownership": "owned"
+        },
+        {
+          "id": "wheeled_crusher",
+          "x": -48.5394,
+          "z": 215.774,
+          "yaw": -64.6272,
+          "ownership": ""
+        },
+        {
+          "id": "truck",
+          "x": 372.009,
+          "z": 186.418,
+          "yaw": -133.718,
+          "ownership": "owned"
+        },
+        {
+          "id": "excavator",
+          "x": 28.8529,
+          "z": 54.2814,
+          "yaw": 179.498,
+          "ownership": ""
+        },
+        {
+          "id": "dirtbike",
+          "x": 215.277,
+          "z": -72.3401,
+          "yaw": 139.201,
+          "ownership": ""
+        },
+        {
+          "id": "breaker",
+          "x": -78.4534,
+          "z": 205.152,
+          "yaw": 127.826,
+          "ownership": ""
+        },
+        {
+          "id": "feeder",
+          "x": 297.367,
+          "z": 205.411,
+          "yaw": -90,
+          "ownership": ""
+        },
+        {
+          "id": "hooklift",
+          "x": 270.1,
+          "z": 274,
+          "yaw": 180,
+          "ownership": ""
+        },
+        {
+          "id": "hooklift_2",
+          "x": 264.9,
+          "z": 274,
+          "yaw": 180,
+          "ownership": ""
+        },
+        {
+          "id": "large_loader_2",
+          "x": 385.28,
+          "z": 180.424,
+          "yaw": -126.981,
+          "ownership": "owned"
+        }
+      ],
+      "placementRecords": [
+        {
+          "kind": "machine",
+          "id": "dozer",
+          "x": 229.172,
+          "z": 217.757,
+          "yaw": -138.387
+        },
+        {
+          "kind": "machine",
+          "id": "large_loader",
+          "x": 390.328,
+          "z": 169.341,
+          "yaw": 65.1999
+        },
+        {
+          "kind": "machine",
+          "id": "hauler",
+          "x": 238.876,
+          "z": 208.495,
+          "yaw": -133.718
+        },
+        {
+          "kind": "attachment",
+          "id": "wheeled_crusher",
+          "x": -23.6678,
+          "z": 230.758,
+          "yaw": -14.1754
+        },
+        {
+          "kind": "machine",
+          "id": "truck",
+          "x": 374.9,
+          "z": 184,
+          "yaw": -133.718
+        },
+        {
+          "kind": "machine",
+          "id": "excavator",
+          "x": -94.2932,
+          "z": -500.87,
+          "yaw": -112.702
+        },
+        {
+          "kind": "machine",
+          "id": "dirtbike",
+          "x": 220.307,
+          "z": -72.3053,
+          "yaw": 139.201
+        },
+        {
+          "kind": "attachment",
+          "id": "breaker",
+          "x": -61.1247,
+          "z": 180.452,
+          "yaw": -100.312
+        },
+        {
+          "kind": "attachment",
+          "id": "bucket",
+          "x": 201.995,
+          "z": -39.4629,
+          "yaw": -135.6
+        },
+        {
+          "kind": "attachment",
+          "id": "planing_bucket",
+          "x": 411.285,
+          "z": -413.168,
+          "yaw": -149.6
+        },
+        {
+          "kind": "attachment",
+          "id": "tiltrotator",
+          "x": 408.297,
+          "z": -429.422,
+          "yaw": 126.401
+        },
+        {
+          "kind": "attachment",
+          "id": "large_bucket",
+          "x": 194.81,
+          "z": -46.7433,
+          "yaw": -122
+        },
+        {
+          "kind": "attachment",
+          "id": "screener",
+          "x": -164.458,
+          "z": -269.838,
+          "yaw": -82.7273
+        },
+        {
+          "kind": "machine",
+          "id": "compactor",
+          "x": -161.292,
+          "z": 246.292,
+          "yaw": -71.1904
+        },
+        {
+          "kind": "attachment",
+          "id": "rock_claw",
+          "x": -60.1074,
+          "z": 204.208,
+          "yaw": -102.399
+        },
+        {
+          "kind": "machine",
+          "id": "feeder",
+          "x": 297.47,
+          "z": 205.419,
+          "yaw": -90
+        },
+        {
+          "kind": "machine",
+          "id": "hooklift",
+          "x": 264.9,
+          "z": 274,
+          "yaw": 180
+        }
+      ],
+      "groundLayers": [
+        {
+          "material": "dirt",
+          "thickness": 80,
+          "density": 0.6
+        }
+      ]
+    },
+    "flower-hill": {
+      "file": "sites/flower_hill/flower_hill.toml",
+      "sha256": "63b759c6aaa8d5b14dcbe9fa5b32e62b094438e786b723c165986d28653ea96d",
+      "mapVersion": "2026-12-05",
+      "cellSize": 0.25,
+      "spawnInfo": {
+        "Crawler Dozer": {
+          "yaw": 96.8588,
+          "state": "Owned"
+        },
+        "Pickup Truck": {
+          "yaw": 73.5129,
+          "state": "On site"
+        },
+        "Articulated Hauler": {
+          "yaw": -85.0173,
+          "state": "Owned"
+        },
+        "Large Wheel Loader": {
+          "yaw": 160.601,
+          "state": "Owned"
+        },
+        "Forward Station": {
+          "yaw": 48,
+          "state": "On site"
+        }
+      },
+      "spawnRecords": [
+        {
+          "id": "dozer",
+          "x": 79.3176,
+          "z": 138.502,
+          "yaw": 96.8588,
+          "ownership": "owned"
+        },
+        {
+          "id": "hauler",
+          "x": 96.8214,
+          "z": 136.569,
+          "yaw": -85.0173,
+          "ownership": "owned"
+        },
+        {
+          "id": "avatar",
+          "x": 83.5164,
+          "z": 147.767,
+          "yaw": 41.7137,
+          "ownership": ""
+        },
+        {
+          "id": "large_loader",
+          "x": 91.9569,
+          "z": 154.553,
+          "yaw": 160.601,
+          "ownership": "owned"
+        },
+        {
+          "id": "truck",
+          "x": 6.1157,
+          "z": -93.7633,
+          "yaw": 73.5129,
+          "ownership": ""
+        }
+      ],
+      "placementRecords": [
+        {
+          "kind": "machine",
+          "id": "hauler",
+          "x": 9.74768,
+          "z": 108.201,
+          "yaw": -125.389
+        },
+        {
+          "kind": "machine",
+          "id": "large_loader",
+          "x": 80.8315,
+          "z": 154.387,
+          "yaw": 177.957
+        },
+        {
+          "kind": "machine",
+          "id": "excavator",
+          "x": 64.556,
+          "z": 151.354,
+          "yaw": 52.32
+        },
+        {
+          "kind": "attachment",
+          "id": "forward_station",
+          "x": 67,
+          "z": 148.5,
+          "yaw": 48
+        }
+      ],
+      "groundLayers": [
+        {
+          "material": "dirt",
+          "thickness": 10,
+          "density": 0.6
+        }
+      ]
+    }
+  },
+  "missions": {
+    "ore": {
+      "file": "sites/valley/valley.toml",
+      "tasks": [
+        {
+          "kind": "sold",
+          "pay": 0,
+          "fields": {
+            "tonnes": 50
+          },
+          "label": "Central Ironstone",
+          "material": "rusty_ore"
+        },
+        {
+          "kind": "sold",
+          "pay": 0,
+          "fields": {
+            "tonnes": 50
+          },
+          "label": "Northwest Azurite",
+          "material": "blue_ore_2"
+        },
+        {
+          "kind": "sold",
+          "pay": 0,
+          "fields": {
+            "tonnes": 50
+          },
+          "label": "Northeast Ironstone",
+          "material": "rusty_ore_2"
+        }
+      ]
+    },
+    "quartz": {
+      "file": "sites/valley/valley.toml",
+      "tasks": [
+        {
+          "kind": "blown",
+          "pay": 0,
+          "fields": {
+            "x": 393.5,
+            "z": -330.2,
+            "sx": 8,
+            "sz": 8,
+            "yaw_deg": 0,
+            "height": -42,
+            "share": 0.9
+          },
+          "label": "East Quartz Pillar",
+          "material": "quartz"
+        },
+        {
+          "kind": "blown",
+          "pay": 0,
+          "fields": {
+            "x": -178.2,
+            "z": 234.7,
+            "sx": 8,
+            "sz": 8,
+            "yaw_deg": 0,
+            "height": 83.7,
+            "share": 0.9
+          },
+          "label": "Southwest Quartz Pillar",
+          "material": "quartz"
+        },
+        {
+          "kind": "blown",
+          "pay": 0,
+          "fields": {
+            "x": -202.6,
+            "z": -164,
+            "sx": 8,
+            "sz": 8,
+            "yaw_deg": 0,
+            "height": 63.6,
+            "share": 0.9
+          },
+          "label": "West Quartz Pillar",
+          "material": "quartz"
+        }
+      ]
+    },
+    "swamp": {
+      "file": "sites/valley/valley.toml",
+      "tasks": [
+        {
+          "kind": "drain",
+          "pay": 0,
+          "fields": {
+            "x": 410.25,
+            "z": -336,
+            "sx": 91.5,
+            "sz": 192,
+            "yaw_deg": 0,
+            "depth": 0.1,
+            "share": 0.75
+          },
+          "label": "East Swamp Drainage Zone"
+        }
+      ]
+    },
+    "the-gap": {
+      "file": "sites/valley/valley.toml",
+      "tasks": [
+        {
+          "kind": "gap",
+          "pay": 0,
+          "fields": {
+            "x": 69.8755,
+            "z": -389.459,
+            "sx": 47.5,
+            "sz": 64.25,
+            "yaw_deg": -28.9607
+          },
+          "label": "The Gap",
+          "machine": "pickup-truck"
+        }
+      ]
+    },
+    "crusher": {
+      "file": "sites/valley/valley.toml",
+      "tasks": [
+        {
+          "kind": "crush",
+          "pay": 0,
+          "fields": {
+            "tonnes": 30
+          }
+        }
+      ]
+    },
+    "rescue-the-excavator": {
+      "file": "sites/valley/valley.toml",
+      "tasks": [
+        {
+          "kind": "rescue",
+          "pay": 0,
+          "fields": {
+            "x": 20.6464,
+            "z": 57.2151,
+            "sx": 55.5,
+            "sz": 93.75,
+            "yaw_deg": 48.7118
+          },
+          "label": "Excavator Rescue Zone",
+          "machine": "excavator"
+        }
+      ]
+    },
+    "up-the-hill-part-2": {
+      "file": "sites/valley/valley.toml",
+      "tasks": [
+        {
+          "kind": "rock",
+          "pay": 0,
+          "fields": {
+            "x": 129.951,
+            "z": -385.182,
+            "sx": 10.75,
+            "sz": 10.5,
+            "yaw_deg": 0,
+            "half_min": 2,
+            "count": 1
+          },
+          "label": "Hilltop Clearing"
+        }
+      ]
+    },
+    "sand-beach": {
+      "file": "sites/valley/valley.toml",
+      "tasks": [
+        {
+          "kind": "clear",
+          "pay": 6600,
+          "fields": {
+            "x": 107.988,
+            "z": -564.687,
+            "sx": 60.5,
+            "sz": 29.75,
+            "yaw_deg": -45.645,
+            "tolerance": 0.05,
+            "share": 1
+          },
+          "label": "Sand Beach",
+          "material": "topsoil"
+        },
+        {
+          "kind": "cover",
+          "pay": 15000,
+          "fields": {
+            "x": 107.988,
+            "z": -564.687,
+            "sx": 60.5,
+            "sz": 29.75,
+            "yaw_deg": -45.645,
+            "depth": 0.5,
+            "purity": 0.8,
+            "share": 1
+          },
+          "material": "sand"
+        }
+      ]
+    },
+    "sand-haul-and-more": {
+      "file": "sites/flower_hill/flower_hill.toml",
+      "tasks": [
+        {
+          "kind": "fill",
+          "pay": 12000,
+          "fields": {
+            "x": 78.2143,
+            "z": 152.701,
+            "sx": 9,
+            "sz": 9,
+            "yaw_deg": 43,
+            "tonnes": 40
+          },
+          "label": "Sand Delivery Pad",
+          "material": "sand"
+        },
+        {
+          "kind": "find",
+          "pay": 0,
+          "fields": {},
+          "machine": "pickup-truck"
+        },
+        {
+          "kind": "jump",
+          "pay": 1250,
+          "fields": {
+            "width": 3
+          },
+          "machine": "pickup-truck"
+        },
+        {
+          "kind": "rock",
+          "pay": 1500,
+          "fields": {
+            "x": 21.273,
+            "z": 16.897,
+            "sx": 35.5,
+            "sz": 22,
+            "yaw_deg": 0,
+            "half_min": 1.5,
+            "count": 1
+          },
+          "label": "Boulder Hill Target"
+        }
+      ]
+    }
+  },
+  "bindings": {
+    "machines": {
+      "drive": {
+        "key": "W / S",
+        "pad": "RT / LT",
+        "stick": "-left y",
+        "stick_alt": "pedals x / pedals y"
+      },
+      "steer": {
+        "key": "A / D",
+        "pad": "-LS x",
+        "stick": "-left x",
+        "stick_alt": "-wheel x"
+      },
+      "brake": {
+        "key": "Space",
+        "pad": "d-pad left",
+        "stick": "left button 2"
+      },
+      "range1": {
+        "key": "1",
+        "pad": "",
+        "stick": ""
+      },
+      "range2": {
+        "key": "2",
+        "pad": "",
+        "stick": ""
+      },
+      "range3": {
+        "key": "3",
+        "pad": "",
+        "stick": ""
+      },
+      "range4": {
+        "key": "4",
+        "pad": "",
+        "stick": ""
+      },
+      "range5": {
+        "key": "5",
+        "pad": "",
+        "stick": ""
+      },
+      "range6": {
+        "key": "6",
+        "pad": "",
+        "stick": ""
+      },
+      "range7": {
+        "key": "7",
+        "pad": "",
+        "stick": ""
+      },
+      "range8": {
+        "key": "8",
+        "pad": "",
+        "stick": ""
+      },
+      "range9": {
+        "key": "9",
+        "pad": "",
+        "stick": ""
+      },
+      "lift": {
+        "key": "Down / Up",
+        "pad": "LB + RS y",
+        "stick": "right y"
+      },
+      "curl": {
+        "key": "Left / Right",
+        "key_alt": "LMB / RMB",
+        "pad": "LB + -RS x",
+        "stick": "-right x"
+      },
+      "slew": {
+        "key": "E / Q",
+        "pad": "d-pad up / d-pad down",
+        "stick": "right button 1 / left button 1"
+      },
+      "front_end": {
+        "key": "Left Alt",
+        "key_alt": "Right Alt",
+        "pad": "RB",
+        "stick": ""
+      },
+      "side_left": {
+        "key": "Left Shift",
+        "key_alt": "Right Shift",
+        "pad": "",
+        "stick": ""
+      },
+      "side_right": {
+        "key": "Left Ctrl",
+        "key_alt": "Right Ctrl",
+        "pad": "",
+        "stick": ""
+      },
+      "outlet": {
+        "key": "O / I",
+        "pad": "",
+        "stick": ""
+      },
+      "lean": {
+        "key": "Down / Up",
+        "pad": "LS y",
+        "pad_alt": "d-pad down / d-pad up",
+        "stick": "left button 1 / right button 1"
+      },
+      "winch": {
+        "key": "X / Z",
+        "pad": "",
+        "stick": ""
+      },
+      "attachment": {
+        "key": "T",
+        "pad": "B",
+        "stick": ""
+      },
+      "range": {
+        "key": "",
+        "pad": "",
+        "stick": ""
+      },
+      "switch_attachment": {
+        "key": "R",
+        "pad": "",
+        "stick": ""
+      },
+      "warning_light": {
+        "key": "L",
+        "pad": "",
+        "stick": ""
+      },
+      "horn": {
+        "key": "M",
+        "pad": "d-pad right",
+        "stick": ""
+      },
+      "outlets": {
+        "key": "",
+        "pad": "",
+        "stick": ""
+      },
+      "hitch_quick": {
+        "key": "K",
+        "pad": "",
+        "stick": ""
+      },
+      "diff_lock": {
+        "key": "B",
+        "pad": "",
+        "stick": ""
+      },
+      "implement_lock": {
+        "key": "U",
+        "pad": "",
+        "stick": ""
+      },
+      "tailgate_lock": {
+        "key": "Y",
+        "pad": "",
+        "stick": ""
+      },
+      "lift_axle": {
+        "key": "H",
+        "pad": "",
+        "stick": ""
+      },
+      "float": {
+        "key": "N",
+        "pad": "A",
+        "stick": "right button 4"
+      },
+      "respawn": {
+        "key": "Backspace",
+        "pad": "Back",
+        "stick": "right button 3"
+      },
+      "orbit": {
+        "key": "mouse + arrows",
+        "pad": "RS",
+        "stick": "left hat"
+      },
+      "steer_return": {
+        "key": "at speed",
+        "pad": "at speed",
+        "stick": "at speed"
+      },
+      "steer_hold_below": {
+        "key": 2.0,
+        "pad": 2.0,
+        "stick": 2.0
+      },
+      "steer_return_at": {
+        "key": 7.0,
+        "pad": 7.0,
+        "stick": 7.0
+      },
+      "steer_return_rate": {
+        "key": 1.0,
+        "pad": 1.0,
+        "stick": 1.0
+      },
+      "hold_grade": {
+        "key": "J",
+        "pad": "A",
+        "stick": "right button 7"
+      },
+      "hold_lock": {
+        "key": "H",
+        "pad": "",
+        "stick": "right button 8"
+      },
+      "hold_offset": {
+        "key": "",
+        "pad": "",
+        "stick": ""
+      },
+      "hold_area": {
+        "key": "Tab",
+        "pad": "",
+        "stick": ""
+      },
+      "hold_lower": {
+        "key": ",",
+        "pad": "",
+        "stick": ""
+      },
+      "hold_raise": {
+        "key": ".",
+        "pad": "",
+        "stick": ""
+      }
+    },
+    "loader": {
+      "drive": {
+        "key": "W / S",
+        "pad": "RT / LT",
+        "stick": "-left y",
+        "stick_alt": "pedals x / pedals y"
+      },
+      "lift": {
+        "key": "Down / Up",
+        "pad": "LB + RS y",
+        "stick": "right y"
+      },
+      "curl": {
+        "key": "Left / Right",
+        "key_alt": "LMB / RMB",
+        "pad": "LB + -RS x",
+        "stick": "-right x"
+      },
+      "orbit": {
+        "key": "mouse + arrows",
+        "pad": "RS",
+        "stick": "left hat"
+      }
+    },
+    "mounts": {
+      "drive": {
+        "key": "W / S",
+        "pad": "RT / LT",
+        "stick": "-left y",
+        "stick_alt": "pedals x / pedals y"
+      }
+    },
+    "dozer": {
+      "horn": {
+        "key": "M",
+        "pad": "",
+        "stick": ""
+      },
+      "float": {
+        "key": "N",
+        "pad": "B",
+        "stick": "right button 4"
+      },
+      "attachment": {
+        "key": "T",
+        "pad": "",
+        "stick": ""
+      },
+      "throttle": {
+        "key": "W / S",
+        "pad": "-LS y",
+        "stick": "-left y"
+      },
+      "steer": {
+        "key": "D / A",
+        "pad": "LS x",
+        "stick": "left x"
+      },
+      "lift": {
+        "key": "Down / Up",
+        "pad": "LB + RS y",
+        "stick": "right y"
+      },
+      "curl": {
+        "key": "Left / Right",
+        "key_alt": "LMB / RMB",
+        "pad": "LB + -RS x",
+        "stick": "-right x"
+      },
+      "blade_angle": {
+        "key": "E / Q",
+        "pad": "d-pad left / d-pad right",
+        "stick": "right hat right / right hat left"
+      },
+      "blade_pitch": {
+        "key": "Z / X",
+        "pad": "d-pad down / d-pad up",
+        "stick": "right hat up / right hat down"
+      },
+      "orbit": {
+        "key": "mouse + arrows",
+        "pad": "RS",
+        "stick": "left hat"
+      }
+    },
+    "excavator": {
+      "horn": {
+        "key": "M",
+        "pad": "",
+        "stick": ""
+      },
+      "hold_grade_held": {
+        "key": "Space",
+        "pad": "",
+        "stick": ""
+      },
+      "track_left": {
+        "key": "",
+        "pad": "LT / LB",
+        "stick": "left button 1 / left button 2"
+      },
+      "track_right": {
+        "key": "",
+        "pad": "RT / RB",
+        "stick": "right button 1 / right button 2"
+      },
+      "travel": {
+        "key": "Left Shift + W / Left Shift + S",
+        "key_alt": "Right Shift + W / Right Shift + S",
+        "pad": "",
+        "stick": ""
+      },
+      "travel_steer": {
+        "key": "Left Shift + D / Left Shift + A",
+        "key_alt": "Right Shift + D / Right Shift + A",
+        "pad": "",
+        "stick": ""
+      },
+      "lift": {
+        "key": "Down / Up",
+        "pad": "RS y",
+        "stick": "right y"
+      },
+      "slew": {
+        "key": "D / A",
+        "pad": "LS x",
+        "stick": "left x"
+      },
+      "stick": {
+        "key": "S / W",
+        "pad": "LS y",
+        "stick": "left y"
+      },
+      "curl": {
+        "key": "Left / Right",
+        "key_alt": "LMB / RMB",
+        "pad": "-RS x",
+        "stick": "-right x"
+      },
+      "thumb": {
+        "key": "Left Shift + Up / Left Shift + Down",
+        "key_alt": "Right Shift + Up / Right Shift + Down",
+        "pad": "B + -LS y",
+        "stick": "right hat up / right hat down"
+      },
+      "rotator_tilt": {
+        "key": "Left Shift + Up / Left Shift + Down",
+        "key_alt": "Right Shift + Up / Right Shift + Down",
+        "pad": "B + -LS y",
+        "stick": "right SOL-R mini x"
+      },
+      "rotator_turn": {
+        "key": "Left Shift + Right / Left Shift + Left",
+        "key_alt": "Right Shift + Right / Right Shift + Left",
+        "pad": "B + LS x",
+        "stick": "left SOL-R mini x"
+      },
+      "gripper": {
+        "key": "Left Alt + Up / Left Alt + Down",
+        "key_alt": "Right Alt + Up / Right Alt + Down",
+        "pad": "B + RT / B + LT",
+        "stick": "right hat up / right hat down"
+      },
+      "orbit": {
+        "key": "mouse",
+        "pad": "d-pad",
+        "stick": "left hat"
+      }
+    },
+    "feeder": {
+      "float": {
+        "key": "N",
+        "pad": "A",
+        "stick": "right button 4"
+      }
+    },
+    "player": {
+      "menu": {
+        "key": "",
+        "pad": "",
+        "stick": "left button 5"
+      },
+      "wheel": {
+        "key": "",
+        "pad": "Y",
+        "stick": "right button 5"
+      },
+      "grid": {
+        "key": "G",
+        "pad": "",
+        "stick": ""
+      },
+      "minimap": {
+        "key": "",
+        "pad": "",
+        "stick": ""
+      },
+      "jobs": {
+        "key": "",
+        "pad": "",
+        "stick": ""
+      },
+      "hud": {
+        "key": "",
+        "pad": "",
+        "stick": ""
+      },
+      "camera": {
+        "key": "C",
+        "pad": "RS click",
+        "stick": "left button 4"
+      },
+      "camera_behind": {
+        "key": "V",
+        "pad": "LS click",
+        "stick": "left button 3"
+      },
+      "use": {
+        "key": "F",
+        "pad": "X",
+        "stick": "right button 6"
+      },
+      "use_next": {
+        "key": "",
+        "pad": "",
+        "stick": ""
+      },
+      "walk_fwd": {
+        "key": "W / S",
+        "pad": "-LS y",
+        "stick": "-left y"
+      },
+      "walk_side": {
+        "key": "D / A",
+        "pad": "LS x",
+        "stick": "left x"
+      },
+      "jump": {
+        "key": "Space",
+        "pad": "A",
+        "stick": "left button 6"
+      },
+      "loosen": {
+        "key": "B",
+        "pad": "",
+        "stick": ""
+      },
+      "tool": {
+        "key": "LMB",
+        "pad": "B",
+        "stick": "right button 3"
+      },
+      "chain_stow": {
+        "key": "T",
+        "pad": "Back",
+        "stick": ""
+      },
+      "mark_height": {
+        "key": "Up / Down",
+        "pad": "d-pad up / d-pad down",
+        "stick": "left hat up / left hat down"
+      },
+      "stick_mode": {
+        "key": "Left / Right",
+        "pad": "d-pad left / d-pad right",
+        "stick": "left hat left / left hat right"
+      },
+      "summon": {
+        "key": "Q",
+        "pad": "",
+        "stick": "right button 4"
+      },
+      "detonate": {
+        "key": "G",
+        "pad": "",
+        "stick": ""
+      },
+      "belt": {
+        "key": "",
+        "pad": "",
+        "stick": ""
+      },
+      "belt_none": {
+        "key": "1",
+        "pad": "",
+        "stick": ""
+      },
+      "belt_chain": {
+        "key": "2",
+        "pad": "",
+        "stick": ""
+      },
+      "belt_drill": {
+        "key": "3",
+        "pad": "",
+        "stick": ""
+      },
+      "belt_anchor": {
+        "key": "",
+        "pad": "",
+        "stick": ""
+      },
+      "belt_dynamite": {
+        "key": "4",
+        "pad": "",
+        "stick": ""
+      },
+      "belt_detonator": {
+        "key": "",
+        "pad": "",
+        "stick": ""
+      },
+      "belt_sticks": {
+        "key": "5",
+        "pad": "",
+        "stick": ""
+      },
+      "belt_spray": {
+        "key": "6",
+        "pad": "",
+        "stick": ""
+      },
+      "belt_flags": {
+        "key": "7",
+        "pad": "",
+        "stick": ""
+      },
+      "belt_camera": {
+        "key": "8",
+        "pad": "",
+        "stick": ""
+      },
+      "belt_swap": {
+        "key": "Tab",
+        "pad": "LB",
+        "stick": ""
+      },
+      "belt_cycle": {
+        "key": "",
+        "pad": "RT / LT",
+        "stick": "right button 1 / left button 1"
+      },
+      "respawn": {
+        "key": "Backspace",
+        "pad": "",
+        "stick": ""
+      },
+      "jack": {
+        "key": "X / Z",
+        "pad": "RB / LT",
+        "stick": "right button 2 / left button 2"
+      },
+      "look": {
+        "key": "mouse + arrows",
+        "pad": "RS + d-pad",
+        "stick": "right stick",
+        "stick_alt": "left hat"
+      }
+    }
+  },
+  "controls": {
+    "pad": {
+      "deadzone": 0.25,
+      "curve": 1.5,
+      "square_band": 0.12,
+      "lever_band": 0.15,
+      "look_rate_deg": 193.4,
+      "invert_look_y": false
+    },
+    "stick": {
+      "deadzone": 0.05,
+      "curve": 1.0,
+      "drive_throw": 0.7,
+      "ram_gain": 2.0
+    },
+    "wheel": {
+      "lock": 0.25
+    },
+    "mouse": {
+      "look_deg_per_px": 0.14,
+      "swipe_look_deg": 4,
+      "scroll_zoom": 0.1,
+      "scroll_fov_deg": 5,
+      "stick_px": 150
+    },
+    "key": {
+      "look_rate_deg": 90,
+      "steer_rate": 0.7
+    },
+    "steer": {
+      "rate": 1.0,
+      "wheel_takes": 0.05
+    },
+    "fly": {
+      "speed": 15,
+      "fast": 60,
+      "faster": 300,
+      "zoom": 0.7,
+      "edit": 60
+    },
+    "survey": {
+      "fly_per_m": 1.0,
+      "fly_min": 10,
+      "fast": 4
+    },
+    "chase": {
+      "min_elevation_deg": -10,
+      "max_elevation_deg": 80,
+      "speed_smooth": 0.5,
+      "glide_speed": 20,
+      "glide_min": 0.3,
+      "aim_smooth": 0.2,
+      "zoom_smooth": 0.08,
+      "tow_share": 1.0,
+      "tow_smooth": 0.8,
+      "vel_smooth": 0.3,
+      "floor": 1.5,
+      "floor_ease": 0.3,
+      "sight_clear": 0.5
+    },
+    "cab": {
+      "pitch_deg": -9,
+      "look_deg": 75,
+      "fov_deg": 80,
+      "follow_share": 0.5,
+      "follow_smooth": 0.2
+    },
+    "editor": {
+      "radius": 6,
+      "hardness": 0.5,
+      "thickness_per_s": 1.0,
+      "paint_depth": 0.15,
+      "smooth_per_s": 2.0,
+      "headroom": 3,
+      "height": 2,
+      "mask_overlay": 0.45,
+      "photo_overlay": 0.85,
+      "photo_relief": 0.6,
+      "contour_step": 1.0,
+      "contour_index": 5,
+      "contour_opacity": 0.7,
+      "tree_lean_max_deg": 15,
+      "autosave_s": 30
+    }
+  },
+  "loadout": {
+    "cruise_mps": 9.0,
+    "lane_m": 1.4,
+    "lookahead_s": 1.2,
+    "lat_accel": 2.0,
+    "brake_decel": 1.5,
+    "fill_m3": 8.0,
+    "idle_s": 12.0,
+    "leave_m3": 0.25,
+    "settle_s": 2.0,
+    "stuck_s": 20.0,
+    "lost_s": 5.0,
+    "edge_in_m": 0.5,
+    "edge_out_m": 0.5,
+    "carry_m": 0.35
+  },
+  "achievements": {
+    "achievements": {
+      "big_air_drop_m": 1.0,
+      "big_air_s": 3.0,
+      "off_map_m": 1.0,
+      "tree_top_m": 0.3,
+      "push_recent_s": 3.0,
+      "level_every_s": 10.0,
+      "coffee_stencil": "coffe"
+    },
+    "lap": [
+      {
+        "site": "valley",
+        "track": "Red",
+        "under_s": 60.0,
+        "length": 350.0,
+        "achievement": "MOTOCROSS"
+      }
+    ],
+    "stat": [
+      {
+        "name": "TREES_FELLED",
+        "tiers": [
+          [
+            100,
+            "FELLED_100"
+          ],
+          [
+            1000,
+            "FELLED_1000"
+          ]
+        ]
+      },
+      {
+        "name": "ROCK_BLASTED_T",
+        "tiers": [
+          [
+            100,
+            "BLASTED_100"
+          ],
+          [
+            1000,
+            "BLASTED_1000"
+          ]
+        ]
+      },
+      {
+        "name": "ROCK_CRUSHED_T",
+        "tiers": [
+          [
+            100,
+            "CRUSHED_100"
+          ],
+          [
+            1000,
+            "CRUSHED_1000"
+          ]
+        ]
+      },
+      {
+        "name": "GRAVEL_SCREENED_T",
+        "tiers": [
+          [
+            100,
+            "SCREENED_GRAVEL_100"
+          ],
+          [
+            1000,
+            "SCREENED_GRAVEL_1000"
+          ]
+        ]
+      },
+      {
+        "name": "SAND_SCREENED_T",
+        "tiers": [
+          [
+            100,
+            "SCREENED_SAND_100"
+          ],
+          [
+            1000,
+            "SCREENED_SAND_1000"
+          ]
+        ]
+      }
+    ]
+  }
+}

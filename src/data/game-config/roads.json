@@ -1,0 +1,61 @@
+{
+  "grade": {
+    "max": 0.08,
+    "main": 0.06
+  },
+  "surfaces": {
+    "paved": {
+      "density": 1.0,
+      "layers": [
+        {
+          "material": "gravel",
+          "depth": 0.3
+        },
+        {
+          "material": "asphalt",
+          "depth": 0.1
+        }
+      ]
+    },
+    "dirt": {
+      "density": 0.9,
+      "layers": [
+        {
+          "material": "roadmix",
+          "depth": 0.25
+        }
+      ]
+    },
+    "path": {
+      "density": 0.85,
+      "layers": [
+        {
+          "material": "roadmix",
+          "depth": 0.1
+        }
+      ]
+    },
+    "paved_path": {
+      "density": 1.0,
+      "layers": [
+        {
+          "material": "gravel",
+          "depth": 0.1
+        },
+        {
+          "material": "asphalt",
+          "depth": 0.05
+        }
+      ]
+    },
+    "rail": {
+      "density": 0.9,
+      "layers": [
+        {
+          "material": "gravel",
+          "depth": 0.4
+        }
+      ]
+    }
+  }
+}

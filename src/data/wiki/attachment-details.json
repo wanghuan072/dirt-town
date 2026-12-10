@@ -1,0 +1,859 @@
+{
+  "breaker": {
+    "source": "https://dirttowngame.wiki/attachments/breaker/",
+    "specs": [
+      [
+        "Hammer mass",
+        "2,600 kg"
+      ],
+      [
+        "Strike frequency",
+        "6 Hz"
+      ],
+      [
+        "Bracket mass",
+        "290 kg"
+      ],
+      [
+        "Width",
+        "0.52 m"
+      ],
+      [
+        "Chisel stroke",
+        "0.04 m"
+      ],
+      [
+        "Split rate",
+        "1.15 s/m³"
+      ],
+      [
+        "Bite radius",
+        "0.6 m"
+      ]
+    ],
+    "note": "The launch configuration places a free breaker on Valley at X −78.5 m, Z 205.2 m."
+  },
+  "rock-claw": {
+    "source": "https://dirttowngame.wiki/attachments/rock-claw/",
+    "specs": [
+      [
+        "Width",
+        "1.15 m"
+      ],
+      [
+        "Maximum closure",
+        "63.63°"
+      ],
+      [
+        "Mass",
+        "450 kg"
+      ],
+      [
+        "Bracket mass",
+        "145 kg"
+      ],
+      [
+        "Rotor mass",
+        "400 kg"
+      ],
+      [
+        "Jaw A mass",
+        "350 kg"
+      ],
+      [
+        "Jaw B mass",
+        "250 kg"
+      ]
+    ]
+  },
+  "tiltrotator": {
+    "source": "https://dirttowngame.wiki/attachments/tiltrotator/",
+    "specs": [
+      [
+        "Tilt",
+        "40° either side"
+      ],
+      [
+        "Rotation",
+        "360°"
+      ],
+      [
+        "Frame mass",
+        "361 kg"
+      ],
+      [
+        "Tilt mass",
+        "289 kg"
+      ],
+      [
+        "Rotor mass",
+        "433 kg"
+      ],
+      [
+        "Max curl angle",
+        "117 °"
+      ],
+      [
+        "Tilt torque",
+        "86580 N·m"
+      ],
+      [
+        "Rotate torque",
+        "23080 N·m"
+      ],
+      [
+        "Grip open angle",
+        "100 °"
+      ]
+    ]
+  },
+  "rock-bucket": {
+    "source": "https://dirttowngame.wiki/attachments/rock-bucket/",
+    "specs": [
+      [
+        "Bucket mass",
+        "800 kg"
+      ],
+      [
+        "Teeth",
+        "5"
+      ],
+      [
+        "Overall width (panels)",
+        "1.4 m"
+      ],
+      [
+        "Tooth pitch",
+        "0.339 m"
+      ]
+    ]
+  },
+  "planing-bucket": {
+    "source": "https://dirttowngame.wiki/attachments/planing-bucket/",
+    "specs": [
+      [
+        "Cutting width",
+        "2.3052 m"
+      ],
+      [
+        "Bucket mass",
+        "1,226 kg"
+      ],
+      [
+        "Bracket mass",
+        "290 kg"
+      ],
+      [
+        "Load half-width",
+        "1.0961 m"
+      ],
+      [
+        "Load width (derived)",
+        "2.19 m"
+      ],
+      [
+        "Overall width (panels)",
+        "2.37 m"
+      ],
+      [
+        "Teeth",
+        "0"
+      ],
+      [
+        "Lip Z",
+        "1.3842 m"
+      ],
+      [
+        "Heap height",
+        "0.25 m"
+      ]
+    ]
+  },
+  "digging-bucket": {
+    "source": "https://dirttowngame.wiki/attachments/digging-bucket/",
+    "specs": [
+      [
+        "Width",
+        "1.397 m"
+      ],
+      [
+        "Mass",
+        "800 kg"
+      ],
+      [
+        "Load half-width",
+        "0.6328 m"
+      ],
+      [
+        "Load width (derived)",
+        "1.27 m"
+      ],
+      [
+        "Teeth",
+        "5"
+      ],
+      [
+        "Lip Z",
+        "1.7176 m"
+      ],
+      [
+        "Rim rise",
+        "0.339 m"
+      ]
+    ]
+  },
+  "loader-planing-bucket": {
+    "source": "https://dirttowngame.wiki/attachments/loader-planing-bucket/",
+    "specs": [
+      [
+        "Configured width",
+        "2.82 m"
+      ],
+      [
+        "Mass",
+        "1,860 kg"
+      ],
+      [
+        "Half-width",
+        "1.4116 m"
+      ],
+      [
+        "Load half-width",
+        "1.5684 m"
+      ],
+      [
+        "Load width (derived)",
+        "3.14 m"
+      ],
+      [
+        "Mouth width (panels)",
+        "3.14 m"
+      ],
+      [
+        "Overall width (panels)",
+        "3.28 m"
+      ],
+      [
+        "Depth",
+        "1.6883 m"
+      ],
+      [
+        "Wall height",
+        "0.715 m"
+      ]
+    ]
+  },
+  "loader-rock-bucket": {
+    "source": "https://dirttowngame.wiki/attachments/loader-rock-bucket/",
+    "specs": [
+      [
+        "Width",
+        "2.72 m"
+      ],
+      [
+        "Depth",
+        "1.62 m"
+      ],
+      [
+        "Mass",
+        "1670 kg"
+      ],
+      [
+        "Half-width",
+        "1.3599 m"
+      ],
+      [
+        "Load half-width",
+        "1.5111 m"
+      ],
+      [
+        "Load width (derived)",
+        "3.02 m"
+      ],
+      [
+        "Mouth width (panels)",
+        "3.02 m"
+      ],
+      [
+        "Overall width (panels)",
+        "3.13 m"
+      ],
+      [
+        "Wall height",
+        "0.88 m"
+      ],
+      [
+        "Rock friction",
+        "0.3"
+      ]
+    ]
+  },
+  "large-loader-bucket": {
+    "source": "https://dirttowngame.wiki/attachments/large-loader-bucket/",
+    "specs": [
+      [
+        "Width",
+        "2.72 m"
+      ],
+      [
+        "Depth",
+        "1.457 m"
+      ],
+      [
+        "Mass",
+        "1670 kg"
+      ],
+      [
+        "Half-width",
+        "1.3599 m"
+      ],
+      [
+        "Load half-width",
+        "1.5111 m"
+      ],
+      [
+        "Load width (derived)",
+        "3.02 m"
+      ],
+      [
+        "Mouth width (panels)",
+        "3.02 m"
+      ],
+      [
+        "Overall width (panels)",
+        "3.19 m"
+      ],
+      [
+        "Wall height",
+        "0.88 m"
+      ]
+    ]
+  },
+  "blade": {
+    "source": "https://dirttowngame.wiki/attachments/blade/",
+    "specs": [
+      [
+        "Width",
+        "4.08 m"
+      ],
+      [
+        "Mass",
+        "1256 kg"
+      ],
+      [
+        "Height",
+        "1.263 m"
+      ],
+      [
+        "thickness m",
+        "0.1"
+      ],
+      [
+        "Max blade angle",
+        "24 °"
+      ],
+      [
+        "Min tilt angle",
+        "-8.5 °"
+      ],
+      [
+        "Max tilt angle",
+        "8.5 °"
+      ]
+    ]
+  },
+  "winch": {
+    "source": "https://dirttowngame.wiki/attachments/winch/",
+    "specs": [
+      [
+        "Rated pull",
+        "73 kN"
+      ],
+      [
+        "Maximum line length",
+        "25 m"
+      ],
+      [
+        "Line speed",
+        "0.24 m/s"
+      ]
+    ]
+  },
+  "tipper-body": {
+    "source": "https://dirttowngame.wiki/attachments/tipper/",
+    "specs": [
+      [
+        "Internal load width",
+        "2.42 m"
+      ],
+      [
+        "Body length",
+        "5.6 m"
+      ],
+      [
+        "Mass",
+        "2600 kg"
+      ],
+      [
+        "Tailgate mass",
+        "300 kg"
+      ],
+      [
+        "Load half-width",
+        "1.21 m"
+      ],
+      [
+        "Overall width (panels)",
+        "2.62 m"
+      ],
+      [
+        "Floor Y",
+        "0.3 m"
+      ],
+      [
+        "Top Y",
+        "1.12 m"
+      ],
+      [
+        "Front Z",
+        "2.5 m"
+      ],
+      [
+        "Rear Z",
+        "-2.54 m"
+      ]
+    ]
+  },
+  "creek-pipe": {
+    "source": "https://dirttowngame.wiki/attachments/creek-pipe/",
+    "specs": [
+      [
+        "Length",
+        "10.67 m"
+      ],
+      [
+        "Bore",
+        "1.6 m"
+      ],
+      [
+        "Mass",
+        "1400 kg"
+      ],
+      [
+        "Friction",
+        "0.6"
+      ],
+      [
+        "Bearing capacity",
+        "40 kN"
+      ],
+      [
+        "Soil hold",
+        "25 kN/m³"
+      ]
+    ],
+    "note": "New Valley saves on public build 27184849 no longer start with free pipes. Older saves retain their pipes."
+  },
+  "pallet-forks": {
+    "source": "https://dirttowngame.wiki/attachments/pallet-forks/",
+    "specs": [
+      [
+        "Width",
+        "1.9 m"
+      ],
+      [
+        "Mass",
+        "500 kg"
+      ],
+      [
+        "Tine mass",
+        "25 kg"
+      ],
+      [
+        "Height",
+        "0.802 m"
+      ],
+      [
+        "Length",
+        "1.485 m"
+      ],
+      [
+        "Sharpness",
+        "0.085"
+      ]
+    ],
+    "note": "The shop configuration contains an unlisted value of 5,000. The launch shop has no purchase listing for pallet forks."
+  },
+  "wheel-loader-bucket": {
+    "source": "https://dirttowngame.wiki/attachments/bucket/",
+    "specs": [
+      [
+        "Width",
+        "2.34 m"
+      ],
+      [
+        "Mass",
+        "900 kg"
+      ],
+      [
+        "Half-width",
+        "1.17 m"
+      ],
+      [
+        "Load half-width",
+        "1.3 m"
+      ],
+      [
+        "Load width (derived)",
+        "2.6 m"
+      ],
+      [
+        "Mouth width (panels)",
+        "2.6 m"
+      ],
+      [
+        "Overall width (panels)",
+        "2.7 m"
+      ],
+      [
+        "Depth",
+        "1.25 m"
+      ],
+      [
+        "Wall height",
+        "0.8 m"
+      ]
+    ]
+  },
+  "flipper-bucket": {
+    "source": "https://dirttowngame.wiki/attachments/flipper-bucket/",
+    "specs": [
+      [
+        "Mouth width",
+        "3.27 m"
+      ],
+      [
+        "Mass",
+        "1180 kg"
+      ],
+      [
+        "Load half-width",
+        "1.027 m"
+      ],
+      [
+        "Load width (derived)",
+        "2.05 m"
+      ],
+      [
+        "Overall width (panels)",
+        "3.37 m"
+      ],
+      [
+        "Lip Z",
+        "1.508 m"
+      ],
+      [
+        "Floor Y",
+        "0.025 m"
+      ]
+    ]
+  },
+  "jib": {
+    "source": "https://dirttowngame.wiki/attachments/loader-jib/",
+    "specs": [
+      [
+        "Mass",
+        "350 kg"
+      ],
+      [
+        "heel",
+        "[0,-0.37,1]"
+      ],
+      [
+        "eye",
+        "[0,0.74,2.94]"
+      ]
+    ]
+  },
+  "angle-plow": {
+    "source": "https://dirttowngame.wiki/attachments/plow/",
+    "specs": [
+      [
+        "Blade width",
+        "4.29 m"
+      ],
+      [
+        "Mass",
+        "550 kg"
+      ],
+      [
+        "Frame mass",
+        "110 kg"
+      ],
+      [
+        "Float minimum angle",
+        "-45.3 °"
+      ],
+      [
+        "Blade height",
+        "1.1 m"
+      ],
+      [
+        "Blade thickness",
+        "0.07 m"
+      ],
+      [
+        "Max blade angle",
+        "35 °"
+      ]
+    ]
+  },
+  "truck-plow": {
+    "source": "https://dirttowngame.wiki/attachments/truck-snow-plow/",
+    "specs": [
+      [
+        "Blade width",
+        "3.5 m"
+      ],
+      [
+        "Mount mass",
+        "250 kg"
+      ],
+      [
+        "Blade mass",
+        "1000 kg"
+      ],
+      [
+        "Blade height",
+        "1.4 m"
+      ],
+      [
+        "Blade thickness",
+        "0.12 m"
+      ],
+      [
+        "Max blade angle",
+        "35 °"
+      ],
+      [
+        "Max lift",
+        "0.45"
+      ]
+    ]
+  },
+  "reversible-plow": {
+    "source": "https://dirttowngame.wiki/attachments/reversible-plow/",
+    "specs": [
+      [
+        "Blade mass",
+        "950 kg"
+      ],
+      [
+        "lift force",
+        "35000"
+      ],
+      [
+        "press force",
+        "15000"
+      ],
+      [
+        "Flip rate",
+        "60 °/s"
+      ],
+      [
+        "Yaw angle",
+        "35 °"
+      ]
+    ]
+  },
+  "front-loader": {
+    "source": "https://dirttowngame.wiki/attachments/front-loader/",
+    "specs": [
+      [
+        "Arm mass",
+        "380 kg"
+      ],
+      [
+        "Frame mass",
+        "180 kg"
+      ],
+      [
+        "Carrier mass",
+        "70 kg"
+      ],
+      [
+        "Arm low angle",
+        "-7.5 °"
+      ],
+      [
+        "Arm high angle",
+        "70 °"
+      ],
+      [
+        "lift torque",
+        "55000"
+      ],
+      [
+        "tilt torque",
+        "20000"
+      ]
+    ]
+  },
+  "front-loader-bucket": {
+    "source": "https://dirttowngame.wiki/attachments/euro-bucket/",
+    "specs": [
+      [
+        "Width",
+        "2.0 m"
+      ],
+      [
+        "Mass",
+        "250 kg"
+      ],
+      [
+        "Half-width",
+        "1 m"
+      ],
+      [
+        "Load half-width",
+        "0.99 m"
+      ],
+      [
+        "Load width (derived)",
+        "1.98 m"
+      ],
+      [
+        "Mouth width (panels)",
+        "2 m"
+      ],
+      [
+        "Overall width (panels)",
+        "2.1 m"
+      ],
+      [
+        "Depth",
+        "0.72 m"
+      ],
+      [
+        "Wall height",
+        "0.78 m"
+      ],
+      [
+        "Heap height",
+        "0.15 m"
+      ]
+    ]
+  },
+  "front-loader-forks": {
+    "source": "https://dirttowngame.wiki/attachments/euro-forks/",
+    "specs": [
+      [
+        "Mass per tine",
+        "15 kg"
+      ],
+      [
+        "Mass",
+        "150 kg"
+      ],
+      [
+        "tine travel",
+        "[0.18,0.58]"
+      ],
+      [
+        "tine rate",
+        "0.12"
+      ],
+      [
+        "tine force",
+        "10000"
+      ]
+    ]
+  },
+  "tipping-trailer": {
+    "source": "https://dirttowngame.wiki/attachments/tipping-trailer/",
+    "specs": [
+      [
+        "Maximum tip",
+        "50°"
+      ],
+      [
+        "Frame mass",
+        "1300 kg"
+      ],
+      [
+        "Bed mass",
+        "700 kg"
+      ],
+      [
+        "Tailgate mass",
+        "60 kg"
+      ],
+      [
+        "Half-width",
+        "1.05 m"
+      ],
+      [
+        "Width",
+        "2.1 m"
+      ],
+      [
+        "Bed length (derived)",
+        "4.2 m"
+      ],
+      [
+        "Bed height (derived)",
+        "0.6 m"
+      ]
+    ]
+  },
+  "bale-trailer": {
+    "source": "https://dirttowngame.wiki/attachments/bale-trailer/",
+    "specs": [
+      [
+        "Maximum yaw",
+        "75°"
+      ],
+      [
+        "Mass",
+        "1800 kg"
+      ],
+      [
+        "Deck width (derived)",
+        "2.5 m"
+      ],
+      [
+        "Deck length (derived)",
+        "8 m"
+      ],
+      [
+        "rails half",
+        "[1.25,0.1,4]"
+      ]
+    ]
+  },
+  "flatrack": {
+    "source": "https://dirttowngame.wiki/attachments/flatrack/",
+    "specs": [
+      [
+        "Mass",
+        "1,800 kg"
+      ],
+      [
+        "Deck width (derived)",
+        "2.5 m"
+      ],
+      [
+        "Deck length (derived)",
+        "5.69 m"
+      ],
+      [
+        "bar pos",
+        "[0,1.67,3.05]"
+      ],
+      [
+        "Friction",
+        "0.3"
+      ]
+    ]
+  }
+}

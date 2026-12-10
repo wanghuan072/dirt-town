@@ -1,0 +1,247 @@
+[
+  {
+    "slug": "valley",
+    "title": "Valley",
+    "description": "Explore the mining site, starting equipment and quarry attachments.",
+    "bounds": [
+      -224,
+      -648,
+      456,
+      280
+    ],
+    "source": "https://dirttowngame.wiki/sites/valley/",
+    "points": [
+      [
+        "Crawler Dozer",
+        "Machines",
+        381.604,
+        183.962,
+        "/machines/crawler-dozer"
+      ],
+      [
+        "Articulated Hauler",
+        "Machines",
+        386.922,
+        175.191,
+        "/machines/articulated-hauler"
+      ],
+      [
+        "Pickup Truck",
+        "Machines",
+        372.009,
+        186.418,
+        "/machines/pickup-truck"
+      ],
+      [
+        "Excavator",
+        "Machines",
+        28.8529,
+        54.2814,
+        "/machines/excavator"
+      ],
+      [
+        "Dirt Bike",
+        "Machines",
+        215.277,
+        -72.3401,
+        "/machines/dirt-bike"
+      ],
+      [
+        "Hooklift Truck (east)",
+        "Facilities",
+        270.1,
+        274,
+        "/machines/hooklift-truck"
+      ],
+      [
+        "Hooklift Truck (west)",
+        "Facilities",
+        264.9,
+        274,
+        "/machines/hooklift-truck"
+      ],
+      [
+        "Track Feeder",
+        "Facilities",
+        297.47,
+        205.419,
+        "/machines/track-feeder"
+      ],
+      [
+        "Large Wheel Loader",
+        "Machines",
+        385.28,
+        180.424,
+        "/machines/large-wheel-loader"
+      ],
+      [
+        "Rock Claw",
+        "Attachments",
+        -60.1074,
+        204.208,
+        "/wiki/attachments/rock-claw"
+      ],
+      [
+        "Wheeled Crusher",
+        "Machines",
+        -48.5394,
+        215.774,
+        "/machines/wheeled-crusher"
+      ],
+      [
+        "Breaker",
+        "Attachments",
+        -78.4534,
+        205.152,
+        "/wiki/attachments/breaker"
+      ],
+      [
+        "Excavator Rescue Zone",
+        "Mission zones",
+        20.6464,
+        57.2151,
+        "/missions#rescue-the-excavator"
+      ],
+      [
+        "East Swamp Drainage Zone",
+        "Mission zones",
+        410.25,
+        -336,
+        "/missions#swamp"
+      ],
+      [
+        "East Quartz Pillar",
+        "Mission zones",
+        393.5,
+        -330.2,
+        "/missions#quartz"
+      ],
+      [
+        "Southwest Quartz Pillar",
+        "Mission zones",
+        -178.2,
+        234.7,
+        "/missions#quartz"
+      ],
+      [
+        "West Quartz Pillar",
+        "Mission zones",
+        -202.6,
+        -164,
+        "/missions#quartz"
+      ],
+      [
+        "The Gap",
+        "Mission zones",
+        69.8755,
+        -389.459,
+        "/missions#the-gap"
+      ],
+      [
+        "Hilltop Clearing",
+        "Mission zones",
+        129.951,
+        -385.182,
+        "/missions#up-the-hill-part-2"
+      ],
+      [
+        "Sand Beach",
+        "Mission zones",
+        107.988,
+        -564.687,
+        "/missions#sand-beach"
+      ],
+      [
+        "Central Ironstone",
+        "Resources",
+        203,
+        -62,
+        "/wiki/materials/ironstone"
+      ],
+      [
+        "Northwest Azurite",
+        "Resources",
+        -128,
+        -512,
+        "/wiki/materials/azurite"
+      ],
+      [
+        "Northeast Ironstone",
+        "Resources",
+        405,
+        -565,
+        "/wiki/materials/northeast-ironstone"
+      ]
+    ]
+  },
+  {
+    "slug": "flower-hill",
+    "title": "Flower Hill",
+    "description": "Find the tutorial equipment and plan your first sand haul.",
+    "bounds": [
+      0,
+      -96,
+      128,
+      168
+    ],
+    "source": "https://dirttowngame.wiki/sites/flower-hill/",
+    "points": [
+      [
+        "Crawler Dozer",
+        "Machines",
+        79.3176,
+        138.502,
+        "/machines/crawler-dozer"
+      ],
+      [
+        "Pickup Truck",
+        "Machines",
+        6.1157,
+        -93.7633,
+        "/machines/pickup-truck"
+      ],
+      [
+        "Articulated Hauler",
+        "Machines",
+        96.8214,
+        136.569,
+        "/machines/articulated-hauler"
+      ],
+      [
+        "Large Wheel Loader",
+        "Machines",
+        91.9569,
+        154.553,
+        "/machines/large-wheel-loader"
+      ],
+      [
+        "Forward Station",
+        "Facilities",
+        67,
+        148.5,
+        "/machines/forward-station"
+      ],
+      [
+        "Sand Delivery Pad",
+        "Mission zones",
+        78.2143,
+        152.701,
+        "/missions#sand-haul-and-more"
+      ],
+      [
+        "Boulder Hill Target",
+        "Mission zones",
+        21.273,
+        16.897,
+        "/missions#sand-haul-and-more"
+      ],
+      [
+        "Sand Deposit",
+        "Resources",
+        60,
+        -66,
+        "/wiki/materials/sand"
+      ]
+    ]
+  }
+]

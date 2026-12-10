@@ -1,0 +1,132 @@
+[
+  {
+    "slug": "breaker",
+    "title": "Breaker",
+    "type": "Hammer",
+    "description": "Fit the hydraulic hammer to the excavator for rock or hard surfaces. Buy it at the Forward Station or look for it on Valley.",
+    "price": 30000.0,
+    "machine": "excavator",
+    "site": "Valley",
+    "source": "https://dirttowngame.wiki/attachments/breaker/"
+  },
+  {
+    "slug": "rock-claw",
+    "title": "Rock Claw",
+    "type": "Claw",
+    "description": "Grip a boulder with the excavator, rotate it and set it down where a bucket would struggle. A claw is placed on Valley.",
+    "price": 28000.0,
+    "machine": "excavator",
+    "site": "Valley",
+    "source": "https://dirttowngame.wiki/attachments/rock-claw/"
+  },
+  {
+    "slug": "tiltrotator",
+    "title": "Tiltrotator",
+    "type": "Coupler",
+    "description": "Tilt and rotate an excavator tool while you work along a slope or trench. Check the Forward Station fit and the Valley placement.",
+    "price": 45000.0,
+    "machine": "excavator",
+    "site": "Valley",
+    "source": "https://dirttowngame.wiki/attachments/tiltrotator/"
+  },
+  {
+    "slug": "rock-bucket",
+    "title": "Rock Bucket",
+    "type": "Bucket",
+    "description": "Let loose soil fall through the excavator bucket and keep the larger stones for a separate load.",
+    "price": 4200.0,
+    "machine": "excavator",
+    "site": null,
+    "source": "https://dirttowngame.wiki/attachments/rock-bucket/"
+  },
+  {
+    "slug": "planing-bucket",
+    "title": "Planing Bucket",
+    "type": "Bucket",
+    "description": "Use the straight cutting edge to trim a ditch or finish a slope with the excavator. Check Valley before buying it.",
+    "price": 3850.0,
+    "machine": "excavator",
+    "site": "Valley",
+    "source": "https://dirttowngame.wiki/attachments/planing-bucket/"
+  },
+  {
+    "slug": "digging-bucket",
+    "title": "Digging Bucket",
+    "type": "Bucket",
+    "description": "Start with the excavator’s standard toothed bucket for digging trenches and moving loose soil.",
+    "price": null,
+    "machine": "excavator",
+    "site": "Valley",
+    "source": "https://dirttowngame.wiki/attachments/digging-bucket/"
+  },
+  {
+    "slug": "loader-planing-bucket",
+    "title": "Loader Planing Bucket",
+    "type": "Bucket",
+    "description": "Use the straight edge to spread fill and finish a level surface with the Large Wheel Loader.",
+    "price": 14000.0,
+    "machine": "large-wheel-loader",
+    "site": null,
+    "source": "https://dirttowngame.wiki/attachments/loader-planing-bucket/"
+  },
+  {
+    "slug": "loader-rock-bucket",
+    "title": "Loader Rock Bucket",
+    "type": "Bucket",
+    "description": "Separate larger rock from loose material with the Large Wheel Loader’s skeleton bucket.",
+    "price": 24000.0,
+    "machine": "large-wheel-loader",
+    "site": null,
+    "source": "https://dirttowngame.wiki/attachments/loader-rock-bucket/"
+  },
+  {
+    "slug": "large-loader-bucket",
+    "title": "Large Loader Bucket",
+    "type": "Bucket",
+    "description": "Use the Large Wheel Loader’s standard bucket to scoop loose material and fill a hauler.",
+    "price": null,
+    "machine": "large-wheel-loader",
+    "site": "Valley",
+    "source": "https://dirttowngame.wiki/attachments/large-loader-bucket/"
+  },
+  {
+    "slug": "blade",
+    "title": "Blade",
+    "type": "Blade",
+    "description": "Use the crawler dozer blade to push a windrow, shape approaches and grade the roadbed.",
+    "price": null,
+    "machine": "crawler-dozer",
+    "site": null,
+    "source": "https://dirttowngame.wiki/attachments/blade/"
+  },
+  {
+    "slug": "winch",
+    "title": "Winch",
+    "type": "Recovery",
+    "description": "Use the pickup winch for recovery and check the pull range before positioning the truck.",
+    "price": null,
+    "machine": "pickup-truck",
+    "site": null,
+    "source": "https://dirttowngame.wiki/attachments/winch/"
+  },
+  {
+    "slug": "tipper-body",
+    "title": "Tipper Body",
+    "type": "Container",
+    "description": "Carry loose material in the detachable body that fits the Hooklift Truck at Valley’s load-out.",
+    "price": null,
+    "machine": "hooklift-truck",
+    "site": null,
+    "source": "https://dirttowngame.wiki/attachments/tipper/"
+  },
+  {
+    "slug": "creek-pipe",
+    "title": "Creek Pipe",
+    "type": "Infrastructure",
+    "description": "Buy a culvert pipe for a crossing that lets water pass under the road.",
+    "price": 2000.0,
+    "machine": null,
+    "site": null,
+    "source": "https://dirttowngame.wiki/attachments/creek-pipe/"
+  }
+]

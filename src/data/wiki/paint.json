@@ -1,0 +1,101 @@
+{
+  "palette": [
+    "#d6261f",
+    "#9e1f1a",
+    "#e8631f",
+    "#f2a61c",
+    "#f5c417",
+    "#f2e62e",
+    "#8cba2e",
+    "#2e8c3d",
+    "#1f5e3b",
+    "#2ba6a1",
+    "#1f87c7",
+    "#1f4fa8",
+    "#24305e",
+    "#6b40a1",
+    "#c2175c",
+    "#f28ab2",
+    "#8c592b",
+    "#d9bf8f",
+    "#f5f2e8",
+    "#c9c9c4",
+    "#8a8c8f",
+    "#4a4c4f",
+    "#292b2e",
+    "#121214"
+  ],
+  "machines": {
+    "excavator": {
+      "house": "#e09e1a",
+      "hood": "#54575e",
+      "counterweight": "#54575e",
+      "arm": "#54575e",
+      "thumb": "#54575e",
+      "bucket": "#54575e",
+      "undercarriage": "#54575e",
+      "track_wheels": "#54575e"
+    },
+    "crawler-dozer": {
+      "hood": "#e09e1a",
+      "cab": "#e09e1a",
+      "fenders": "#e09e1a",
+      "roof": "#e09e1a",
+      "rear": "#e09e1a",
+      "track_frames": "#e09e1a",
+      "push_frame": "#e09e1a",
+      "blade": "#e09e1a",
+      "track_wheels": "#e09e1a"
+    },
+    "large-wheel-loader": {
+      "body": "#e5a737",
+      "rims": "#e5a737",
+      "arm": "#454a4c",
+      "bucket": "#454a4c",
+      "fenders": "#292b30"
+    },
+    "articulated-hauler": {
+      "body": "#f2b82e",
+      "bed": "#f2b82e",
+      "rims": "#f2b82e",
+      "frame": "#292b30",
+      "mudguards": "#292b30"
+    },
+    "single-drum-roller": {
+      "body": "#e66b14",
+      "roof": "#66696e",
+      "frame": "#66696e",
+      "bumper": "#66696e",
+      "drum": "#66696e",
+      "rims": "#66696e",
+      "ladder": "#7c7d7e"
+    },
+    "pickup-truck": {
+      "cab": "#e6251e",
+      "hood": "#e6251e",
+      "front_fenders": "#e6251e",
+      "stripe": "#ffc134",
+      "bed": "#353c4b",
+      "rack": "#353c4b",
+      "bumpers": "#353c4b",
+      "rear_fenders": "#353c4b",
+      "rims": "#2c3540",
+      "hub_caps": "#f80b0a"
+    }
+  },
+  "fees": {
+    "panel": 300.0,
+    "color": 200.0
+  },
+  "sprayColors": {
+    "white": "#f2f2ed",
+    "black": "#1a1a1c",
+    "red": "#e64742",
+    "orange": "#ff8f3d",
+    "yellow": "#ffde3d",
+    "green": "#54c261",
+    "blue": "#4780e3",
+    "purple": "#9e61cf",
+    "pink": "#ff7db5"
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "december-8-demo-update",
+    "title": "December 8 Demo update",
+    "date": "2026-12-08",
+    "type": "Steam Demo · App 5471710",
+    "description": "Start a fresh save for the updated Demo. This patch changes physics and replaces compatibility with older Demo saves.",
+    "body": "Skyturns brought recent physics improvements and fixes to the free Steam Demo. The developer says previous Demo saves cannot load in this release. Start a fresh Flower Hill save for this Demo version.",
+    "source": "https://steamcommunity.com/games/5275590/announcements/detail/689775938650507900",
+    "art": "cabin"
+  },
+  {
+    "slug": "december-7-fix-release",
+    "title": "December 7 fix release",
+    "date": "2026-12-07",
+    "type": "Early Access · Build 27184849",
+    "description": "Check this patch if grading behaves differently or the game crashes on Apple silicon. Input and Site Editor fixes are also included.",
+    "body": "The public Early Access update revised grade hold and the excavator’s ISO arm control and expanded Workshop publishing. Badlands starts with a truck, Forward Station and dirt bike. New Valley saves no longer start with three creek pipes, while existing Valley saves keep them. The developer still listed issues with chains and a sand mission.",
+    "source": "https://steamcommunity.com/games/5275590/announcements/detail/689775938650507252",
+    "art": "grade"
+  },
+  {
+    "slug": "early-access-launch",
+    "title": "Dirt Town enters Early Access",
+    "date": "2026-12-04",
+    "type": "Game News",
+    "description": "Find the Steam release details for earthmoving, road building, mining and online co-op.",
+    "body": "The Early Access listing identifies the wheel loader, hauler, dozer and excavator as launch machines. Demo figures and vehicle availability should be treated as a separate snapshot.",
+    "source": "https://store.steampowered.com/app/5275590/Dirt_Town/",
+    "art": "valley"
+  },
+  {
+    "slug": "early-access-roadmap",
+    "title": "The Early Access roadmap",
+    "date": null,
+    "type": "Roadmap",
+    "description": "Skyturns has discussed snow, more sites and more machines. These plans do not have firm release dates.",
+    "body": "The developer describes snow as the planned first new environment after launch. The store also lists broader goals for forestry, mining, roads, racing and mudding without a dated delivery schedule.",
+    "source": "https://store.steampowered.com/app/5275590/Dirt_Town/",
+    "art": "cabin"
+  }
+]
