@@ -9,6 +9,7 @@ import ReferencePreview from '@/components/content/ReferencePreview';
 import JsonLd from '@/seo/JsonLd';
 import { heroArt, metadataFor } from '@/seo/metadata';
 import { pageSchema } from '@/seo/page-schema';
+import { pageHeading } from '@/seo/page-heading';
 import styles from '@/style/page/home/home.module.css';
 
 const intro = {path:'/',title:'Dirt Town',description:'Find the Valley excavator, haul your first load on Flower Hill, compare machines and plan roads with maps, guides and tools for Dirt Town.'};
@@ -39,12 +40,12 @@ export default function HomePage() {
       <Image className={styles.heroImage} src={heroArt} alt="Dirt Town artwork of a yellow excavator loading a haul truck in a mountain quarry" fill preload sizes="100vw"/>
       <div className="container"><div className={styles.heroCopy}>
         <p className={styles.kicker}><Mountain size={17} aria-hidden="true"/> THE UNOFFICIAL DIRT TOWN HUB</p>
-        <h1>Dirt Town</h1><p className={styles.subtitle}>Wiki, Guides, Maps &amp; Workshop</p>
+        <h1>{pageHeading(intro)}</h1><p className={styles.subtitle}>Wiki, Guides, Maps &amp; Workshop</p>
         <p className={styles.description}>Find the excavator on Valley, check what fits your loader, or plot a haul before you move a machine. Playing the Demo? Start with the Flower Hill walkthrough.</p>
         <div className={styles.actions}><a className={styles.gold} href="/machines">🚜 Explore Machines <ArrowRight size={17}/></a><a className={styles.green} href="/interactive-map"><MapPin size={18}/> Interactive Map <ArrowRight size={17}/></a></div>
       </div>
       <div className={styles.heroLinks}>{[['🚜','Machine Specs','Locations, power and attachments','/machines'],['📍','Interactive Map','Find equipment or mark a haul route','/interactive-map'],['🛠️','Workshop Tools','Practise controls and plan jobs','/tools']].map(([icon,title,summary,path])=><a href={path} key={path}><span aria-hidden="true">{icon}</span><span><strong>{title}</strong><small>{summary}</small></span></a>)}</div>
-      </div><small className={styles.heroCredit}>Illustration</small>
+      </div><small className={styles.heroCredit}>Concept artwork</small>
     </section>
     <div className={'container '+styles.body}>
       <section className={styles.quick} aria-label="Explore Dirt Town">{shortcuts.map(([icon,title,summary,path])=><a href={path} key={path}><span aria-hidden="true" className={styles.emoji}>{icon}</span><span><strong>{title}</strong><small>{summary}</small></span><ArrowRight size={15}/></a>)}</section>

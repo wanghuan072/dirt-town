@@ -45,8 +45,8 @@ export default function ReferencePreview({ path, large }: { path: string; large?
   if (illustration) return <div className={styles.preview+' '+styles.illustration} data-large={large}>
     <Image src={illustration} unoptimized fill
       sizes={large?'(max-width:768px) 100vw, 50vw':'(max-width:768px) 90vw, 30vw'}
-      alt={material?`Dirt Town ${material.title} material sample`:`Dirt Town ${attachment?.title} attachment shown on its own`}/>
-    <span className={styles.label}>Illustration</span>
+      alt={material?`Dirt Town ${material.title} terrain material`:`Dirt Town ${attachment?.title} attachment shown on its own`}/>
+    <span className={styles.label}>{material?.title??attachment?.title}</span>
   </div>;
   if (!machine) return null;
   const Icon = machine.type==='Hauling' ? Truck : Tractor;

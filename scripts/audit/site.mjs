@@ -39,7 +39,7 @@ for (const {url,date} of urls) {
   for (const [, href] of html.matchAll(/<a\b[^>]*\bhref="((?:https?:)?\/\/[^\"]+)"/gi)) {
     assert(!/(^|\.)dirttowngame\.wiki$/i.test(new URL(href,url).hostname), path + ' still links to the comparison wiki');
   }
-  const headings = [...html.matchAll(/<h1(?:\s[^>]*)?>(.*?)<\/h1>/gs)].map(([,heading]) => textOf(heading));
+  const headings = [...html.matchAll(/<h1(?:\s[^>]*)?>(.*?)<\/h1>/gs)].map(([,heading]) => decode(heading.replace(/<[^>]+>/g,'')));
   assert.equal(headings.length, 1, path + ' must have one H1');
   const legal = path.startsWith('/legal/');
   if (!legal) assert(headings[0].includes('Dirt Town'), path + ' H1 needs the game name');
@@ -65,6 +65,11 @@ for (const {url,date} of urls) {
   const graph = jsonLd.flatMap(data => data['@graph'] ?? []);
   const content = graph.find(entity => entity.url === url.href && entity['@id'] === url.href+'#content');
   assert(content, path + ' has no structured data for its canonical URL');
+  assert.equal(content.name, headings[0], path + ' structured data name must match H1');
+  if (content['@type'] === 'Article') {
+    assert.equal(content.headline, headings[0], path + ' article headline must match H1');
+    assert.equal(content.mainEntityOfPage.name, headings[0], path + ' article page name must match H1');
+  }
   const games = graph.filter(entity => entity['@type'] === 'VideoGame');
   assert.equal(games.length, 1, path + ' must describe one game');
   assert.equal(content.about?.['@id'], games[0]['@id'], path + ' lacks a link to the game entity');
@@ -72,11 +77,24 @@ for (const {url,date} of urls) {
   if (path.startsWith('/tools/')) {
     const apps = graph.filter(entity => entity['@type'] === 'SoftwareApplication');
     assert.equal(apps.length, 1, path + ' must have one software app');
+    assert.equal(apps[0].name, headings[0], path + ' software app name must match H1');
     assert.equal(apps[0].offers?.price, 0);
     assert.equal(apps[0].operatingSystem, 'Web');
     assert.equal(apps[0].applicationCategory, 'GameApplication');
     assert.equal(apps[0].isPartOf?.['@id'], canonicalOrigin+'/#website');
     assert(graph.some(entity => entity['@type'] === 'BreadcrumbList'), path + ' lost breadcrumbs');
+    const toolGuide = html.match(/<section\b[^>]*\bdata-tool-guide[^>]*>(.*?)<\/section>/s)?.[1] ?? '';
+    const paragraphs = [...toolGuide.matchAll(/<p>(.*?)<\/p>/gs)].map(([,copy]) => textOf(copy.replace(/^<strong>.*?<\/strong>/s,'')));
+    assert.equal(paragraphs.length, 3, path + ' must have three server-rendered help paragraphs');
+    const wordCount = (paragraphs.join(' ').match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu) ?? []).length;
+    assert(wordCount >= 150 && wordCount <= 200, path + ' help text must be 150–200 words: ' + wordCount);
+  }
+  assert(!/>\s*(?:Illustration|Equipment image|Sample)\s*</i.test(html), path + ' shows an image placeholder label');
+  if (path === '/wiki') {
+    const subheads = [...html.matchAll(/<h2(?:\s[^>]*)?>(.*?)<\/h2>/gs)].map(([,heading]) => textOf(heading).trim());
+    for (const topic of ['Materials','Attachments','Achievements']) {
+      assert.equal(subheads.filter(heading => heading.endsWith(topic)).length, 1, 'Wiki must have one H2 for '+topic);
+    }
   }
   const hasFaq = [content['@type']].flat().includes('FAQPage');
   assert.equal(hasFaq, path === '/', path + ' FAQ markup does not match placement');

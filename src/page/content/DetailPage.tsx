@@ -9,6 +9,7 @@ import ReferencePreview from '@/components/content/ReferencePreview';
 import { AttachmentDetails, MachineAttachments, MachineDetails, MaterialDetails } from './ReferenceDetails';
 import { MachineWorkingRange, TechnicalConfig } from './GameConfigDetails';
 import { lastModifiedFor } from '@/seo/page-revisions';
+import { pageHeading } from '@/seo/page-heading';
 import { attachmentFieldCopy, materialFieldCopy } from '@/lib/data/field-copy';
 import { guideExtra } from '@/lib/data/guide-copy';
 import styles from '@/style/page/content/detail.module.css';
@@ -112,7 +113,7 @@ export function ReferenceDetail({ page, reference }: { page: Article; reference:
         </div>
         <div className={styles.summary}>
           <div className={styles.meta}><span>{entry.type}</span>{family!=='materials'&&<span>{availability}</span>}</div>
-          <h1>Dirt Town {page.title}</h1>
+          <h1>{pageHeading(page)}</h1>
           <p>{page.description}</p>
           <Facts rows={quick}/>
           <div className={styles.heroActions}>
@@ -156,7 +157,8 @@ export function ReferenceDetail({ page, reference }: { page: Article; reference:
 
 export function GuideDetail({ page, stills }: { page: Article; stills: Record<number, Still> }) {
   const sections = [...(page.sections??[]),...(guideExtra[page.path.split('/').at(-1)!]??[])];
-  const [headline, subtitle] = page.title.split(': ', 2);
+  const [headline, ...subtitleParts] = pageHeading(page).split(': ');
+  const subtitle = subtitleParts.join(': ');
   const demo = page.path.endsWith('/flower-hill-demo');
   const cover: Still = demo ? stills[1] : ['valley-gap','Forested gorge during the Valley opening tour'];
   const revised=lastModifiedFor(page.path)??page.date;

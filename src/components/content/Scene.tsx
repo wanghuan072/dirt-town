@@ -8,5 +8,5 @@ const sceneAlts: Record<string, string> = {
   planner:'Dirt Town artwork showing an excavator sketch and cut profiles on a quarry clipboard',
 };
 export default function Scene({art,className,sizes='(max-width:768px) 100vw, 40vw'}:{art:string;className?:string;sizes?:string}) {
-  return <span className={styles.scene+' '+(className??'')}><Image src={'/images/scenes/'+art+'.webp'} alt={sceneAlts[art]} fill sizes={sizes}/><span className={styles.label}>Illustration</span></span>;
+  return <span className={styles.scene+' '+(className??'')}><Image src={'/images/scenes/'+art+'.webp'} alt={sceneAlts[art]} fill sizes={sizes}/><span className={styles.label}>Concept artwork</span></span>;
 }

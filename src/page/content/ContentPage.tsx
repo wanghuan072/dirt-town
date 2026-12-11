@@ -10,6 +10,7 @@ import EquipmentGallery from '@/components/content/EquipmentGallery';
 import WikiTopicPreview from '@/components/content/WikiTopicPreview';
 import JsonLd from '@/seo/JsonLd';
 import { pageSchema } from '@/seo/page-schema';
+import { pageHeading } from '@/seo/page-heading';
 import Catalog from './Catalog';
 import { GuideDetail, ReferenceDetail } from './DetailPage';
 import type { ComponentProps } from 'react';
@@ -23,6 +24,7 @@ import { guideStills } from '@/lib/data/editorial-media';
 import { equipmentImage } from '@/lib/data/equipment-images';
 import { toolReading, wikiIntro, wikiItems, wikiReading } from '@/lib/data/directory-copy';
 import { guideReading } from '@/lib/data/guide-copy';
+import { toolCopy } from '@/lib/data/tool-copy';
 
 function GuideImage({ still }: { still: readonly [string, string] }) {
   const [file, alt] = still;
@@ -33,10 +35,12 @@ function GuideImage({ still }: { still: readonly [string, string] }) {
 
 export function EntryCard({entry}:{entry:Article}) {
   const still=entry.path.startsWith('/guides/') ? guideStills[entry.path.split('/').at(-1)!]?.[1] : undefined;
+  const wikiTopic=entry.path.startsWith('/wiki/');
+  const Heading=wikiTopic?'h3':'h2';
   return <a className={styles.card} href={entry.path}>
     {still&&<GuideImage still={still}/>}
-    {entry.path.startsWith('/wiki/')&&<div className={styles.wikiCardPreview}><WikiTopicPreview path={entry.path}/></div>}
-    <div><h2><span aria-hidden="true">{entry.icon} </span>{entry.title}</h2><p>{entry.description}</p><span className={styles.read}>Explore <ArrowRight size={16} aria-hidden="true"/></span></div>
+    {wikiTopic&&<div className={styles.wikiCardPreview}><WikiTopicPreview path={entry.path}/></div>}
+    <div><Heading><span aria-hidden="true">{entry.icon} </span>{entry.title}</Heading><p>{entry.description}</p><span className={styles.read}>Explore <ArrowRight size={16} aria-hidden="true"/></span></div>
   </a>;
 }
 const wikiTopics = ['/wiki/materials', '/wiki/attachments', '/wiki/achievements'];
@@ -86,14 +90,20 @@ export default function ContentPage({page}:{page:Article}) {
     ? <GuideDetail page={page} stills={guide}/> : <>
     <section className={styles.banner} data-workshop={workshopTool||undefined} data-catalog={isCatalog || legalPage || page.type==='WebApplication' || page.path==='/tools'}><div>
       {crumbs.length>1&&<a className={styles.sectionLink} href={crumbs.at(-2)}>{byPath(crumbs.at(-2)!)?.title}</a>}
-      <h1>{legalPage || page.title.startsWith('Dirt Town') ? page.title : 'Dirt Town '+page.title}</h1><p>{page.description}</p>
+      <h1>{pageHeading(page)}</h1><p>{page.description}</p>
       {(page.group||page.date)&&!workshopTool&&<small>{[page.group,page.date].filter(Boolean).join(' · ')}</small>}
     </div>{bannerArt&&<Scene art={bannerArt}/>}</section>
     <EquipmentGallery path={page.path}/>
     {page.path==='/missions'&&<MissionCollection/>}
     {page.path==='/updates'&&<UpdateTimeline/>}
     {page.path==='/wiki/achievements'&&<AchievementCollection/>}
-    {page.type==='WebApplication'&&<ToolPanel slug={slug}/>}
+    {page.type==='WebApplication'&&<>
+      <ToolPanel slug={slug}/>
+      <section className={styles.prose} data-tool-guide>
+        <h2>How to use this tool</h2>
+        {toolCopy[slug].map(([label, copy])=><p key={label}><strong>{label}.</strong> {copy}</p>)}
+      </section>
+    </>}
     {isCatalog ? <Catalog path={page.path} entries={children}/> : page.path==='/tools' ? <ToolDirectory entries={children}/> : children.length>0&&<section className={edition} aria-label={page.title+' directory'}>{children.map(entry=><EntryCard key={entry.path} entry={entry}/>)}</section>}
     {page.path==='/wiki/materials'&&<MaterialAliases/>}
     {page.path==='/wiki'&&<WikiDirectory/>}

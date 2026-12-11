@@ -27,7 +27,7 @@ export default function GameplayMedia({path}:{path:string}) {
       const video='videoId' in item;
       const Icon=video?Video:Camera;
       return <li key={item.id} className={styles.card}>
-        <div className={styles.type}><Icon size={16} aria-hidden="true"/><span>{video?'Gameplay video':item.kind==='reference'?'Equipment image':'Gameplay screenshot'}</span></div>
+        <div className={styles.type}><Icon size={16} aria-hidden="true"/><span>{video?'Gameplay video':item.kind==='reference'?'Equipment reference':'Gameplay screenshot'}</span></div>
         <h3>{item.title}</h3>
         <p><strong>{item.author}</strong>{'date' in item&&<span> · <time dateTime={item.date}>{item.date}</time></span>}</p>
         <p>{item.edition}</p>

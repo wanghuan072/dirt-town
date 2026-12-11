@@ -192,13 +192,13 @@
   padding: 0;
 }
 
-.wikiGrid .card h2 {
+.wikiGrid .card h3 {
   color: #233e2c;
   font-size: clamp(1.12rem, 2.3vw, 1.65rem);
   line-height: 1.15;
 }
 
-.wikiGrid .card h2 > span {
+.wikiGrid .card h3 > span {
   display: none;
 }
 
