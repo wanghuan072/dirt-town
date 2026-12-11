@@ -32,7 +32,7 @@
 .catalogCard:hover{transform:translateY(-2px);border-color:#758e60}
 .catalogCard:focus-visible{outline:2px solid #2c6437;outline-offset:3px}
 .catalogBody{display:flex;flex-direction:column;gap:8px;padding:14px}
-.catalogBody h2{font-size:clamp(1.15rem,2vw,1.47rem);line-height:1.12;letter-spacing:-.03em}
+.catalogBody :is(h2,h3){font-size:clamp(1.15rem,2vw,1.47rem);line-height:1.12;letter-spacing:-.03em}
 .catalogBody p{font-size:.9rem;line-height:1.45;color:var(--muted);margin-bottom:4px}
 .cardMeta{display:flex;gap:5px;flex-wrap:wrap;font-weight:800;font-size:.72rem;color:#2f5031}
 .cardMeta>span{padding:2px 7px;background:#e8edd5;border-radius:4px}
@@ -264,10 +264,14 @@
   padding: 0;
 }
 
-:is([data-page="/wiki/attachments"], [data-page="/wiki/materials"]) .catalogBody h2 {
+:is([data-page="/wiki/attachments"], [data-page="/wiki/materials"]) .catalogBody :is(h2,h3) {
   font-size: clamp(1rem, 1.8vw, 1.22rem);
   color: #233e2c;
 }
+
+[data-page="/wiki/materials"] .catalogCard { position: relative; }
+[data-page="/wiki/materials"] .catalogBody h3 a::after { content: ''; position: absolute; inset: 0; }
+[data-page="/wiki/materials"] .catalogCard:has(h3 a:focus-visible) { outline: 2px solid #2c6437; outline-offset: 3px; }
 
 :is([data-page="/wiki/attachments"], [data-page="/wiki/materials"]) .catalogBody p {
   margin: 0;

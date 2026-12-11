@@ -11,10 +11,12 @@ import { heroArt, metadataFor } from '@/seo/metadata';
 import { pageSchema } from '@/seo/page-schema';
 import { pageHeading } from '@/seo/page-heading';
 import styles from '@/style/page/home/home.module.css';
+import sceneStyles from '@/style/content/scene.module.css';
 
 const intro = {path:'/',title:'Dirt Town',description:'Find the Valley excavator, haul your first load on Flower Hill, compare machines and plan roads with maps, guides and tools for Dirt Town.'};
 export const metadata = metadataFor(intro);
 const picturedMachines = machines.filter(machine=>equipmentImage('/machines/'+machine.slug));
+const quarryCaption = 'Dirt Town excavator and hauler at a forest quarry';
 const shortcuts = [
   ['🚜','Machines','Find a vehicle','/machines'],['🪝','Attachments','Check what fits','/wiki/attachments'],['🪨','Materials','Check weight and value','/wiki/materials'],
   ['📋','Missions','Check the objectives','/missions'],['🗺️','Maps','Find a site marker','/interactive-map'],['⚙️','Tools','Plan a job','/tools']
@@ -41,7 +43,7 @@ export default function HomePage() {
   return <>
     <JsonLd data={pageSchema(intro,[],[],heroArt,faq)}/>
     <section className={styles.hero} data-home-hero>
-      <Image className={styles.heroImage} src={heroArt} alt="Dirt Town artwork of a yellow excavator loading a haul truck in a mountain quarry" fill preload sizes="100vw"/>
+      <Image className={styles.heroImage} src={heroArt} alt={quarryCaption} fill preload sizes="100vw"/>
       <div className="container"><div className={styles.heroCopy}>
         <p className={styles.kicker}><Mountain size={17} aria-hidden="true"/> THE UNOFFICIAL DIRT TOWN HUB</p>
         <h1>{pageHeading(intro)}</h1><p className={styles.subtitle}>Wiki, Guides, Maps &amp; Workshop</p>
@@ -49,7 +51,7 @@ export default function HomePage() {
         <div className={styles.actions}><a className={styles.gold} href="/machines">🚜 Explore Machines <ArrowRight size={17}/></a><a className={styles.green} href="/interactive-map"><MapPin size={18}/> Interactive Map <ArrowRight size={17}/></a></div>
       </div>
       <div className={styles.heroLinks}>{[['🚜','Machine Specs','Locations, power and attachments','/machines'],['📍','Interactive Map','Find equipment or mark a haul route','/interactive-map'],['🛠️','Workshop Tools','Practise controls and plan jobs','/tools']].map(([icon,title,summary,path])=><a href={path} key={path}><span aria-hidden="true">{icon}</span><span><strong>{title}</strong><small>{summary}</small></span></a>)}</div>
-      </div><small className={styles.heroCredit}>Concept artwork</small>
+      </div><small className={styles.heroCredit} aria-hidden="true">{quarryCaption}</small>
     </section>
     <div className={'container '+styles.body}>
       <section className={styles.quick} aria-label="Explore Dirt Town">{shortcuts.map(([icon,title,summary,path])=><a href={path} key={path}><span aria-hidden="true" className={styles.emoji}>{icon}</span><span><strong>{title}</strong><small>{summary}</small></span><ArrowRight size={15}/></a>)}</section>
@@ -57,8 +59,9 @@ export default function HomePage() {
         <div className={styles.heading}><Wrench aria-hidden="true" className={styles.wrench}/><div><h2>Dirt Town Workshop</h2><p>Practical tools to plan, customize and get more out of your game.</p></div><a className={styles.pill} href="/tools">View All Tools <ArrowRight size={14}/></a></div>
         <div className={styles.bento}>{featuredTools.map(tool=>{
           const cover=tool.path==='/tools/wheel-loader-trainer'?'/images/equipment/large_loader.jpg':'/images/equipment/excavator.jpg';
+          const excavator=tool.path==='/tools/excavator-trainer';
           return <a className={styles.tool} href={tool.path} key={tool.path}>{tool.art ? <Scene art={tool.art}/>
-            : <span className={styles.trainerCover}><Image src={cover} alt={equipmentAlt(cover)} fill sizes="(max-width:768px) 100vw, 45vw"/></span>}<span className={styles.toolCaption}><span aria-hidden="true" className={styles.emoji}>{tool.icon}</span><span><strong>{tool.title}</strong><small>{tool.description}</small></span><span className={styles.arrow}><ArrowRight size={16}/></span></span></a>;
+            : <span className={styles.trainerCover}><Image src={cover} alt={equipmentAlt(cover)} fill sizes="(max-width:768px) 100vw, 45vw"/>{excavator&&<span className={sceneStyles.label} aria-hidden="true">Dirt Town tracked excavator on sandy ground</span>}</span>}<span className={styles.toolCaption}><span aria-hidden="true" className={styles.emoji}>{tool.icon}</span><span><strong>{tool.title}</strong><small>{tool.description}</small></span><span className={styles.arrow}><ArrowRight size={16}/></span></span></a>;
         })}</div>
       </section>
       <div className={styles.machineRow}>

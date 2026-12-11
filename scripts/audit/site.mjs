@@ -103,11 +103,22 @@ for (const {url,date} of urls) {
     assert(wordCount >= 150 && wordCount <= 200, path + ' help text must be 150–200 words: ' + wordCount);
   }
   assert(!/>\s*(?:Illustration|Equipment image|Sample)\s*</i.test(html), path + ' shows an image placeholder label');
+  if (path === '/') assert(!html.includes('Concept artwork'), 'Home still shows a generic image caption');
   if (path === '/wiki') {
     const subheads = [...html.matchAll(/<h2(?:\s[^>]*)?>(.*?)<\/h2>/gs)].map(([,heading]) => textOf(heading).trim());
     for (const topic of ['Materials','Attachments','Achievements']) {
       assert.equal(subheads.filter(heading => heading.endsWith(topic)).length, 1, 'Wiki must have one H2 for '+topic);
     }
+    const achievementCount = JSON.parse(readFileSync('src/data/wiki/achievements.json','utf8')).length;
+    for (const copy of ['26 attachments with machine fit and prices', '18 materials with bulk density and sell value per tonne', `${achievementCount} Steam achievements with unlock requirements`]) {
+      assert(html.includes('<p>'+copy+'</p>'), 'Wiki is missing the category card description: '+copy);
+    }
+  }
+  if (path === '/wiki/materials') {
+    assert.deepEqual([...html.matchAll(/<h2[^>]*>(.*?)<\/h2>/gs)].map(([,heading])=>textOf(heading)), ['Material aliases']);
+    const headings = [...html.matchAll(/<h3[^>]*><a href="(\/wiki\/materials\/[^"/]+)">([^<]+)<\/a><\/h3>/g)];
+    const materials = JSON.parse(readFileSync('src/data/wiki/materials.json','utf8'));
+    assert.deepEqual(headings.map(([,href,name])=>[href,decode(name)]), materials.map(({slug,title})=>['/wiki/materials/'+slug,title]));
   }
   const hasFaq = [content['@type']].flat().includes('FAQPage');
   assert.equal(hasFaq, path === '/', path + ' FAQ markup does not match placement');

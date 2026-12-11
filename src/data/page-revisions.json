@@ -1,6 +1,6 @@
 {
   "/": {
-    "digest": "dd114c87172228c4a072d1ad987bd41b3fefc9861bf3a8561fe5c3ba0d7ecc2f",
+    "digest": "8166be5d8b853c9d12bff4a6e173f7d974fb4c0801e39ee8097ace170de9641c",
     "date": "2026-12-11"
   },
   "/guides": {
@@ -8,7 +8,7 @@
     "date": "2026-12-11"
   },
   "/guides/complete-beginners-guide": {
-    "digest": "e97c99b5f1a0b4d20a33351cdbba8204d1b2e1a3c641c1ae614ce5d91cad8214",
+    "digest": "c782db48a6221bc7771af86b78830ad5e766ec816db5edfcdd1b70e709a9d6e2",
     "date": "2026-12-11"
   },
   "/guides/flower-hill-demo": {
@@ -144,7 +144,7 @@
     "date": "2026-12-11"
   },
   "/tools/progression-planner": {
-    "digest": "5a482457372a7eaa331f53420b2c9478077047505b2a53e87e8f94ccc21327da",
+    "digest": "f244d0dbb7ecb5f831271b9de58a0c25ffa83f05e272899b44e84ffe91baa222",
     "date": "2026-12-11"
   },
   "/tools/wheel-loader-trainer": {
@@ -156,15 +156,15 @@
     "date": "2026-12-11"
   },
   "/wiki": {
-    "digest": "fc5284ac860740c20a98e863237805869402b0d8bc6ae72f6db3cc7af52f228c",
+    "digest": "9ce695fd1ef2e10f1d905ffbe7e283b796ea02ea937b0b4b0bc6f87b39d9470b",
     "date": "2026-12-11"
   },
   "/wiki/achievements": {
-    "digest": "4dabd47374ad05066c968e2caeb915b0e304f897c13ef07b48fc0a17328f984d",
+    "digest": "41030703a7b99e5c53a8b4ea6e5e4fa1c296bd67b7ed013a3368b649264d9d5b",
     "date": "2026-12-11"
   },
   "/wiki/attachments": {
-    "digest": "5eddbfce9ae648e77b9432d71a6e674e5e0aeb57d0be97d4317d28b0c4dc2b74",
+    "digest": "451b0cc07baf1eaa004507b980d6cb21cd711ab6ac8459d43fba5bee3a1c13d3",
     "date": "2026-12-11"
   },
   "/wiki/attachments/angle-plow": {
@@ -272,7 +272,7 @@
     "date": "2026-12-11"
   },
   "/wiki/materials": {
-    "digest": "c274a8ac167a86136615e276fb76728f2e6654a4175cf428c8f72482543d9f20",
+    "digest": "6277b07de4aec5aa198add28652b6e6ad1c608a6e6c0dea32a5f4bd4ca59b7ac",
     "date": "2026-12-11"
   },
   "/wiki/materials/asphalt": {

@@ -2,6 +2,7 @@ import { steam } from '@/config/site';
 import { machines, attachments, materials, guides } from './game';
 import type { Article } from '@/types/content';
 import { legal } from './legal';
+import achievements from '@/data/wiki/achievements.json';
 
 export const tools = [
   ['excavator-trainer','Excavator Trainer','Operate a 3D excavator and practice digging, swinging and loading a haul truck.','🚜',null,'Practice'],
@@ -18,9 +19,9 @@ const featuredToolPaths = ['/tools/excavator-trainer','/tools/wheel-loader-train
 export const featuredTools = tools.filter(tool=>featuredToolPaths.includes(tool.path));
 
 export const wiki: Article[] = [
-  {path:'/wiki/attachments', title:'Attachments', description:'Buckets, breakers, couplers and machine compatibility.',icon:'🔧'},
-  {path:'/wiki/materials', title:'Materials', description:'Check sell prices, compare soil and rock, and work out the weight of a bucket or truckload.',icon:'🪨'},
-  {path:'/wiki/achievements',title:'Achievements',description:'Track milestones and official Steam achievements.',icon:'🏆',source:'https://steamcommunity.com/achievements/5275590',related:['/interactive-map#valley','/guides/complete-beginners-guide']},
+  {path:'/wiki/attachments', title:'Attachments', description:`${attachments.length} attachments with machine fit and prices`,icon:'🔧'},
+  {path:'/wiki/materials', title:'Materials', description:`${materials.length} materials with bulk density and sell value per tonne`,icon:'🪨'},
+  {path:'/wiki/achievements',title:'Achievements',description:`${achievements.length} Steam achievements with unlock requirements`,icon:'🏆',source:'https://steamcommunity.com/achievements/5275590',related:['/interactive-map#valley','/guides/complete-beginners-guide']},
 ];
 const media:Article = {
   path:'/media',title:'Dirt Town Gameplay Videos & Screenshots',
