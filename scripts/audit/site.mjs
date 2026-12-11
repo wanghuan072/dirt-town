@@ -24,6 +24,16 @@ for (const slug of ['privacy-policy','terms-of-service','copyright','about-us','
 }
 const titles = new Set();
 const links = new Map();
+const expectedTitles = new Map([
+  ['/', 'Dirt Town | Wiki, Map, Guides, Demo & Tools'],
+  ['/wiki', 'Dirt Town Wiki | Materials, Attachments & Achievements'],
+  ['/interactive-map', 'Dirt Town Map | Valley, Flower Hill & Badlands Locations'],
+  ['/guides', 'Dirt Town Guides | Demo Walkthrough & Beginner Guide'],
+  ['/machines', 'Dirt Town Machines | Specs, Prices & Attachments'],
+  ['/machines/screener', 'Dirt Town Screener | Price, Specs & What It Sorts'],
+  ['/tools/profit-calculator', 'Dirt Town Profit Calculator | Money per Hour & Haul Income'],
+  ['/tools', 'Dirt Town Tools | Trainers, Calculators & Machine Planner'],
+]);
 const decode = text => text.replace(/&(?:amp|quot|lt|gt|#x[0-9a-f]+|#\d+);/gi, entity => {
   const value = entity.slice(1,-1);
   if (value.startsWith('#')) return String.fromCodePoint(value.startsWith('#x') ? parseInt(value.slice(2),16) : Number(value.slice(1)));
@@ -45,7 +55,10 @@ for (const {url,date} of urls) {
   if (!legal) assert(headings[0].includes('Dirt Town'), path + ' H1 needs the game name');
   const title = decode(html.match(/<title>([^<]+)<\/title>/)?.[1] ?? '');
   const description = decode(html.match(/name="description" content="([^"]+)"/)?.[1] ?? '');
-  assert(title.length >= 50 && title.length <= 60 && title.includes(' | '), path + ' has an invalid SEO title: ' + title);
+  const expectedTitle = expectedTitles.get(path);
+  assert(title.length <= 60 && title.includes(' | '), path + ' has an invalid SEO title: ' + title);
+  if (expectedTitle) assert.equal(title, expectedTitle, path + ' has the wrong SEO title');
+  else assert(title.length >= 50, path + ' has an SEO title under 50 characters');
   assert(!titles.has(title), path + ' has a duplicate title');
   titles.add(title);
   assert(description.length >= 120 && description.length <= 160, path + ' has an invalid description length');
@@ -99,9 +112,16 @@ for (const {url,date} of urls) {
   const hasFaq = [content['@type']].flat().includes('FAQPage');
   assert.equal(hasFaq, path === '/', path + ' FAQ markup does not match placement');
   if (hasFaq) {
-    assert.equal(content.mainEntity.length, 6);
+    const visibleFaq = new Map([...html.matchAll(/<details><summary>(.*?)<\/summary><p>(.*?)<\/p><\/details>/gs)]
+      .map(([,question,answer]) => [textOf(question), textOf(answer).trim()]));
+    assert.equal(visibleFaq.size, 10);
+    assert.equal(content.mainEntity.length, 10);
     for (const question of content.mainEntity) {
-      assert(textOf(html).includes(question.name) && textOf(html).includes(question.acceptedAnswer.text), 'FAQ markup must match the page');
+      const answer = visibleFaq.get(question.name);
+      assert(answer === question.acceptedAnswer.text || answer?.startsWith(question.acceptedAnswer.text+' '), 'FAQ markup must match the page');
+    }
+    for (const question of ['Is Dirt Town on Xbox or PS5?', 'Is Dirt Town on mobile or Android?', 'How much does Dirt Town cost?', 'Does Dirt Town support mods and Workshop?']) {
+      assert(visibleFaq.has(question), 'Missing home FAQ: '+question);
     }
   }
   links.set(path, new Set());

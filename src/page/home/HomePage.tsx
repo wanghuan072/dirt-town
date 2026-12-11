@@ -32,6 +32,10 @@ const faq = [
   ['How much can you earn in an hour hauling in Dirt Town?','It depends on the material, payload and full trip time. Valley’s listed azurite rate is 600 per tonne. Enter your load and time from loading to returning empty to estimate hourly haul income.','/tools/profit-calculator'],
   ['Does Dirt Town support multiplayer?','The Steam store lists online co-op for up to four players.',steam],
   ['Can you customize machines in Dirt Town?','Use the Forward Station to repaint supported equipment. The paint tool lets you preview individual panels and estimate the bill.','/tools/paint-customizer'],
+  ['Is Dirt Town on Xbox or PS5?','Dirt Town is listed on Steam for Windows and supported Macs. For current Xbox or PS5 availability, see the Steam store for platform information.',steam],
+  ['Is Dirt Town on mobile or Android?','The Steam listing covers Windows and supported Macs. For the latest platform information, including any mobile or Android announcements, see the Steam store.',steam],
+  ['How much does Dirt Town cost?','The Demo is free on Steam. The Early Access game is sold separately. See the Steam store for the current price in your region.',steam],
+  ['Does Dirt Town support mods and Workshop?','Dirt Town has a Steam Workshop for community content, including custom sites. For the current mod and Workshop details, see the Steam store.',steam],
 ] as const;
 export default function HomePage() {
   return <>

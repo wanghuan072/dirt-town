@@ -1,10 +1,10 @@
 {
   "/": {
-    "digest": "bf20d459b99c6913cb6485cee7a2941f87126930cd476e4d57b39df8dbc71f3c",
+    "digest": "dd114c87172228c4a072d1ad987bd41b3fefc9861bf3a8561fe5c3ba0d7ecc2f",
     "date": "2026-12-11"
   },
   "/guides": {
-    "digest": "61e0d9a74a94c2858be35226e7fea192b416df9a641a67fcef34239959980dbf",
+    "digest": "125ed56641f26e952968a63e243f9124bd2b59a182fd0640bdbf1363b0279972",
     "date": "2026-12-11"
   },
   "/guides/complete-beginners-guide": {
@@ -16,7 +16,7 @@
     "date": "2026-12-11"
   },
   "/interactive-map": {
-    "digest": "e954c1e8ed68a213d11eb44277e319a05a297fe06e053bdff9888cd655916c15",
+    "digest": "cdebeb5ab70a112b18c2aa9f0f167733861f70eb69454b85f51531298c877526",
     "date": "2026-12-11"
   },
   "/legal/about-us": {
@@ -40,7 +40,7 @@
     "date": "2026-12-11"
   },
   "/machines": {
-    "digest": "83c764c076b178ab5e1a324741ca90be8148694aeaa25b417fba4adc6380ef12",
+    "digest": "fa3ab57486e190e31d8f65c6d71c548e23b0fe5b23019539ad797103093d594f",
     "date": "2026-12-11"
   },
   "/machines/articulated-hauler": {
@@ -80,7 +80,7 @@
     "date": "2026-12-11"
   },
   "/machines/screener": {
-    "digest": "6dcdad4cfe0db3a7165cf1091f524267c793124103d9b0c915d660c5b5dc2015",
+    "digest": "c95e63bf65fb1c8ddf31b9dbe146fbb34bc3952c1a7ef543674bef99e6f73e0b",
     "date": "2026-12-11"
   },
   "/machines/single-drum-roller": {
@@ -116,7 +116,7 @@
     "date": "2026-12-11"
   },
   "/tools": {
-    "digest": "aeb7f6716bbc152d249d44ca0dddaa54ab59c00e99b8d3b9a31af4ba2807f13e",
+    "digest": "efb474e4a15ca665efcab7ade80acedcbf78a88015c92c2e78028d147ac14b11",
     "date": "2026-12-11"
   },
   "/tools/attachment-finder": {
@@ -140,7 +140,7 @@
     "date": "2026-12-11"
   },
   "/tools/profit-calculator": {
-    "digest": "96d265620fe2cc07d202b1412ac4b103e6290d0ce99c92367ec4dc7d30e1066d",
+    "digest": "a06e6bd3d0bfc8120dadd0d1a6ad2f4f8c11fcc126968adeec01e749fe18a300",
     "date": "2026-12-11"
   },
   "/tools/progression-planner": {
@@ -156,7 +156,7 @@
     "date": "2026-12-11"
   },
   "/wiki": {
-    "digest": "bdcdcda8b9480da4e46a87a01bf1ed63f3f03ee319dcb494252611b44a141dc4",
+    "digest": "fc5284ac860740c20a98e863237805869402b0d8bc6ae72f6db3cc7af52f228c",
     "date": "2026-12-11"
   },
   "/wiki/achievements": {
