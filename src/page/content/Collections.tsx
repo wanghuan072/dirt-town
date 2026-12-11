@@ -64,7 +64,7 @@ export function AchievementCollection() {
     <p className={styles.count}>Check what each Steam achievement asks you to do. Hidden thresholds are listed separately when the launch rules specify them.</p>
     <section className={styles.badgeGrid} aria-label="Steam achievements">
       {achievements.map(([name,condition])=><article key={name} className={styles.badgeCard}>
-        <div className={styles.badgeIcon}>{icons[name] ? <Image unoptimized src={'/images/achievements/'+icons[name]} alt="" width={64} height={64}/>
+        <div className={styles.badgeIcon}>{icons[name] ? <Image unoptimized src={'/images/achievements/'+icons[name]} alt={'Dirt Town achievement badge for '+name} width={64} height={64}/>
           : <LockKeyhole aria-hidden="true" size={26}/>}</div>
         <div><h2>{name}</h2><p>{condition}</p></div>
       </article>)}

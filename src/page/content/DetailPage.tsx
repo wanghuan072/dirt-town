@@ -9,6 +9,8 @@ import ReferencePreview from '@/components/content/ReferencePreview';
 import { AttachmentDetails, MachineAttachments, MachineDetails, MaterialDetails } from './ReferenceDetails';
 import { MachineWorkingRange, TechnicalConfig } from './GameConfigDetails';
 import { lastModifiedFor } from '@/seo/page-revisions';
+import { attachmentFieldCopy, materialFieldCopy } from '@/lib/data/field-copy';
+import { guideExtra } from '@/lib/data/guide-copy';
 import styles from '@/style/page/content/detail.module.css';
 
 type Reference =
@@ -60,6 +62,8 @@ const mapPath = (name: string) => '/interactive-map#'+name.toLowerCase().replace
 
 export function ReferenceDetail({ page, reference }: { page: Article; reference: Reference }) {
   const { entry, family } = reference;
+  const fieldCopy = reference.family === 'materials' ? materialFieldCopy(reference.entry)
+    : reference.family === 'attachments' ? attachmentFieldCopy(reference.entry, reference.matches) : undefined;
   const availability = 'available' in entry && entry.available===false
     ? (family==='machines'?'Outside Early Access':'Game configuration')
     : 'Early Access';
@@ -97,6 +101,7 @@ export function ReferenceDetail({ page, reference }: { page: Article; reference:
     specifications.push(['Type',material.type],...quick,...(material.specs??[]));
     related = ['/tools/profit-calculator','/interactive-map#valley'];
   }
+  if (fieldCopy) index.push(['working-notes', 'Working with '+entry.title]);
   index.push(['game-config','Detailed game settings']);
 
   return <>
@@ -107,7 +112,7 @@ export function ReferenceDetail({ page, reference }: { page: Article; reference:
         </div>
         <div className={styles.summary}>
           <div className={styles.meta}><span>{entry.type}</span>{family!=='materials'&&<span>{availability}</span>}</div>
-          <h1>{page.title}</h1>
+          <h1>Dirt Town {page.title}</h1>
           <p>{page.description}</p>
           <Facts rows={quick}/>
           <div className={styles.heroActions}>
@@ -137,6 +142,10 @@ export function ReferenceDetail({ page, reference }: { page: Article; reference:
           </section>
           {reference.family==='machines'&&<MachineWorkingRange slug={entry.slug}/>}
           {reference.family==='machines'&&<MachineAttachments machine={reference.entry} attachments={reference.matches}/>}
+          {fieldCopy&&<section id="working-notes" data-field-copy>
+            <h2>Working with {entry.title}</h2>
+            {fieldCopy.map(([label, copy])=><p key={label}><strong>{label}.</strong> {copy}</p>)}
+          </section>}
           <TechnicalConfig family={family} slug={entry.slug}/>
         </div>
       </div>
@@ -146,7 +155,7 @@ export function ReferenceDetail({ page, reference }: { page: Article; reference:
 }
 
 export function GuideDetail({ page, stills }: { page: Article; stills: Record<number, Still> }) {
-  const sections = page.sections??[];
+  const sections = [...(page.sections??[]),...(guideExtra[page.path.split('/').at(-1)!]??[])];
   const [headline, subtitle] = page.title.split(': ', 2);
   const demo = page.path.endsWith('/flower-hill-demo');
   const cover: Still = demo ? stills[1] : ['valley-gap','Forested gorge during the Valley opening tour'];

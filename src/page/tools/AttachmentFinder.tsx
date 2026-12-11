@@ -73,7 +73,7 @@ export default function AttachmentFinder({items}:{items:AttachmentOption[]}) {
         <strong role="status">{validBudget?matches.length+' matching attachments':'Enter a valid shop price'}</strong></div>
       {matches.length?<div className={styles.resultGrid}>{matches.map(item=><article className={styles.attachment} key={item.slug}>
         <div className={styles.attachmentTop}>
-          {item.image&&<div className={styles.attachmentPhoto}><Image src={item.image} alt="" width={192} height={144} unoptimized/></div>}
+          {item.image&&<div className={styles.attachmentPhoto}><Image src={item.image} alt={'Dirt Town '+item.title+' attachment preview'} width={192} height={144} unoptimized/></div>}
           <div><span className={styles.badge}>{item.type}</span><h3><a href={item.path}>{item.title}</a></h3>
             <p>{item.description}</p></div>
         </div>

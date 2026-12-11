@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { Tractor, Truck } from 'lucide-react';
-import { equipmentImage } from '@/lib/data/equipment-images';
+import { equipmentImage, equipmentAlt } from '@/lib/data/equipment-images';
 import { attachments, machines, materials, missions, regions } from '@/lib/data/game';
 import type { Region } from '@/types/content';
 import styles from '@/style/content/reference.module.css';
@@ -32,12 +32,12 @@ export default function ReferencePreview({ path, large }: { path: string; large?
   const region = regions.find(item=>section==='maps' ? item.slug===group : item.title===mission?.region);
   const image = equipmentImage(path);
   if (attachment?.slug === 'blade') return <div className={styles.preview+' '+styles.paintPanel} data-large={large}>
-    <Image src="/images/wiki/dozer-blade-panel.png" width={245} height={206} alt={large?'Crawler dozer blade paint panel':''}/>
+    <Image src="/images/wiki/dozer-blade-panel.png" width={245} height={206} alt="Dirt Town Crawler Dozer blade paint panel"/>
     <span className={styles.label}>Blade paint panel</span>
   </div>;
   if (image) return <div className={styles.preview+' '+styles.equipmentPhoto} data-large={large}>
     <Image src={image} unoptimized width={640} height={480} loading={large?'eager':'lazy'}
-      alt={large ? (machine?.title ?? attachment?.title ?? '') : ''}/>
+      alt={equipmentAlt(image)}/>
   </div>;
   if (region) return <div className={styles.preview+' '+styles.map} data-large={large}><CoordinatePreview region={region} path={path}/></div>;
   const illustration = material ? '/images/wiki/materials/'+material.slug+'.webp'
@@ -45,7 +45,7 @@ export default function ReferencePreview({ path, large }: { path: string; large?
   if (illustration) return <div className={styles.preview+' '+styles.illustration} data-large={large}>
     <Image src={illustration} unoptimized fill
       sizes={large?'(max-width:768px) 100vw, 50vw':'(max-width:768px) 90vw, 30vw'}
-      alt={large?(material?.title??attachment?.title)+' illustration':''}/>
+      alt={material?`Dirt Town ${material.title} material sample`:`Dirt Town ${attachment?.title} attachment shown on its own`}/>
     <span className={styles.label}>Illustration</span>
   </div>;
   if (!machine) return null;

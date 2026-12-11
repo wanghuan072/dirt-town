@@ -1,7 +1,8 @@
 import type { Attachment, Machine, Material } from '@/types/content';
 import { number, regions } from '@/lib/data/game';
 import { fees, panels } from '@/lib/data/paint';
-import { machineNotes, materialNotes } from '@/lib/data/reference-notes';
+import { machineNotes } from '@/lib/data/reference-notes';
+import { unavailableMachineCopy } from '@/lib/data/field-copy';
 import ReferencePreview from '@/components/content/ReferencePreview';
 import { equipmentImage } from '@/lib/data/equipment-images';
 import { attachmentOptions, isStandardAttachment } from '@/page/tools/attachment-options';
@@ -26,6 +27,7 @@ export function MachineDetails({ machine }: { machine: Machine }) {
       <p>{machine.acquisition}</p>
       <LocationTable path={'/machines/'+machine.slug}/>
       {notes?.map(note=><p key={note}>{note}</p>)}
+      {unavailableMachineCopy[machine.slug]?.map(copy=><p key={copy} data-launch-alternative>{copy}</p>)}
       <div className={styles.links}>
         {machine.slug==='excavator'&&<a href="/missions#rescue-the-excavator">Valley rescue walkthrough →</a>}
         {machine.slug==='dirt-bike'&&<a href="/wiki/achievements">Motocross achievement →</a>}
@@ -87,7 +89,6 @@ export function AttachmentDetails({ attachment, machines }: { attachment: Attach
 export function MaterialDetails({ material }: { material: Material }) {
   return <section className={styles.sheet} id="field-guide">
     <h2>In-game use and haul planning</h2>
-    {materialNotes[material.slug]&&<p>{materialNotes[material.slug]}</p>}
     <dl className={styles.stats}>
       <div><dt>Mass of 1 m³</dt><dd>{number(material.density,'kg')}</dd></div>
       <div><dt>Volume of 10 t</dt><dd>{(10000/material.density).toFixed(2)} m³</dd></div>

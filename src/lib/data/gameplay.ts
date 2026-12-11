@@ -8,5 +8,7 @@ function isRecordKey(id: string): id is RecordKey {
 }
 
 export function gameplayFor(path: string) {
-  return (placements[path] ?? []).filter(isRecordKey).map(id => ({ id, ...gameplay.records[id] }));
+  return (placements[path] ?? []).filter(isRecordKey)
+    .filter(id => !/(^|\.)dirttowngame\.wiki$/i.test(new URL(gameplay.records[id].url).hostname))
+    .map(id => ({ id, ...gameplay.records[id] }));
 }

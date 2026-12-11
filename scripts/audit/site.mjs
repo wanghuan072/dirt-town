@@ -12,7 +12,7 @@ const canonicalOrigin = 'https://dirt-town.org';
 const revisions = JSON.parse(readFileSync('src/data/page-revisions.json','utf8'));
 const urls = [...sitemap.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>\s*<\/url>/g)]
   .map(([,url,date])=>({url:new URL(url),date:date.slice(0,10)}));
-assert(urls.length > 20, 'Expected the standard XML sitemap with revision dates');
+assert.equal(urls.length, 87, 'Expected all published pages in the sitemap');
 const paths = new Set(urls.map(({url}) => url.pathname));
 assert.equal(paths.size, urls.length, 'Sitemap contains duplicate routes');
 for (const [file,prefix] of [['machines/machines','machines'],['wiki/attachments','wiki/attachments'],
@@ -22,23 +22,79 @@ for (const [file,prefix] of [['machines/machines','machines'],['wiki/attachments
 for (const slug of ['privacy-policy','terms-of-service','copyright','about-us','contact-us']) {
   assert(paths.has('/legal/'+slug),'Missing legal page '+slug);
 }
+const titles = new Set();
+const links = new Map();
+const decode = text => text.replace(/&(?:amp|quot|lt|gt|#x[0-9a-f]+|#\d+);/gi, entity => {
+  const value = entity.slice(1,-1);
+  if (value.startsWith('#')) return String.fromCodePoint(value.startsWith('#x') ? parseInt(value.slice(2),16) : Number(value.slice(1)));
+  return {amp:'&',quot:'"',lt:'<',gt:'>'}[value];
+});
+const textOf = html => decode(html.replace(/<[^>]+>/g,' '));
 for (const {url,date} of urls) {
+  const path = url.pathname;
   assert.equal(url.origin,canonicalOrigin);
   assert.equal(date,revisions[url.pathname]?.date,url.pathname+' has the wrong sitemap revision');
   const html = read(url.pathname === '/' ? 'index.html' : url.pathname.slice(1) + '.html');
-  assert.equal((html.match(/<h1(?=\s|>)/g) ?? []).length, 1, url.pathname + ' must have one H1');
-  assert(html.includes('<title>') && html.includes('name="description"'), url.pathname + ' is missing metadata');
+  assert(!html.includes('Compare game data'), path + ' still shows the comparison section');
+  for (const [, href] of html.matchAll(/<a\b[^>]*\bhref="((?:https?:)?\/\/[^\"]+)"/gi)) {
+    assert(!/(^|\.)dirttowngame\.wiki$/i.test(new URL(href,url).hostname), path + ' still links to the comparison wiki');
+  }
+  const headings = [...html.matchAll(/<h1(?:\s[^>]*)?>(.*?)<\/h1>/gs)].map(([,heading]) => textOf(heading));
+  assert.equal(headings.length, 1, path + ' must have one H1');
+  const legal = path.startsWith('/legal/');
+  if (!legal) assert(headings[0].includes('Dirt Town'), path + ' H1 needs the game name');
+  const title = decode(html.match(/<title>([^<]+)<\/title>/)?.[1] ?? '');
+  const description = decode(html.match(/name="description" content="([^"]+)"/)?.[1] ?? '');
+  assert(title.length >= 50 && title.length <= 60 && title.includes(' | '), path + ' has an invalid SEO title: ' + title);
+  assert(!titles.has(title), path + ' has a duplicate title');
+  titles.add(title);
+  assert(description.length >= 120 && description.length <= 160, path + ' has an invalid description length');
+  if (!legal) assert(/\d/.test(description), path + ' description needs a concrete number');
+  assert(!/<meta[^>]*name="robots"[^>]*content="[^"]*noindex/i.test(html), path + ' is noindex');
+  const logosRemoved = html.replace(/<(?:header|footer)\b[^>]*>[\s\S]*?<\/(?:header|footer)>/g, region => region.replace(/<img\b[^>]*dirt-town-mark[^>]*>/g,''));
+  for (const [image] of logosRemoved.matchAll(/<img\b[^>]*>/g)) {
+    const alt = image.match(/\balt="([^"]+)"/)?.[1];
+    assert(alt && !/^(?:illustration|equipment image)\b/i.test(alt), path + ' image ALT missing or generic: ' + image);
+  }
   const canonical = html.match(/rel="canonical" href="([^"]+)"/)?.[1];
   assert(canonical && new URL(canonical).href === url.href, url.pathname + ' has the wrong canonical');
   assert(html.includes('property="og:image" content="'+canonicalOrigin+'/images/og-image.png"'),url.pathname+' has the wrong share image');
   assert(html.includes('name="twitter:card" content="summary_large_image"'),url.pathname+' has no large share card');
   assert(html.includes('href="/favicon.ico'),url.pathname+' has no tab icon');
   const jsonLd=[...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(([,json])=>JSON.parse(json));
-  assert(jsonLd.some(data=>data['@graph']?.some(entity=>entity.url===url.href&&entity['@id']===url.href+'#content')),url.pathname+' has no structured data for its canonical URL');
+  const graph = jsonLd.flatMap(data => data['@graph'] ?? []);
+  const content = graph.find(entity => entity.url === url.href && entity['@id'] === url.href+'#content');
+  assert(content, path + ' has no structured data for its canonical URL');
+  const games = graph.filter(entity => entity['@type'] === 'VideoGame');
+  assert.equal(games.length, 1, path + ' must describe one game');
+  assert.equal(content.about?.['@id'], games[0]['@id'], path + ' lacks a link to the game entity');
+  assert.equal(games[0].publisher?.name, 'Skyturns');
+  if (path.startsWith('/tools/')) {
+    const apps = graph.filter(entity => entity['@type'] === 'SoftwareApplication');
+    assert.equal(apps.length, 1, path + ' must have one software app');
+    assert.equal(apps[0].offers?.price, 0);
+    assert.equal(apps[0].operatingSystem, 'Web');
+    assert.equal(apps[0].applicationCategory, 'GameApplication');
+    assert.equal(apps[0].isPartOf?.['@id'], canonicalOrigin+'/#website');
+    assert(graph.some(entity => entity['@type'] === 'BreadcrumbList'), path + ' lost breadcrumbs');
+  }
+  const hasFaq = [content['@type']].flat().includes('FAQPage');
+  assert.equal(hasFaq, path === '/', path + ' FAQ markup does not match placement');
+  if (hasFaq) {
+    assert.equal(content.mainEntity.length, 6);
+    for (const question of content.mainEntity) {
+      assert(textOf(html).includes(question.name) && textOf(html).includes(question.acceptedAnswer.text), 'FAQ markup must match the page');
+    }
+  }
+  links.set(path, new Set());
   for (const [, href] of html.matchAll(/<a\b[^>]*\bhref="(\/[^"#?]*)(?:[?#][^"]*)?"/g)) {
     assert(paths.has(href), url.pathname + ' links to an unknown internal page ' + href);
+    links.get(path).add(href);
   }
 }
+const reachable = new Set(['/']);
+for (let depth=0; depth<3; depth++) for (const path of [...reachable]) for (const link of links.get(path)) reachable.add(link);
+assert.deepEqual([...paths].filter(path=>!reachable.has(path)), [], 'Pages must be reachable within three clicks');
 assert(read('robots.txt.body').includes(canonicalOrigin+'/sitemap.xml'));
 for (const asset of ['public/images/og-image.png','public/images/dirt-town-mark.png','src/app/favicon.ico'])assert(existsSync(asset),'Missing '+asset);
 const road = calculateRoad({length:95,start:20,end:10.5,interval:20,width:5,depth:0.2,density:2000,capacity:10});

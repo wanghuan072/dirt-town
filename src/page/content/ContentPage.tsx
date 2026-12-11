@@ -1,6 +1,6 @@
 import { ArrowRight, BookOpen, ChevronRight, ExternalLink } from 'lucide-react';
 import Image from 'next/image';
-import { byPath, childrenOf, featuredTools } from '@/lib/data/content';
+import { byPath, childrenOf, tools } from '@/lib/data/content';
 import { machines, attachments, materials, fitsMachine } from '@/lib/data/game';
 import { supportEmail } from '@/config/site';
 import type { Article } from '@/types/content';
@@ -21,11 +21,13 @@ import styles from '@/style/page/content/content.module.css';
 import { AchievementCollection, MissionCollection, UpdateTimeline } from './Collections';
 import { guideStills } from '@/lib/data/editorial-media';
 import { equipmentImage } from '@/lib/data/equipment-images';
+import { toolReading, wikiIntro, wikiItems, wikiReading } from '@/lib/data/directory-copy';
+import { guideReading } from '@/lib/data/guide-copy';
 
 function GuideImage({ still }: { still: readonly [string, string] }) {
-  const [file] = still;
+  const [file, alt] = still;
   return <figure className={styles.guidePhoto}><div className={styles.storyPhoto}>
-    <Image unoptimized src={'/images/gameplay/'+file+'.webp'} alt="" fill sizes="(max-width:768px) 100vw, 65vw"/>
+    <Image unoptimized src={'/images/gameplay/'+file+'.webp'} alt={'Dirt Town: '+alt} fill sizes="(max-width:768px) 100vw, 65vw"/>
   </div></figure>;
 }
 
@@ -37,15 +39,34 @@ export function EntryCard({entry}:{entry:Article}) {
     <div><h2><span aria-hidden="true">{entry.icon} </span>{entry.title}</h2><p>{entry.description}</p><span className={styles.read}>Explore <ArrowRight size={16} aria-hidden="true"/></span></div>
   </a>;
 }
+const wikiTopics = ['/wiki/materials', '/wiki/attachments', '/wiki/achievements'];
+
+function WikiDirectory() {
+  return <div className={styles.prose} data-wiki-directory>
+    <section><h2>Find the right entry for your job</h2><p>{wikiIntro}</p></section>
+    {wikiTopics.map(path => {
+      const group = byPath(path)!;
+      const slug = path.split('/').at(-1)!;
+      return <section key={path}>
+        <h2>{group.title}</h2>
+        <ul>{[group, ...childrenOf(path)].map(entry => <li key={entry.path}>
+          <a href={entry.path}>{entry.title}</a> · {wikiItems[entry.path.split('/').at(-1)!]}
+        </li>)}</ul>
+        {wikiReading[slug].map(copy => <p key={copy}>{copy}</p>)}
+      </section>;
+    })}
+  </div>;
+}
+
 export default function ContentPage({page}:{page:Article}) {
   const segments=page.path.slice(1).split('/');
   const [,slug]=segments;
   const legalPage=segments[0]==='legal';
   const workshopTool=segments[0]==='tools'&&['grade-calculator','attachment-finder'].includes(slug);
   const bannerArt=page.type==='WebApplication'&&slug!=='paint-customizer'&&!workshopTool?page.art:null;
-  const articleSections=page.sections??[];
+  const articleSections=page.path==='/tools'?toolReading:page.path==='/guides'?guideReading:page.sections??[];
   const crumbs=segments.map((_,index)=>'/'+segments.slice(0,index+1).join('/')).filter(path=>path!=='/legal');
-  const children=page.path==='/tools' ? featuredTools : childrenOf(page.path).filter(entry=>page.path!=='/machines'||equipmentImage(entry.path));
+  const children=page.path==='/tools' ? tools : childrenOf(page.path);
   const machine=segments[0]==='machines' ? machines.find(item=>item.slug===slug) : undefined;
   const attachment=segments[1]==='attachments' ? attachments.find(item=>item.slug===segments[2]) : undefined;
   const material=segments[1]==='materials' ? materials.find(item=>item.slug===segments[2]) : undefined;
@@ -58,16 +79,16 @@ export default function ContentPage({page}:{page:Article}) {
   const guide=segments[0]==='guides' && slug ? guideStills[slug] : undefined;
   const edition=page.path==='/wiki'?styles.wikiGrid:page.path==='/guides'?styles.guideGrid:styles.grid;
   return <div className={'container '+styles.page} data-page={page.path}>
-    <JsonLd data={pageSchema(page,['/',...crumbs].map(path=>({path,title:byPath(path)?.title??'Home'})),children,
+    <JsonLd data={pageSchema(page,['/',...crumbs].map(path=>({path,title:byPath(path)?.title??'Home'})),page.path==='/wiki'?wikiTopics.flatMap(path=>[byPath(path)!,...childrenOf(path)]):children,
       guide?'/images/gameplay/'+guide[1][0]+'.webp':equipmentImage(page.path))}/>
     <nav className={styles.crumbs} aria-label="Breadcrumb"><a href="/">Home</a>{crumbs.map(path=><span key={path}><ChevronRight size={14} aria-hidden="true"/>{path===page.path?<span aria-current="page">{page.title}</span>:<a href={path}>{byPath(path)?.title}</a>}</span>)}</nav>
     {reference ? <ReferenceDetail page={page} reference={reference}/> : guide
     ? <GuideDetail page={page} stills={guide}/> : <>
     <section className={styles.banner} data-workshop={workshopTool||undefined} data-catalog={isCatalog || legalPage || page.type==='WebApplication' || page.path==='/tools'}><div>
       {crumbs.length>1&&<a className={styles.sectionLink} href={crumbs.at(-2)}>{byPath(crumbs.at(-2)!)?.title}</a>}
-      <h1>{page.title}</h1><p>{page.description}</p>
+      <h1>{legalPage || page.title.startsWith('Dirt Town') ? page.title : 'Dirt Town '+page.title}</h1><p>{page.description}</p>
       {(page.group||page.date)&&!workshopTool&&<small>{[page.group,page.date].filter(Boolean).join(' · ')}</small>}
-    </div>{bannerArt&&<Scene art={bannerArt} alt={page.title+' illustration'}/>}</section>
+    </div>{bannerArt&&<Scene art={bannerArt}/>}</section>
     <EquipmentGallery path={page.path}/>
     {page.path==='/missions'&&<MissionCollection/>}
     {page.path==='/updates'&&<UpdateTimeline/>}
@@ -75,6 +96,7 @@ export default function ContentPage({page}:{page:Article}) {
     {page.type==='WebApplication'&&<ToolPanel slug={slug}/>}
     {isCatalog ? <Catalog path={page.path} entries={children}/> : page.path==='/tools' ? <ToolDirectory entries={children}/> : children.length>0&&<section className={edition} aria-label={page.title+' directory'}>{children.map(entry=><EntryCard key={entry.path} entry={entry}/>)}</section>}
     {page.path==='/wiki/materials'&&<MaterialAliases/>}
+    {page.path==='/wiki'&&<WikiDirectory/>}
     <GameplayMedia path={page.path}/>
     {articleSections.length>0&&<div className={styles.article} data-index={!legalPage&&articleSections.length>1}>
       {!legalPage&&articleSections.length>1&&<nav className={styles.contents} aria-label="On this page"><h2><BookOpen size={19} aria-hidden="true"/> On this page</h2><ol>{articleSections.map(([title],i)=><li key={title}><a href={'#step-'+(i+1)}>{title}</a></li>)}</ol></nav>}
@@ -89,7 +111,7 @@ export default function ContentPage({page}:{page:Article}) {
       const title=section==='valley'?'Valley map':section==='flower-hill'?'Flower Hill map':section==='badlands'?'Badlands starting equipment':byPath(route)?.title;
       return <a key={path} href={path}>{title} →</a>;
     })}</div></section>}
-    {page.source&&<section className={styles.source}><h2>{new URL(page.source).hostname==='dirttowngame.wiki'?'Compare game data':'On Steam'}</h2><a href={page.source}>{new URL(page.source).hostname==='dirttowngame.wiki'?'Dirt Town Wiki':page.path.endsWith('/achievements')?'Dirt Town achievements':'Dirt Town on Steam'} <ExternalLink size={14} aria-hidden="true"/></a></section>}
+    {page.source&&<section className={styles.source}><h2>On Steam</h2><a href={page.source}>{page.path.endsWith('/achievements')?'Dirt Town achievements':'Dirt Town on Steam'} <ExternalLink size={14} aria-hidden="true"/></a></section>}
     </>}
   </div>;
 }

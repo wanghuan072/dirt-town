@@ -53,7 +53,7 @@ export default function Catalog({path,entries}:{path:string;entries:Article[]}) 
   <div className={styles.catalogGrid}>{shown.map(({entry,item,type,fit,available,locations,stats})=><a key={entry.path} href={entry.path} className={styles.catalogCard}>
     <ReferencePreview path={entry.path}/>
     <div className={styles.catalogBody}>
-      <div className={styles.cardMeta}><span>{type}</span>{!available&&<span>Game files</span>}{path==='/missions'&&complete[item.slug]&&<span>Completed</span>}{path==='/machines'&&panels[item.slug]&&<span>Paintable</span>}</div>
+      <div className={styles.cardMeta}><span>{type}</span>{!available&&<span>Game files only</span>}{path==='/missions'&&complete[item.slug]&&<span>Completed</span>}{path==='/machines'&&panels[item.slug]&&<span>Paintable</span>}</div>
       <h2>{entry.title}</h2><p>{entry.description}</p>
       <dl className={styles.cardStats}>{stats.map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
       <div className={styles.cardFoot}>{(locations||fit)&&<span>{locations||fit}</span>}<strong>Open details →</strong></div>

@@ -20,7 +20,7 @@ export default function Page() {
     <section className={styles.banner} data-catalog="true">
       <div><h1>{page.title}</h1><p>{page.description}</p></div>
       <span className={styles.mapScenery}><Image src="/images/gameplay/valley-gap.webp"
-        alt="Forested gorge during the Valley opening tour" fill unoptimized loading="eager"/></span>
+        alt="Dirt Town Valley opening tour overlooking a forested gorge" fill unoptimized loading="eager"/></span>
     </section>
     <InteractiveMap/>
   </div>;

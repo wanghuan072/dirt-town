@@ -3,7 +3,7 @@ import { ArrowRight, MapPin, Megaphone, Mountain, Wrench } from 'lucide-react';
 import { steam, demo, community } from '@/config/site';
 import { byPath, entries, featuredTools } from '@/lib/data/content';
 import { machines, number, updates } from '@/lib/data/game';
-import { equipmentImage } from '@/lib/data/equipment-images';
+import { equipmentAlt, equipmentImage } from '@/lib/data/equipment-images';
 import Scene from '@/components/content/Scene';
 import ReferencePreview from '@/components/content/ReferencePreview';
 import JsonLd from '@/seo/JsonLd';
@@ -25,20 +25,18 @@ const roadmap = [
   ['Expand Your Operations','Plan equipment purchases around your next project.','/tools/progression-planner'],
 ];
 const faq = [
-  ['What is Dirt Town?','A terrain-physics sandbox from Skyturns where you operate machines, move soil, build roads and mine resources.'],
-  ['When was Dirt Town released?','The Steam Early Access release was December 4, 2026.'],
-  ['Is Dirt Town available on Steam?','Yes. The Steam listing covers Windows and supported Apple silicon Macs.',steam],
-  ['Is there a free Dirt Town demo?','Yes. The free Steam Demo has its own Flower Hill save. The December 8 update requires a fresh Demo save.','/guides/flower-hill-demo'],
+  ['Who makes Dirt Town?','Skyturns develops and publishes Dirt Town, a terrain-physics sandbox where you operate machinery to dig, haul, mine and build roads.'],
+  ['Is Dirt Town free?','The Flower Hill Demo is free on Steam. The main Early Access game is sold separately. The December 8 update requires a fresh Demo save.','/guides/flower-hill-demo'],
+  ['How do you get the excavator in Dirt Town?','On Valley, use the rescue mission to find the partly submerged excavator. Scout the shore, prepare a firm approach and use supported chain connections to pull it clear of the rescue zone.','/missions#rescue-the-excavator'],
+  ['How much can you earn in an hour hauling in Dirt Town?','It depends on the material, payload and full trip time. Valley’s listed azurite rate is 600 per tonne. Enter your load and time from loading to returning empty to estimate hourly haul income.','/tools/profit-calculator'],
   ['Does Dirt Town support multiplayer?','The Steam store lists online co-op for up to four players.',steam],
-  ['What machines are available in Dirt Town?',machines.filter(item=>item.available!==false).length+' of '+machines.length+' machine configurations were available at Early Access launch, including the excavator, crawler dozer, large wheel loader and articulated hauler.','/machines'],
   ['Can you customize machines in Dirt Town?','Use the Forward Station to repaint supported equipment. The paint tool lets you preview individual panels and estimate the bill.','/tools/paint-customizer'],
-  ['Can you create custom maps in Dirt Town?','Steam Workshop provides a hub for published content. See the Early Access guide for how to find and open a community site.','/guides/complete-beginners-guide#step-7'],
-];
+] as const;
 export default function HomePage() {
   return <>
-    <JsonLd data={pageSchema(intro,[],[],heroArt)}/>
+    <JsonLd data={pageSchema(intro,[],[],heroArt,faq)}/>
     <section className={styles.hero} data-home-hero>
-      <Image className={styles.heroImage} src={heroArt} alt="Illustration of yellow earthmoving vehicles in a sunlit mountain quarry" fill preload sizes="100vw"/>
+      <Image className={styles.heroImage} src={heroArt} alt="Dirt Town artwork of a yellow excavator loading a haul truck in a mountain quarry" fill preload sizes="100vw"/>
       <div className="container"><div className={styles.heroCopy}>
         <p className={styles.kicker}><Mountain size={17} aria-hidden="true"/> THE UNOFFICIAL DIRT TOWN HUB</p>
         <h1>Dirt Town</h1><p className={styles.subtitle}>Wiki, Guides, Maps &amp; Workshop</p>
@@ -52,8 +50,11 @@ export default function HomePage() {
       <section className={styles.quick} aria-label="Explore Dirt Town">{shortcuts.map(([icon,title,summary,path])=><a href={path} key={path}><span aria-hidden="true" className={styles.emoji}>{icon}</span><span><strong>{title}</strong><small>{summary}</small></span><ArrowRight size={15}/></a>)}</section>
       <section className={styles.workshop}>
         <div className={styles.heading}><Wrench aria-hidden="true" className={styles.wrench}/><div><h2>Dirt Town Workshop</h2><p>Practical tools to plan, customize and get more out of your game.</p></div><a className={styles.pill} href="/tools">View All Tools <ArrowRight size={14}/></a></div>
-        <div className={styles.bento}>{featuredTools.map(tool=><a className={styles.tool} href={tool.path} key={tool.path}>{tool.art ? <Scene art={tool.art} alt={tool.title+' concept illustration'}/>
-          : <span className={styles.trainerCover}><Image src={tool.path==='/tools/wheel-loader-trainer'?'/images/equipment/large_loader.jpg':'/images/equipment/excavator.jpg'} alt="" fill sizes="(max-width:768px) 100vw, 45vw"/></span>}<span className={styles.toolCaption}><span aria-hidden="true" className={styles.emoji}>{tool.icon}</span><span><strong>{tool.title}</strong><small>{tool.description}</small></span><span className={styles.arrow}><ArrowRight size={16}/></span></span></a>)}</div>
+        <div className={styles.bento}>{featuredTools.map(tool=>{
+          const cover=tool.path==='/tools/wheel-loader-trainer'?'/images/equipment/large_loader.jpg':'/images/equipment/excavator.jpg';
+          return <a className={styles.tool} href={tool.path} key={tool.path}>{tool.art ? <Scene art={tool.art}/>
+            : <span className={styles.trainerCover}><Image src={cover} alt={equipmentAlt(cover)} fill sizes="(max-width:768px) 100vw, 45vw"/></span>}<span className={styles.toolCaption}><span aria-hidden="true" className={styles.emoji}>{tool.icon}</span><span><strong>{tool.title}</strong><small>{tool.description}</small></span><span className={styles.arrow}><ArrowRight size={16}/></span></span></a>;
+        })}</div>
       </section>
       <div className={styles.machineRow}>
         <section className={styles.panel}><div className={styles.heading}><span aria-hidden="true" className={styles.emoji}>🚜</span><div><h2>Explore Dirt Town Machines</h2><p>Browse equipment and find the right machine for your operation.</p></div><a className={styles.pill} href="/machines">View All Machines <ArrowRight size={14}/></a></div>
@@ -83,7 +84,7 @@ export default function HomePage() {
           <div className={styles.guideGrid}>{entries.filter(entry=>entry.path.startsWith('/guides/')).slice(0,4).map(guide=><a key={guide.path} href={guide.path}><span aria-hidden="true" className={styles.emoji}>{guide.icon}</span><span><strong>{guide.title}</strong><small>{guide.description}</small></span><ArrowRight size={15}/></a>)}</div>
         </section>
       </div>
-      <section className={styles.about}><Scene art="cabin" alt="Wooden worksite cabin illustration"/><div><h2>What Is Dirt Town?</h2><p>Dirt Town is Skyturns’ earthmoving sandbox for Windows and supported Macs. Use heavy machinery to dig, haul, mine and build roads on simulated terrain, alone or in online co-op. Find community content through Steam Workshop.</p><p><a href={steam}>Steam store ↗</a> · <a href={demo}>Free Steam Demo ↗</a> · <a href={community+'workshop/'}>Steam Workshop ↗</a> · <a href="/media">Gameplay media →</a></p></div></section>
+      <section className={styles.about}><Scene art="cabin"/><div><h2>What Is Dirt Town?</h2><p>Dirt Town is Skyturns’ earthmoving sandbox for Windows and supported Macs. Use heavy machinery to dig, haul, mine and build roads on simulated terrain, alone or in online co-op. Find community content through Steam Workshop.</p><p><a href={steam}>Steam store ↗</a> · <a href={demo}>Free Steam Demo ↗</a> · <a href={community+'workshop/'}>Steam Workshop ↗</a> · <a href="/media">Gameplay media →</a></p></div></section>
       <section className={styles.panel}><div className={styles.heading}><span className={styles.emoji} aria-hidden="true">❔</span><h2>Frequently Asked Questions</h2></div><div className={styles.faq}>{faq.map(([q,a,href])=><details key={q}><summary>{q}</summary><p>{a} {href&&<a href={href}>Read more →</a>}</p></details>)}</div></section>
     </div>
   </>;
