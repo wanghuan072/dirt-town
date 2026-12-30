@@ -69,7 +69,7 @@ export default function AttachmentFinder({items}:{items:AttachmentOption[]}) {
       </section>
     </aside>
     <section aria-labelledby="results-heading" className={styles.results}>
-      <div className={styles.resultHead}><div><h2 id="results-heading">Compatible attachments</h2><p>{launchSnapshot}</p></div>
+      <div className={styles.resultHead}><div><h2 id="results-heading">Compatible attachments</h2><p>{launchSnapshot} · Stock equipment only. For mod mounts, check the <a href="/guides/mods-and-workshop">Workshop guide</a>.</p></div>
         <strong role="status">{validBudget?matches.length+' matching attachments':'Enter a valid shop price'}</strong></div>
       {matches.length?<div className={styles.resultGrid}>{matches.map(item=><article className={styles.attachment} key={item.slug}>
         <div className={styles.attachmentTop}>

@@ -143,3 +143,12 @@
 .readouts > div { background: #fbf5e7; padding: 8px 10px; border: 0; border-radius: 0; }
 .readouts dt { color: #52644f; }
 .readouts dd { color: #293e2f; }
+
+.controls > label:has(select) { display:grid; gap:6px; font-size:.82rem; font-weight:800; }
+.controls select { min-width:0; width:100%; color:#20382a; background:#fff8e8; padding:9px; font:inherit; border-radius:7px; border:1px solid #dfcfad; }
+.controls details { margin:12px 0 16px; border:1px solid #ffffff30; background:#13261f80; border-radius:9px; padding:10px 12px; }
+.controls summary { color:#f8d388; font-weight:850; font-size:.88rem; cursor:pointer; }
+.controls details p { font-size:.8rem; line-height:1.55; color:#d1decd; margin:10px 0; }
+.controls details label { display:block; margin:8px 0; font-size:.84rem; font-weight:750; }
+.controls details input[type=range] { display:block; width:100%; margin:6px 0; accent-color:var(--signal); }
+.controls details input[type=checkbox] { accent-color:var(--signal); vertical-align:middle; }

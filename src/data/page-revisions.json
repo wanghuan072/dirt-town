@@ -1,23 +1,31 @@
 {
   "/": {
-    "digest": "8166be5d8b853c9d12bff4a6e173f7d974fb4c0801e39ee8097ace170de9641c",
-    "date": "2026-12-11"
+    "digest": "2987b9d4253c7f42dcc396648b9c06bc97de8d3b6dbad0586a8ef8534c190ae7",
+    "date": "2026-12-30"
   },
   "/guides": {
-    "digest": "125ed56641f26e952968a63e243f9124bd2b59a182fd0640bdbf1363b0279972",
-    "date": "2026-12-11"
+    "digest": "8ba466bcd26562eeab9dba94a27a10037e322fa32a98842972e33b15880ff0cc",
+    "date": "2026-12-30"
   },
   "/guides/complete-beginners-guide": {
-    "digest": "c782db48a6221bc7771af86b78830ad5e766ec816db5edfcdd1b70e709a9d6e2",
-    "date": "2026-12-11"
+    "digest": "d7436817959572207751d7a55c604d2bf1ca58b0d8d915709085ffd808138e41",
+    "date": "2026-12-30"
   },
   "/guides/flower-hill-demo": {
-    "digest": "9a6abe887c1d7b7e7781356d5f81a16ce6f1ce056604a4b31756c6bf1a612fbf",
-    "date": "2026-12-11"
+    "digest": "2ed9dc6b42e886eafd756df0d72f5a5a417ce5cfdac420ad8f0b0e32eb7c9f0b",
+    "date": "2026-12-30"
+  },
+  "/guides/mods-and-workshop": {
+    "digest": "10c4cc4c9395d95ad97e34b62152ca7a6e00612648bb60e424f8b68f90beb046",
+    "date": "2026-12-30"
+  },
+  "/guides/winter-update": {
+    "digest": "aa687ac4fdd5e65c39959d0d3b74da3fa860b558de59bffb5ada724402847cbe",
+    "date": "2026-12-30"
   },
   "/interactive-map": {
-    "digest": "cdebeb5ab70a112b18c2aa9f0f167733861f70eb69454b85f51531298c877526",
-    "date": "2026-12-11"
+    "digest": "b4abaa419831f23995782513b1609c80e60ba2c46007c85c470d7044a20004ea",
+    "date": "2026-12-30"
   },
   "/legal/about-us": {
     "digest": "0119ea31cd8ff52078e7b382cbd64fa4180d0f4337bb870ebc7d47007a00ad3c",
@@ -40,60 +48,60 @@
     "date": "2026-12-11"
   },
   "/machines": {
-    "digest": "fa3ab57486e190e31d8f65c6d71c548e23b0fe5b23019539ad797103093d594f",
-    "date": "2026-12-11"
+    "digest": "1caf77379c1b40eb8a91612cceeb7e48918fe5200839f1ee5c3f976b94560a02",
+    "date": "2026-12-30"
   },
   "/machines/articulated-hauler": {
-    "digest": "375bd8e89c6147678aa321e55bd4b67815ddbf4c3e0939bd4cd1a6541f62d8f3",
-    "date": "2026-12-11"
+    "digest": "fff6b99b4f35ae2074a35e0aa1d1e54ab042bbb67aa1388cc71b2d250a71ae2b",
+    "date": "2026-12-30"
   },
   "/machines/crawler-dozer": {
-    "digest": "cb65f22aec364cdc323988e451649a5f7041899e6e8b814e82c84a911dcbe530",
-    "date": "2026-12-11"
+    "digest": "d27c9d558c22ae465341349b9d87b880fb0b31fd2baf35c97eb3a0dbd1542c3c",
+    "date": "2026-12-30"
   },
   "/machines/dirt-bike": {
-    "digest": "cca6443141ee9bc12f657ab11c8bafff13554d7dd65a0af551c023592cb3181c",
-    "date": "2026-12-11"
+    "digest": "b590fdeb3afc828f75dcbebed402481145fb3a279dc4721be23e3b9217ad7ce1",
+    "date": "2026-12-30"
   },
   "/machines/excavator": {
-    "digest": "112582811a412f14d374bceec9d79f06d7040b5ff4521185b5c353b6a65a4d9a",
-    "date": "2026-12-11"
+    "digest": "17627561853a2da2647a85e1cfc1ab0545c250d967c2cbb5e8b2fc5d8f48b9b0",
+    "date": "2026-12-30"
   },
   "/machines/farm-tractor": {
     "digest": "96335233c712fb56d9e361febb68a655c752274de8d0df8795cb9463c591a279",
     "date": "2026-12-11"
   },
   "/machines/forward-station": {
-    "digest": "5607a2e3a7b25bfc66a3d16ba2b14b9b3172bbad4570875ce1980c59177880e2",
-    "date": "2026-12-11"
+    "digest": "0e46357bb17db6b1da31aa513c4c319ad973e694886cde12fd5129f9b7258ae1",
+    "date": "2026-12-30"
   },
   "/machines/hooklift-truck": {
-    "digest": "fd939dc741af1b58708ae6d3894feebe7a23ee4abf7ddaaadea36f321ae13548",
-    "date": "2026-12-11"
+    "digest": "7c524eee418623edd7aabf3bc5d607aa3be66f4533fb16ec7c9ed08ec12dd121",
+    "date": "2026-12-30"
   },
   "/machines/large-wheel-loader": {
-    "digest": "ded6686a772e1faa14a8cf87697046afe7b390be6b04a1664d22635544b894f6",
-    "date": "2026-12-11"
+    "digest": "e7894cd5b1ea3cb8793a83a1a75aff00d36bff108c1a58d3156918373453b40f",
+    "date": "2026-12-30"
   },
   "/machines/pickup-truck": {
-    "digest": "2da8dc323baad483731930cca10564859a8b809db14517f2483c530ae801606e",
-    "date": "2026-12-11"
+    "digest": "fe88add486390bedd014d45733139baff42965161df320a90ed94caf768dd244",
+    "date": "2026-12-30"
   },
   "/machines/screener": {
-    "digest": "c95e63bf65fb1c8ddf31b9dbe146fbb34bc3952c1a7ef543674bef99e6f73e0b",
-    "date": "2026-12-11"
+    "digest": "0f5c3ae13e5a42936df28b8bc182bf5fb509076d40cabd31546d1dfd51824469",
+    "date": "2026-12-30"
   },
   "/machines/single-drum-roller": {
-    "digest": "f497f4a0c7a8c082b6bba18fed469b3661e777878ee22865786c4bc29e910e93",
-    "date": "2026-12-11"
+    "digest": "068a0add08d12f192baa45956fd5cb9c599280db62e24637ad5c06b1d47a6fa0",
+    "date": "2026-12-30"
   },
   "/machines/snowmobile": {
-    "digest": "15c0c7e387bf813b4e920edc4a36012a72c4b0a8590f76c2cec58803ca48dcb3",
-    "date": "2026-12-11"
+    "digest": "48d2d4a9644e71a9691aa1f952a32d90bd1304426716697525b4df79bd63049c",
+    "date": "2026-12-30"
   },
   "/machines/track-feeder": {
-    "digest": "9022807ce82d9b92387fdb89606dcf4397eab64c7f2e0faa3b29247b5e816021",
-    "date": "2026-12-11"
+    "digest": "d0f6ab85cdbe15e5049e2d7f3a25edb224059661c109c749be9a09fb1c802f2b",
+    "date": "2026-12-30"
   },
   "/machines/tracked-carrier": {
     "digest": "00a69dbb5469288abc9534e2e53bc943d61b611f47d08ee40c004ff9c2969ed0",
@@ -104,64 +112,64 @@
     "date": "2026-12-11"
   },
   "/machines/wheeled-crusher": {
-    "digest": "46e9dd869d3574c1beee70461dd1a75130af202328fe0b1a7b43a3ff8e35d569",
-    "date": "2026-12-11"
+    "digest": "c3e43196749e34228e195d1851472d820706b2528d40fd4433aed0ee43c33739",
+    "date": "2026-12-30"
   },
   "/media": {
     "digest": "a375a3e66af4f32813c0f824b6fe347431e8d67792520ad1d9886ac0f7a76c3f",
     "date": "2026-12-11"
   },
   "/missions": {
-    "digest": "64f22ac2eb6278e4bd035c1b696c0ca6d5b47662628fd581e4ef27556e7755cc",
-    "date": "2026-12-11"
+    "digest": "19d170d89ee79d4a9dfb1ca619cc5222f8e6b76f4228e8e413983f2aae6fe1d1",
+    "date": "2026-12-30"
   },
   "/tools": {
-    "digest": "efb474e4a15ca665efcab7ade80acedcbf78a88015c92c2e78028d147ac14b11",
-    "date": "2026-12-11"
+    "digest": "ffd98d8f8b008e71f43927345c812926acb2f80596c1e3081278cdac080d5505",
+    "date": "2026-12-30"
   },
   "/tools/attachment-finder": {
-    "digest": "e5d60fb275b1962e547c9aba7a22c2df1bf65306be29628f77d59995b8fbda20",
-    "date": "2026-12-11"
+    "digest": "3034104e38f9db9ac53e38883d0e29bde1abb39b22b367b3c152a741bd36b8f2",
+    "date": "2026-12-30"
   },
   "/tools/excavator-trainer": {
-    "digest": "90afb182345b60f02b2889bb8214e4da81ff7b5f7ef3615e7e678a41631a5384",
-    "date": "2026-12-11"
+    "digest": "ed49d8bf3adf17b99f60e81fc3cb85cb79b8696e71956e1454b4784cb0d830fd",
+    "date": "2026-12-30"
   },
   "/tools/grade-calculator": {
-    "digest": "6dbb210617b1bb9bc06e6091e3a904730031964d6778898378aab71bce75b934",
-    "date": "2026-12-11"
+    "digest": "03e785e021c37cdafeb100610e08c5f05f3c3a8f2762204d0a12e8a6bf10c866",
+    "date": "2026-12-30"
   },
   "/tools/machine-comparison": {
-    "digest": "896b4a4057ba0b77ab1ce4c8714747cc2454ccbc25ad7cb337f71767c0551941",
-    "date": "2026-12-11"
+    "digest": "c7cf36fd68b265b9e8e0d4df04cfcfa61833a4210f1a400898e7eb7c0ee8843e",
+    "date": "2026-12-30"
   },
   "/tools/paint-customizer": {
-    "digest": "2c0f8d48181ed6265b1ef6b6c98d11af66c9701f2ddb9d8615fa58ad479730a1",
-    "date": "2026-12-11"
+    "digest": "978e1d2bbbb9c6c5fb4fc9a3f4889ed9986b9d93b72da67073836abadef8e6dd",
+    "date": "2026-12-30"
   },
   "/tools/profit-calculator": {
-    "digest": "a06e6bd3d0bfc8120dadd0d1a6ad2f4f8c11fcc126968adeec01e749fe18a300",
-    "date": "2026-12-11"
+    "digest": "68d62cdd93cf3d25ec400fca048f3722288dbf8fa7e6a96a1053ad2481832894",
+    "date": "2026-12-30"
   },
   "/tools/progression-planner": {
-    "digest": "f244d0dbb7ecb5f831271b9de58a0c25ffa83f05e272899b44e84ffe91baa222",
-    "date": "2026-12-11"
+    "digest": "2c7c92e1ef9e18672867e0f49e61038f7fab6590b6affb3676125062f541a90c",
+    "date": "2026-12-30"
   },
   "/tools/wheel-loader-trainer": {
-    "digest": "09817794e46e211784ac766c622afe68283b37e8d92d72c446175fe21f60a265",
-    "date": "2026-12-11"
+    "digest": "6ffa73ae573b882e5b8706dccfb8c471558fef8e6e1aefb0a33b34a668d9d238",
+    "date": "2026-12-30"
   },
   "/updates": {
-    "digest": "743974b02eff9d71a4dc36a780cb5a189a56d5d7ab9b1f07ab7d2ebb54d80820",
-    "date": "2026-12-11"
+    "digest": "00d437ea4967250f20a1cca9a438b3e21ccfa6c5501cbe82bbad4abce79a28e9",
+    "date": "2026-12-30"
   },
   "/wiki": {
-    "digest": "9ce695fd1ef2e10f1d905ffbe7e283b796ea02ea937b0b4b0bc6f87b39d9470b",
-    "date": "2026-12-11"
+    "digest": "0388a8c776900b0dcc5d70214c28e9c99ce0f561fe9b914fcc86e246b6d65124",
+    "date": "2026-12-30"
   },
   "/wiki/achievements": {
-    "digest": "41030703a7b99e5c53a8b4ea6e5e4fa1c296bd67b7ed013a3368b649264d9d5b",
-    "date": "2026-12-11"
+    "digest": "425ed11e7a5c79137276258b2eebb84cbaba5ffd2558ab94c325711c079d97e4",
+    "date": "2026-12-30"
   },
   "/wiki/attachments": {
     "digest": "451b0cc07baf1eaa004507b980d6cb21cd711ab6ac8459d43fba5bee3a1c13d3",
@@ -180,12 +188,12 @@
     "date": "2026-12-11"
   },
   "/wiki/attachments/breaker": {
-    "digest": "2934751a1d6aec0fdfe79c60ed3c7fa63673f3fcd71313f38942a74caa4ed320",
-    "date": "2026-12-11"
+    "digest": "bae3ebd39b70d3e2fccf7ece8cd6d309ac984fa8da55ad55b0043106e11fa31a",
+    "date": "2026-12-30"
   },
   "/wiki/attachments/creek-pipe": {
-    "digest": "f9d486002932b0181b6bded5870cfe2614d073581ef955a48b4bc2ea5dfb2b3d",
-    "date": "2026-12-11"
+    "digest": "e4f0ed2a11239a4a5cf1eb477a846b5c670e9509427f3765b5259a9c3a0580b3",
+    "date": "2026-12-30"
   },
   "/wiki/attachments/digging-bucket": {
     "digest": "ca0088b66eff3cebe08a83bffc415bc59cd09b5830c19f8ec0b5351e46e9855e",
@@ -248,12 +256,12 @@
     "date": "2026-12-11"
   },
   "/wiki/attachments/tiltrotator": {
-    "digest": "f7cbd5e4d44c3b3f260fcb0c77da86d737d1467449dbd461fb07a45141397920",
-    "date": "2026-12-11"
+    "digest": "d6e8a9552d6d778732d41d58eba7ce3b63225299ce0f88bba0f68be991ac910c",
+    "date": "2026-12-30"
   },
   "/wiki/attachments/tipper-body": {
-    "digest": "3487f93b406999a2decf09ee6b885943fb7791bc3026effcfa0d451fc9e5a01d",
-    "date": "2026-12-11"
+    "digest": "81c733c15d2c2bd7228cba277a86abeb1d83d92ccd12dbeb7fd28fd2fc83e8e9",
+    "date": "2026-12-30"
   },
   "/wiki/attachments/tipping-trailer": {
     "digest": "b3b468e205c6429236d47e0ef14d6f3394940e4d2029103246afc371a39f632c",
@@ -268,12 +276,12 @@
     "date": "2026-12-11"
   },
   "/wiki/attachments/winch": {
-    "digest": "efd6e2998530b6f0d2928c9b34c7715dccb7efe7e86984255e254e4e9ba7c856",
-    "date": "2026-12-11"
+    "digest": "7287212c1f914b4d0086042a0495d737c787a15d15135022fd9834bd881f3a87",
+    "date": "2026-12-30"
   },
   "/wiki/materials": {
-    "digest": "6277b07de4aec5aa198add28652b6e6ad1c608a6e6c0dea32a5f4bd4ca59b7ac",
-    "date": "2026-12-11"
+    "digest": "cd630730c0808ecfb07c5c71c48720b0ccc426e8d97cb14762103879480616e5",
+    "date": "2026-12-30"
   },
   "/wiki/materials/asphalt": {
     "digest": "424bbb5d9a2446adf7693cce8285179fed980027be95135b639a12a60f557dfe",
@@ -284,24 +292,24 @@
     "date": "2026-12-11"
   },
   "/wiki/materials/clay": {
-    "digest": "d3349786a7cd917b1c9e397867dad065aed497eb40d6507af862f383136be553",
-    "date": "2026-12-11"
+    "digest": "25a7d57847a7c11aa973521581855c23a7edd8a7a44132680f0d2f8cfd97cdd7",
+    "date": "2026-12-30"
   },
   "/wiki/materials/concrete": {
     "digest": "75a21ca237ee7fa6dfec573cff561415b5e3bfdf3cf6f7f1989d7023037fad89",
     "date": "2026-12-11"
   },
   "/wiki/materials/dirt": {
-    "digest": "50ac9a8b56317247726df67bbbc3dc2e9ec6850cee1e50a33d86f73c49d9e514",
-    "date": "2026-12-11"
+    "digest": "9608d5eff5d3e0beeaf76c5ee57745a40013d4267fa81129e5daad0a91801a86",
+    "date": "2026-12-30"
   },
   "/wiki/materials/duff": {
-    "digest": "12d7f82c621f81050890483eb096aecfe4805c16ae2e76c46dd7b176ca2f6cba",
-    "date": "2026-12-11"
+    "digest": "1884ef7f6315066bbb1a7ed823a7626d093a7c851cbf87645a87dd7f90c351cc",
+    "date": "2026-12-30"
   },
   "/wiki/materials/gravel": {
-    "digest": "11ac98eccde54665e80d397929448b30bc6042af611d9968f5c4e8fb50f346c1",
-    "date": "2026-12-11"
+    "digest": "21ad597cd9e2245a226aae08dbd5019db939337334b8bfbaa8e6d67a16ade842",
+    "date": "2026-12-30"
   },
   "/wiki/materials/ice": {
     "digest": "a15b059e9b52710e319082829eb62861ecd1ba417ff8df26d81eb7b63ae15c60",
@@ -328,20 +336,20 @@
     "date": "2026-12-11"
   },
   "/wiki/materials/roadmix": {
-    "digest": "8b8cb076d51d9ce0e7d142418f51736bbd63a87b0ef152117675cca068631cc6",
-    "date": "2026-12-11"
+    "digest": "2c441de6bb6ef5931870e2a29c593e4784572799ae0182a07df4cdd006a2baaf",
+    "date": "2026-12-30"
   },
   "/wiki/materials/rock": {
     "digest": "4f8c58b2734c320772f2bbae9404f9c1ce9b5f56a801352e25d664641f26ddf1",
     "date": "2026-12-11"
   },
   "/wiki/materials/sand": {
-    "digest": "e86aa8f0bd2a02308cd5a8f2910a3706f8f38f993f27ef60859b898ef4d6891a",
-    "date": "2026-12-11"
+    "digest": "460bfd49255b775c9101d3c6ff113481b8dae4be40b6162cf0d3db4e86a711b6",
+    "date": "2026-12-30"
   },
   "/wiki/materials/snow": {
-    "digest": "de10a08c64e9ec01fe9e728760b4dee570adde9e45678ef2990f1c4685d4b277",
-    "date": "2026-12-11"
+    "digest": "f8e8e32547256547f60bc8a9fe671c5f729696235b59ff49ceab87642ff7c564",
+    "date": "2026-12-30"
   },
   "/wiki/materials/topsoil": {
     "digest": "e56e3f03fbc036fd3d4a422489673c466a5932eefd45555bf6b63eff23b440eb",

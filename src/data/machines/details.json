@@ -235,7 +235,7 @@
   },
   "pickup-truck": {
     "speed": 100.8,
-    "acquisition": "Starts owned on Valley. Find it on Flower Hill.",
+    "acquisition": "Starts on Valley and Badlands. Find it on Flower Hill.",
     "specs": [
       [
         "Compaction depth",
@@ -291,7 +291,7 @@
   },
   "dirt-bike": {
     "speed": 118.8,
-    "acquisition": "Find the bike on Valley at X 215.3 m, Z −72.3 m in the Early Access launch configuration.",
+    "acquisition": "Find the bike on Valley at X 215.3 m, Z −72.3 m in the Early Access launch configuration. Badlands also includes a starting bike.",
     "specs": [
       [
         "Compaction depth",
@@ -313,7 +313,7 @@
   },
   "track-feeder": {
     "speed": 3.31,
-    "acquisition": "Locked at the Valley load-out.",
+    "acquisition": "Placed at the Valley load-out. Listed for 70,000 under Machines since build 27290801.",
     "specs": [
       [
         "Feed rate",
@@ -403,7 +403,7 @@
   },
   "forward-station": {
     "speed": null,
-    "acquisition": "Find it on Flower Hill or use the unit hitched to the starting Valley pickup.",
+    "acquisition": "Start with a station on Flower Hill or Badlands. On Valley it is hitched to the pickup.",
     "specs": [
       [
         "Tyre radius",

@@ -1,6 +1,6 @@
 import type { CSSProperties } from 'react';
 import Image from 'next/image';
-import { ArrowDown, ArrowRight, BookOpen, CalendarDays, ChevronRight, ExternalLink, List, MapPin } from 'lucide-react';
+import { Snowflake, Boxes, Monitor, Save, Truck, Map as MapIcon, ArrowDown, ArrowRight, BookOpen, CalendarDays, ChevronRight, ExternalLink, List, MapPin } from 'lucide-react';
 import type { Article, Attachment, DetailRow, Machine, Material } from '@/types/content';
 import { byPath } from '@/lib/data/content';
 import { missions, number, updates } from '@/lib/data/game';
@@ -155,41 +155,59 @@ export function ReferenceDetail({ page, reference }: { page: Article; reference:
   </>;
 }
 
+function GuideFacts({winter}:{winter:boolean}) {
+  const facts=winter ? [
+    {Icon:Monitor,label:'Early Access',value:'Build 27535554',note:'Public game · Dec 20'},
+    {Icon:Snowflake,label:'Winter Playtest',value:'Build 27726672',note:'Separate test · Dec 28'},
+    {Icon:CalendarDays,label:'Public winter release',value:'Unconfirmed',note:'No date announced'}
+  ] : [
+    {Icon:Truck,label:'Vehicle mod',value:'Add equipment',note:'Achievements available'},
+    {Icon:MapIcon,label:'Map',value:'Choose a site',note:'Start on new terrain'},
+    {Icon:Save,label:'Savefile',value:'Play a copy',note:'Achievements off'}
+  ];
+  return <dl className={styles.guideFacts}>{facts.map(({Icon,label,value,note})=>
+    <div key={label}><dt><Icon size={19} aria-hidden="true"/>{label}</dt><dd>{value}<small>{note}</small></dd></div>)}</dl>;
+}
+
 export function GuideDetail({ page, stills }: { page: Article; stills: Record<number, Still> }) {
   const sections = [...(page.sections??[]),...(guideExtra[page.path.split('/').at(-1)!]??[])];
   const [headline, ...subtitleParts] = pageHeading(page).split(': ');
   const subtitle = subtitleParts.join(': ');
+  const winter=page.path.endsWith('/winter-update');
+  const mods=page.path.endsWith('/mods-and-workshop');
+  const Badge=winter?Snowflake:mods?Boxes:BookOpen;
   const demo = page.path.endsWith('/flower-hill-demo');
-  const cover: Still = demo ? stills[1] : ['valley-gap','Forested gorge during the Valley opening tour'];
+  const cover: Still = demo || !page.path.endsWith('/complete-beginners-guide') ? stills[1] : ['valley-gap','Forested gorge during the Valley opening tour'];
   const revised=lastModifiedFor(page.path)??page.date;
   return <>
-    <article className={styles.guide}>
+    <article className={styles.guide} data-topic={winter?"winter":mods?"mods":"basics"}>
       <header className={styles.guideHero}>
         <div className={styles.guideLead}>
-          <div className={styles.meta}><span><BookOpen size={15} aria-hidden="true"/>{demo?'Steam Demo':'Steam Early Access'}</span></div>
+          <div className={styles.meta}><span><Badge size={16} aria-hidden="true"/>{demo?'Steam Demo':winter?'Playtest preview':mods?'Steam Workshop':'Steam Early Access'}</span></div>
           <h1>{headline}{subtitle&&<><span className={styles.titleSeparator}>: </span><span className={styles.guideSubtitle}>{subtitle}</span></>}</h1>
           <p>{page.description}</p>
-          <p><a href="/legal/about-us">Dirt-town.org</a></p>
-          {revised&&<time data-editorial-date dateTime={revised}><CalendarDays size={15} aria-hidden="true"/>Updated {new Intl.DateTimeFormat('en-US',{dateStyle:'medium',timeZone:'UTC'}).format(new Date(revised))}</time>}
+          <div className={styles.byline}><a href="/legal/about-us">Dirt-town.org</a>
+          {revised&&<time data-editorial-date dateTime={revised}><CalendarDays size={15} aria-hidden="true"/>Updated {new Intl.DateTimeFormat('en-US',{dateStyle:'medium',timeZone:'UTC'}).format(new Date(revised))}</time>}</div>
         </div>
         {cover&&<div className={styles.guideCover}>
           <Image unoptimized src={'/images/gameplay/'+cover[0]+'.webp'} alt={cover[1]} fill sizes="(max-width:768px) 100vw, 50vw" loading="eager"/>
         </div>}
       </header>
+      {(winter||mods)&&<GuideFacts winter={winter}/>}
       <div className={styles.detailLayout}>
         <aside className={styles.guideSidebar}>
           <DetailIndex items={sections.map(([title],i)=>['step-'+(i+1),title])}/>
           {page.source&&<a className={styles.steam} href={page.source}>
-            {demo?'Download the Demo on Steam':'Early Access on Steam'}<ExternalLink size={16} aria-hidden="true"/>
+            {demo?'Download the Demo on Steam':winter?'Playtest builds on SteamDB':mods?'Open Steam Workshop':'Early Access on Steam'}<ExternalLink size={16} aria-hidden="true"/>
           </a>}
         </aside>
         <div className={styles.guideBody}>
           {sections.map(([title,copy],i)=>{
             const still=stills[i];
             return <section key={title} id={'step-'+(i+1)}>
-              <h2>{title}</h2>
+              <h2><span aria-hidden="true">{String(i+1).padStart(2,'0')}</span>{title}</h2>
               {copy.split('\n\n').map(p=><p key={p}>{p}</p>)}
-              {still&&(!demo||i!==1)&&<figure><div className={styles.chapterPhoto}>
+              {still&&still!==cover&&<figure><div className={styles.chapterPhoto}>
                 <Image unoptimized src={'/images/gameplay/'+still[0]+'.webp'} alt={still[1]} fill sizes="(max-width:768px) 100vw, 65vw"/>
               </div><figcaption>{still[1]}</figcaption></figure>}
             </section>;

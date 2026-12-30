@@ -509,6 +509,40 @@ export function makePaintMachine(machine: string, spec: PaintGeometry, colors: R
       break;
     case 'articulated-hauler': hauler(rig,spec.hauler); break;
     case 'single-drum-roller': roller(rig,spec.roller); break;
+    case 'dirt-bike': {
+      const {base,radius:y,width}=spec.bike;
+      const {mesh,axle,rod,rail,box,prism,iron,rubber,steel,panel}=rig;
+      const frame=panel('frame'),guard=panel('guards');
+      const x=base/2;
+      for(const sign of [-1,1]){
+        const cx=sign*x;
+        mesh(new T.TorusGeometry(y-width/2,width/2,12,48),rubber,[cx,y,0]);
+        mesh(new T.TorusGeometry(y-width,.012,8,36),steel,[cx,y,0]);
+        axle(cx,y,0,.057,.14,iron);
+        axle(cx,y,.054,.115,.008,steel);
+        for(let i=0;i<32;i++){
+          const a=i*Math.PI/16,dx=Math.cos(a),dy=Math.sin(a);
+          rod([cx,y,i%2?.04:-.04],[cx+(y-width)*dx,y+(y-width)*dy,0],.003,steel);
+          box([.04,.028,width*.8],[cx+dx*y,y+dy*y,0],rubber).rotation.z=a;
+        }
+        const z=sign*.086;
+        rod([x,y,z],[.39,1.08,z],.023,steel);
+        rod([x,y,z],[.55,.72,z],.035,iron);
+        rod([-x,y,z],[-.17,.44,z],.036,steel);
+        rail([[-.7,.85,z],[-.18,.46,z],[.13,.39,z],[.38,.93,z],[-.7,.85,z]],.024,frame);
+        rod([.39,1.06,0],[.31,1.17,sign*.36],.022,steel);
+        rod([.31,1.17,sign*.26],[.31,1.17,sign*.41],.026,rubber);
+      }
+      box([.32,.24,.25],[0,.56,0],iron,.045);
+      for(let i=0;i<6;i++)box([.19,.014,.23],[.06,.64+i*.029,0],steel);
+      rod([-.26,.63,.14],[-.71,.8,.14],.049,steel);
+      prism([[-.5,.8],[-.29,.64],[.21,.68],[.36,.94],[.13,1.01],[-.16,.91]],.28,panel('body'),0,.015);
+      prism([[-.76,.92],[-.51,.96],[.03,.92],[-.05,.86],[-.59,.86]],.23,rubber,0,.012);
+      prism([[-.97,.97],[-.46,.9],[-.5,.85],[-.95,.93]],.18,guard,0,.008);
+      prism([[.36,.8],[.7,.85],[.97,.8],[.79,.8],[.41,.75]],.17,guard,0,.008);
+      box([.05,.24,.23],[.49,.95,0],panel('body'),.016).rotation.z=.35;
+      break;
+    }
     case 'pickup-truck': pickup(rig,spec.pickup); break;
     default:
       excavator(rig,spec.excavator).move(0,[.54,spec.excavator.wheels.radius*2+1.14,-.22],

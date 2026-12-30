@@ -50,7 +50,9 @@
       "/missions#rescue-the-excavator",
       "/tools/excavator-trainer#control-settings",
       "/tools/profit-calculator",
-      "/wiki/attachments"
+      "/wiki/attachments",
+      "/guides/mods-and-workshop",
+      "/guides/winter-update"
     ],
     "sections": [
       [
@@ -63,11 +65,11 @@
       ],
       [
         "How to get in a vehicle and set up a controller",
-        "Walk to the driver’s side and use the entry action. The extracted Early Access defaults are F on keyboard and X on gamepad. Use the action shown in your current build if you’ve rebound it. Open Controls and review All Machines for shared actions, then check the excavator, dozer or wheel loader group for hydraulic and grading inputs. Keep driving, steering, camera and tool motion on distinct inputs where possible.\n\nIf the camera or a machine moves when you release a stick, start with the default bindings and raise the dead zone just enough to stop the drift. Adjust one axis at a time. Test slow driving and gentle boom motion on flat ground before using the controls around water or slopes."
+        "Walk to the driver’s side and use the entry action. The extracted Early Access defaults are F on keyboard and X on gamepad. Use the action shown in your current build if you’ve rebound it. Open Controls and review All Machines for shared actions, then check the excavator, dozer or wheel loader group for hydraulic and grading inputs. Keep driving, steering, camera and tool motion on distinct inputs where possible.\n\nIf the camera or a machine moves when you release a stick, start with the default bindings and raise the dead zone just enough to stop the drift. Adjust one axis at a time. Test slow driving and gentle boom motion on flat ground before using the controls around water or slopes.\n\nOn the December 10 keyboard layout, use WASD and Q/E for the left lever, IJKL and U/O for the right, and the arrows for travel. Check Controls before resetting anything. The update keeps custom keys. On the December 20 joystick gamepad layout, hold LB to dig. The left stick works the arm and swing while the right works the boom and bucket. Release LB to steer."
       ],
       [
         "Rescue the excavator on Valley",
-        "The rescue job sends you to a partly submerged excavator. Read the mission objective and scout both possible approaches before bringing in crawler dozers. Build or grade a firm approach so recovery equipment has traction and room to reverse.\n\nUse the chain connections supported by your build. Pull in short, controlled moves toward dry ground and check that the excavator clears the marked rescue zone. If a dozer starts sinking or slides sideways, stop and reposition on firmer terrain."
+        "The rescue job sends you to a partly submerged excavator. Read the mission objective and scout both possible approaches before bringing in crawler dozers. Build or grade a firm approach so recovery equipment has traction and room to reverse.\n\nBuild 27290801 reworked chain and winch physics. On build 27535554, the excavator adds Anti-lift and Stability assists plus Pump speed and Pump force under Advanced settings. Use the chain connections supported by your build. Pull in short, controlled moves toward dry ground and check that the excavator clears the marked rescue zone. If a dozer starts sinking or slides sideways, stop and reposition on firmer terrain."
       ],
       [
         "Make money with ore deliveries",
@@ -75,11 +77,81 @@
       ],
       [
         "Shape a road that a loaded hauler can use",
-        "Grade the base before adding the surface. Give the hauler extra room on bends and lengthen steep approaches where the terrain allows. Test a lightly loaded run first, checking for wheelspin and places where the truck scrapes. Fix the worst spots before hauling enough material to surface the full route.\n\nUse the crusher and screener for the material fractions each job asks for. Practise dumping on a level area. Keep stockpiles clear of the lane and leave access at both ends.\n\nFor a route you can measure, record the height at each grade stake. The road planner flags grades above the game’s 8% road setting and can estimate how much loose gravel you will move. Test traction with your own vehicle and load."
+        "Grade the base before adding the surface. Give the hauler extra room on bends and lengthen steep approaches where the terrain allows. Test a lightly loaded run first, checking for wheelspin and places where the truck scrapes. Fix the worst spots before hauling enough material to surface the full route.\n\nUse the crusher and screener for the material fractions each job asks for. Practise dumping on a level area. Keep stockpiles clear of the lane and leave access at both ends.\n\nFor a route you can measure, record the height at each grade stake. Build 27535554 uses Gravel for dirt roads and paths, including Road Mix in old saves. The planner’s grade and thickness references use the launch configuration. Test traction with your own vehicle and load."
       ],
       [
         "Play Dirt Town multiplayer and browse mods",
-        "Use the Early Access edition for online co-op. Have the host load or create a site in multiplayer and invite the other players through Steam. Use the same game build and agree who will operate the loader, hauler or dozer before working in a small area. If an invite fails, confirm everyone is using the full game and that Steam is online.\n\nTo add a player-made site, open the Steam Workshop, read the listing for edition and version requirements, and subscribe to the site you want. Open the in-game site register to find a subscribed site. Back up an existing worksite before using it to test a new add-on."
+        "Use the Early Access edition for online co-op. Have the host load or create a site in multiplayer and invite the other players through Steam. Use the same game build and agree who will operate the loader, hauler or dozer before working in a small area. If an invite fails, confirm everyone is using the full game and that Steam is online.\n\nTo install a vehicle mod, subscribe in Steam Workshop and check its status in the in-game Mods menu. Since the December 13 patch, joining a host downloads their mods for that session. Check version and dependency notes before hosting your own save.\n\nThe December 20 patch lets you publish a save as a Workshop world. Subscribers play a copy in a new save slot with achievements disabled. Ordinary vehicle mods on this build allow achievements. For a player-made site, subscribe and check the in-game site register."
+      ]
+    ]
+  },
+  {
+    "slug": "mods-and-workshop",
+    "title": "Dirt Town Mods: Steam Workshop and Co-op Setup",
+    "description": "Install a vehicle, start a shared world or join a modded crew without risking achievement progress in your main save.",
+    "date": "2026-12-30",
+    "source": "https://steamcommunity.com/app/5275590/workshop/",
+    "related": [
+      "/guides/complete-beginners-guide",
+      "/wiki/achievements",
+      "/tools/attachment-finder",
+      "/updates#december-20-fix-update"
+    ],
+    "sections": [
+      [
+        "Choose a vehicle, map or savefile",
+        "If you want a different loader on your current job, start with the Vehicle mod filter in Steam Workshop. A Map changes where you work. A Savefile gives you a copy of somebody’s progress, including the work already done on that site. Check the item type before subscribing, especially if the preview shows a machine parked on a custom road. The picture alone won’t tell you which part you get.\n\nFor an achievement run, keep your ordinary save. On the December 20 build, loading a vehicle mod leaves achievements available. Opening a subscribed world creates a separate save slot with achievements off. If you need the Gravel sorter unlock, take your screener to a mixed pile in your own eligible save."
+      ],
+      [
+        "Install a vehicle and check its dependencies",
+        "Open Dirt Town in your Steam library, open Workshop and subscribe to the item. Check the required items on its listing. Start the game, open Mods and look for the item by name. Turn it on and use Reload after making changes. The file list helps distinguish two machines with similar names.\n\nIf the item is an attachment, read the author’s mounting instructions before ordering a carrier. An excavator pin mount and a loader bracket do different jobs. A powered attachment can have controls of its own in the carrier seat. The Attachment Finder covers stock equipment, so a missing mod there tells you nothing about whether it will mount in the game."
+      ],
+      [
+        "Join friends without changing your usual setup",
+        "Join the host’s session and let the game download the host’s mods. Those downloads last for that session. If you want to use the same machine tomorrow in a solo save, get the Workshop item name from the host and subscribe separately.\n\nAgree on who will order equipment before you both bring in a loader. Duplicate models are allowed. Mod machines follow the usual delivery and recovery rules, so read the quote even if the Workshop subscription was free. A site can hold 20 vehicles and trailers, with dirt bikes excluded."
+      ],
+      [
+        "When a subscription will not load",
+        "First check whether the item is switched on. Then look at its required items and compare the author’s build with yours. A preview published on a newer build can remain inactive on an older game. Look for the stable listing before changing Steam branches. A message about an unknown key can also mean that the mod was built for a newer release.\n\nIf the item predates the December updates, check for a revised upload. The December 10 build stopped accepting the first mod format. Reinstalling the same old files won’t convert them. Test one item at a time in a separate save to identify which addition causes the problem."
+      ],
+      [
+        "Publish a world or update a mod",
+        "Use the save publishing option for a finished site. Review the overhead preview and confirmation before you publish. A subscriber gets a playable copy, so describe the starting position, equipment and unfinished work in the listing.\n\nFor vehicles, publish or update through Mods. Each mod has a 256 MB limit. Declare dependencies under [[requires]] in mod.toml. Use Publish Preview to offer a separate build-specific item while leaving your stable version available. Check both listings from the perspective of someone installing the mod for the first time."
+      ]
+    ]
+  },
+  {
+    "slug": "winter-update",
+    "title": "Dirt Town Winter Update: Snow and Playtest Access",
+    "description": "What players have seen in the winter test, how to check your Steam build and which equipment still belongs to the preview.",
+    "date": "2026-12-30",
+    "source": "https://steamdb.info/app/5584010/depots/",
+    "related": [
+      "/updates",
+      "/guides/mods-and-workshop",
+      "/machines/snowmobile",
+      "/tools/grade-calculator"
+    ],
+    "sections": [
+      [
+        "Is the winter update out?",
+        "As of December 30, the snow footage circulating this week shows a playtest. The latest confirmed public Early Access release is still the December 20 update, build 27535554. If your usual Valley save opens on grass and gravel, you haven’t missed a confirmed winter release or a mission that unlocks snow. The Valley image here shows that public version.\n\nSteam lists Dirt Town Playtest separately. Its December 28 build, 27726672, belongs to the test app. A newer build number there doesn’t change the content installed with the main game. The developer has described winter as the focus of the next major update. A public release date has yet to be confirmed."
+      ],
+      [
+        "How to check Playtest access on Steam",
+        "Open the Dirt Town store page in Steam while signed in. If a Playtest request option is available, use it and wait for access. Check your library for Dirt Town Playtest before installing. A request does not guarantee immediate admission. If the option is missing, check the developer’s announcements for another opening.\n\nThe main game is app 5275590. The separate Playtest is 5584010 and the Flower Hill Demo is 5471710. Check the library title before you launch. Changing the main game to a staging branch doesn’t establish that you have Playtest access. Keep your regular save separate from experiments with test builds."
+      ],
+      [
+        "Snow clearing and the groomer",
+        "December test footage shows snow being pushed aside to open routes. Players have also shown a snow groomer and reported track options for trucks. When watching a demonstration, look at the edge of the cleared lane. The space available for a snow bank matters as much as the width of the first pass.\n\nIf you have test access, try a short straight section first. Make one pass, turn around and check where the displaced snow ended up before widening the lane. Leave room at the entrance for a truck to turn. These are practice suggestions. Shop prices, attachment compatibility and production rates for the public release remain unconfirmed."
+      ],
+      [
+        "What happens when the season changes?",
+        "Players have demonstrated snow melting into water when switching to summer in the test. Try comparing a low spot with a graded slope if you have access. Watch where water collects before committing to a long road across a depression.\n\nThe road planner can help compare elevations and grades. Its material calculations use the documented earth and aggregate settings. Don’t select sand or gravel as a substitute for snow to estimate loads. The December 4 files list snow at 200 kg/m³ with 85% swell. Those historical values do not establish winter Playtest physics or a sale price."
+      ],
+      [
+        "Can I use my Workshop map or unlock the snowmobile?",
+        "Compatibility across existing Workshop maps and shared worlds is still unconfirmed. Look for the author’s tested build before trying a community site. A snowmobile configuration existed in the launch files, but that entry alone doesn’t establish a shop price, spawn point or unlock route in Early Access.\n\nUse the ordinary machine list for purchases on the public build. Check the update log for a release announcement before planning a fleet around equipment seen in the preview."
       ]
     ]
   }

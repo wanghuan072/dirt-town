@@ -21,9 +21,9 @@ export default function ToolPanel({slug}:{slug:string}) {
       <nav className={styles.workNav} aria-label="Road planning sections">
         <a href="#grade">Grade &amp; surfacing</a><a href="#earthworks">Cut &amp; fill</a>
       </nav>
-      <RoadGrade materials={materials.map(({slug,title,density})=>({slug,title,density}))}/>
+      <RoadGrade materials={materials.filter(item=>item.slug!=='roadmix').map(({slug,title,density})=>({slug,title,density}))}/>
       <RoadPlanner soils={roadSoils} rollerDepth={rollerCompactionDepth}/>
-      <div className={styles.method}><p>Layer depths and grade references come from the road configuration. Swell and compaction settings come from the material and roller configurations. Station volumes are geometric estimates for player-built routes.</p>
+      <div className={styles.method}><p>Build 27535554 uses Gravel in place of Road Mix for dirt roads and paths. Preset layer depths, grade, bulk densities, swell and compaction references use the launch configuration. Use Custom layer for measurements from your current save. Station volumes are geometric estimates. Dirt firms sooner under traffic and a loaded hauler leaves roughly half the rut depth on packed dirt. This observation does not halve fill volume or change the compaction factor. Thin gravel on built-up dirt stays gravel. The December 13 build merges soil layers below 5 mm into adjacent soil.</p>
         <a className={styles.inlineLink} href="/guides/complete-beginners-guide#step-6">Road building guide →</a></div>
     </div>;
     case 'profit-calculator': return <Calculators/>;

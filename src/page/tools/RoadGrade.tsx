@@ -30,8 +30,9 @@ export default function RoadGrade({materials}:{materials:RoadMaterial[]}) {
   const layers=surface==='custom'
     ? [{material:materialSlug,depth:input.depth,density:input.density,title:materials.find(item=>item.slug===materialSlug)?.title??'Custom material'}]
     : roadConfig.surfaces[surface].layers.map(layer=>{
-      const material=materials.find(item=>item.slug===layer.material);
-      return {...layer,title:material?.title??layer.material,density:material?.density??NaN};
+      const slug=layer.material==='roadmix'?'gravel':layer.material;
+      const material=materials.find(item=>item.slug===slug);
+      return {...layer,material:slug,title:material?.title??slug,density:material?.density??NaN};
     });
   const estimates=layers.map(layer=>({...layer,result:calculateRoad({...input,depth:layer.depth,density:layer.density})}));
   const result=estimates[0].result;
@@ -44,7 +45,7 @@ export default function RoadGrade({materials}:{materials:RoadMaterial[]}) {
         <h3>Surface profile</h3><label>Surface preset<select value={surface} onChange={event=>setSurface(event.target.value as Surface)}>
           {Object.entries(surfaces).map(([key,title])=><option value={key} key={key}>{title}</option>)}
         </select></label>
-        {surface!=='custom'&&<p className={styles.note}>Configured surface density {format(roadConfig.surfaces[surface].density)}. The layer takeoff uses nominal bulk density and geometric layer volume.</p>}
+        {surface!=='custom'&&<p className={styles.note}>Launch configuration surface density {format(roadConfig.surfaces[surface].density)}. The layer takeoff uses nominal bulk density and geometric layer volume.</p>}
         {surface==='custom'&&<div className={styles.fields}><label>Material preset<select value={materialSlug} onChange={event=>{
           setMaterialSlug(event.target.value);
           const material=materials.find(item=>item.slug===event.target.value);

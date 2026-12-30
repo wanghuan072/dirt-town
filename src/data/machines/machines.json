@@ -80,7 +80,8 @@
     "price": null,
     "sites": [
       "Flower Hill",
-      "Valley"
+      "Valley",
+      "Badlands"
     ],
     "art": "pickup-truck",
     "source": "https://dirttowngame.wiki/machines/pickup/"
@@ -108,7 +109,8 @@
     "mass": 0.19,
     "price": null,
     "sites": [
-      "Valley"
+      "Valley",
+      "Badlands"
     ],
     "art": null,
     "source": "https://dirttowngame.wiki/machines/dirt-bike/"
@@ -120,7 +122,7 @@
     "description": "Feed ore into the Valley load-out. Check the delivery target before tipping your first load.",
     "power": 51.75,
     "mass": null,
-    "price": null,
+    "price": 70000,
     "sites": [
       "Valley"
     ],
@@ -162,7 +164,9 @@
     "mass": 2.0,
     "price": null,
     "sites": [
-      "Flower Hill"
+      "Flower Hill",
+      "Valley",
+      "Badlands"
     ],
     "art": null,
     "source": "https://dirttowngame.wiki/machines/forward-station/"

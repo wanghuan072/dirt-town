@@ -3,7 +3,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { looseCutVolume, looseFillVolume, roadProfile } from '../../src/lib/tools/road-profile.ts';
 import { grayscalePng } from '../../src/lib/tools/grayscale-png.ts';
-import { calculateRoad, calculateHaul } from '../../src/lib/tools/calculations.ts';
+import { calculateRoad, calculateHaul, deliveryBudget } from '../../src/lib/tools/calculations.ts';
 
 const root = resolve('.next/server/app');
 const read = file => readFileSync(resolve(root, file), 'utf8');
@@ -12,7 +12,7 @@ const canonicalOrigin = 'https://dirt-town.org';
 const revisions = JSON.parse(readFileSync('src/data/page-revisions.json','utf8'));
 const urls = [...sitemap.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>\s*<\/url>/g)]
   .map(([,url,date])=>({url:new URL(url),date:date.slice(0,10)}));
-assert.equal(urls.length, 87, 'Expected all published pages in the sitemap');
+assert.equal(urls.length, 89, 'Expected all published pages in the sitemap');
 const paths = new Set(urls.map(({url}) => url.pathname));
 assert.equal(paths.size, urls.length, 'Sitemap contains duplicate routes');
 for (const [file,prefix] of [['machines/machines','machines'],['wiki/attachments','wiki/attachments'],
@@ -109,8 +109,8 @@ for (const {url,date} of urls) {
     for (const topic of ['Materials','Attachments','Achievements']) {
       assert.equal(subheads.filter(heading => heading.endsWith(topic)).length, 1, 'Wiki must have one H2 for '+topic);
     }
-    const achievementCount = JSON.parse(readFileSync('src/data/wiki/achievements.json','utf8')).length;
-    for (const copy of ['26 attachments with machine fit and prices', '18 materials with bulk density and sell value per tonne', `${achievementCount} Steam achievements with unlock requirements`]) {
+    const achievementCount = JSON.parse(readFileSync('src/data/wiki/achievements.json','utf8')).filter(([name])=>name!=='Motocross').length;
+    for (const copy of ['26 attachments with machine fit and prices', '18 materials with bulk density and sell value per tonne', `${achievementCount} unlockable Steam achievements and 1 legacy entry`]) {
       assert(html.includes('<p>'+copy+'</p>'), 'Wiki is missing the category card description: '+copy);
     }
   }
@@ -146,6 +146,19 @@ for (let depth=0; depth<3; depth++) for (const path of [...reachable]) for (cons
 assert.deepEqual([...paths].filter(path=>!reachable.has(path)), [], 'Pages must be reachable within three clicks');
 assert(read('robots.txt.body').includes(canonicalOrigin+'/sitemap.xml'));
 for (const asset of ['public/images/og-image.png','public/images/dirt-town-mark.png','src/app/favicon.ico'])assert(existsSync(asset),'Missing '+asset);
+assert.equal(deliveryBudget(7,1,false,0).delivery,200);
+assert.equal(deliveryBudget(8,1,false,0).delivery,null);
+assert.deepEqual(deliveryBudget(7,13,false,4400),{over:false,middle:11,delivery:5600});
+assert.equal(deliveryBudget(19,1,false,0).delivery,1000);
+assert.equal(deliveryBudget(20,1,false,0).over,true);
+assert.equal(deliveryBudget(20,1,true,0).delivery,0);
+assert.equal(deliveryBudget(20,0,false,0).delivery,0);
+const achievements=JSON.parse(readFileSync('src/data/wiki/achievements.json','utf8')).filter(([name])=>name!=='Motocross');
+assert.equal(achievements.length,17);
+assert.equal(achievements.filter(([,condition])=>condition.endsWith('Hidden.')).length,3);
+assert(read('guides/winter-update.html').includes('Playtest preview'));
+assert(read('guides/mods-and-workshop.html').includes('256 MB'));
+assert(!read('updates.html').includes('27726672'));
 const road = calculateRoad({length:95,start:20,end:10.5,interval:20,width:5,depth:0.2,density:2000,capacity:10});
 assert(road);
 assert.equal(road.grade, -10);

@@ -11,6 +11,8 @@ export const missionStills: Record<string, readonly [string, string]> = {
 };
 
 export const guideStills: Record<string, Record<number, readonly [string, string]>> = {
+  'winter-update': {1:['valley-gap','Valley in Early Access before winter testing. This is the public game, without snow.']},
+  'mods-and-workshop': {1:['crusher','Stock crushing equipment on Valley before adding Workshop vehicles']},
   'flower-hill-demo': {
     1: ['sand-haul', 'The sand deposit at the far end of Flower Hill'],
     2: ['hidden-truck', 'The pickup’s hiding place on the Flower Hill ridge'],

@@ -20,7 +20,12 @@ type Sheet = {
   edits: Record<string,string>;
   previous?: string[];
 };
-const initial: Sheet = {group:'machines',device:0,dead:.1,edits:{}};
+const currentKeyboard: Record<string,Binding> = {
+  travel:{key:'Up / Down'},travel_steer:{key:'Right / Left'},
+  lift:{key:'K / I'},curl:{key:'J / L'},stick:{key:'S / W'},slew:{key:'D / A'},
+  left_auxiliary:{key:'Q / E'},right_auxiliary:{key:'U / O'}
+};
+const initial: Sheet = {group:'excavator',device:0,dead:.1,edits:{}};
 const oldLabels = ['Forward','Reverse','Left','Right','Brake','Attach / detach','Hold grade','Float'];
 const readSheet = (hash:string) => readShare(hash) ?? undefined;
 const actionLabel = (action:string) => action[0].toUpperCase()+action.slice(1).replaceAll('_',' ');
@@ -48,8 +53,11 @@ export default function ControlSettings({ groups }: { groups: BindingGroups }) {
   const [saved,setConfig]=useStoredState<unknown>('dirt-town:controls',initial,readSheet);
   const config=normalizeSheet(saved,groups);
   const device=inputs[config.device];
-  const prefix=config.group+':'+device+':';
-  const rows=Object.entries(groups[config.group]).filter(([action,binding])=>
+  const [classic,setClassic]=useState(false);
+  const excavatorKeys=config.group==='excavator'&&device==='key';
+  const current=excavatorKeys&&!classic;
+  const prefix=(current?'dec10:':'')+config.group+':'+device+':';
+  const rows=Object.entries(current?currentKeyboard:groups[config.group]).filter(([action,binding])=>
     typeof binding[device]==='string'||typeof binding[`${device}_alt`]==='string'||Object.hasOwn(config.edits,prefix+action));
   const [live,setLive]=useState(false);
   const [axes,setAxes]=useState<number[]>([]),[buttons,setButtons]=useState<number[]>([]),[deviceName,setDeviceName]=useState('');
@@ -74,17 +82,18 @@ export default function ControlSettings({ groups }: { groups: BindingGroups }) {
 
   return <section className={styles.panel}><div className={styles.split}><div>
     <h2>Control bindings</h2>
-    <p>Defaults come from <code>bindings.toml</code>. Edits are saved to this browser. Apply the bindings you want in the game’s Controls menu.</p>
+    <p>December 10 excavator controls use WASD + Q/E on the left, IJKL + U/O on the right and arrows for travel. With the December 20 joystick gamepad layout, hold LB to dig. The December practice sheet covers the two levers and travel. Check individual axes and tool functions in Controls. Other tables show December 4 launch bindings. Edits are saved to this browser. Apply the bindings you want in the game’s Controls menu.</p>
     <div className={styles.fields}>
       <label>Control group<select value={config.group} onChange={event=>setConfig({...config,group:event.target.value})}>
         {Object.keys(groups).map(group=><option value={group} key={group}>{groupNames[group]??group}</option>)}
       </select></label>
+       {excavatorKeys&&<label>Keyboard sheet<select value={classic?'old':'new'} onChange={e=>setClassic(e.target.value==='old')}><option value="new">December practice</option><option value="old">December 4 launch</option></select></label>}
       <label>Input device<select value={config.device} onChange={event=>setConfig({...config,device:Number(event.target.value)})}>
         {devices.map((label,i)=><option value={i} key={label}>{label}</option>)}
       </select></label>
     </div>
     <div className={styles.table}><table>
-      <thead><tr><th scope="col">Action</th><th scope="col">Primary binding</th><th scope="col">Game default alternate</th></tr></thead>
+      <thead><tr><th scope="col">Action</th><th scope="col">Primary binding</th><th scope="col">Alternate</th></tr></thead>
       <tbody>{rows.map(([action,binding])=><tr key={action}>
         <th scope="row">{actionLabel(action)}</th>
         <td><input aria-label={actionLabel(action)} maxLength={120} value={currentBinding(action,binding)} placeholder="Unassigned"
@@ -93,7 +102,7 @@ export default function ControlSettings({ groups }: { groups: BindingGroups }) {
       </tr>)}</tbody>
     </table></div>
     <div className={styles.actions}>
-      <button onClick={()=>setConfig({...config,edits:Object.fromEntries(Object.entries(config.edits).filter(([key])=>!key.startsWith(prefix)))})}>Restore defaults for this group</button>
+      <button onClick={()=>setConfig({...config,edits:Object.fromEntries(Object.entries(config.edits).filter(([key])=>!key.startsWith(prefix)))})}>Reset selected sheet</button>
       <button onClick={copySheet}>Copy bindings</button>
       <button onClick={()=>copy(shareUrl(config))}>Copy share link</button>
     </div>

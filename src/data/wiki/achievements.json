@@ -1,7 +1,7 @@
 [
   [
     "Big air",
-    "Stay airborne in a vehicle for 3 seconds."
+    "Stay in free fall on the Dirt Bike for 3 seconds. Crashes count."
   ],
   [
     "Back on its feet",
@@ -13,11 +13,11 @@
   ],
   [
     "Motocross",
-    "Complete a qualifying lap in under 60 seconds."
+    "Legacy achievement. Removed as an unlock in build 27290801."
   ],
   [
     "Coffee with a view",
-    "Drink coffee at the hilltop."
+    "Drink coffee at the hilltop. Hidden."
   ],
   [
     "Leveled the entire map",
@@ -33,11 +33,11 @@
   ],
   [
     "Blaster",
-    "Blast 1,000 t of rock."
+    "Blast 1,000 t of rock native to the site."
   ],
   [
     "Demolition expert",
-    "Blast 10,000 t of rock."
+    "Blast 10,000 t of rock native to the site."
   ],
   [
     "Rock crusher",
@@ -49,19 +49,19 @@
   ],
   [
     "Gravel sorter",
-    "Screen 100 t of gravel."
+    "Screen 100 t of gravel out of mixed material."
   ],
   [
     "Gravel baron",
-    "Screen 1,000 t of gravel."
+    "Screen 1,000 t of gravel out of mixed material."
   ],
   [
     "Sand sifter",
-    "Screen 100 t of sand."
+    "Screen 100 t of sand out of mixed material."
   ],
   [
     "Sand baron",
-    "Screen 1,000 t of sand."
+    "Screen 1,000 t of sand out of mixed material."
   ],
   [
     "Fell off the map",

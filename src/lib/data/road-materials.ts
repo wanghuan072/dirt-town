@@ -19,7 +19,7 @@ export type RoadSoil = {
 
 const configurations:Record<string,{groups:{'soil physics':SoilSettings}}> = pack.materials;
 
-export const roadSoils:RoadSoil[] = materials.map(({slug,title})=>{
+export const roadSoils:RoadSoil[] = materials.filter(({slug})=>slug!=='roadmix').map(({slug,title})=>{
   const soil=configurations[slug]?.groups['soil physics'];
   return {
     slug,title,swell:soil?.swell??null,pressurePa:soil?.compact_pressure??null,

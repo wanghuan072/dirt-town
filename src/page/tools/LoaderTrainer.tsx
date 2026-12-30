@@ -147,7 +147,7 @@ export default function LoaderTrainer({config,geometry}: {config:LoaderConfig;ge
         <div className={styles.viewport} tabIndex={0} aria-label="Wheel loader keyboard practice area" aria-describedby="loader-help">
           <LoaderYard config={config} geometry={geometry} pile={pile} session={live} snapshot={snapshot}/>
         </div>
-        <p className={styles.keyboard} id="loader-help">Focus the yard to use the keyboard, or hold the on-screen buttons. Keep the cutting edge low as you enter the pile. <kbd>Space</kbd> brakes.</p>
+        <p className={styles.keyboard} id="loader-help">This flat yard excludes the December 20 uphill speed bonus. Focus the yard to use the keyboard, or hold the on-screen buttons. Keep the cutting edge low as you enter the pile. <kbd>Space</kbd> brakes.</p>
         <dl className={styles.readouts}>
           <div><dt>Speed</dt><dd>{(pose.speed * 3.6).toFixed(1)} km/h</dd></div>
           <div><dt>Bucket load</dt><dd>{exercise.bucket.toFixed(2)} m³</dd></div>

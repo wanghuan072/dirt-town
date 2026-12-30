@@ -102,25 +102,25 @@
   {
     "slug": "sand-beach",
     "title": "Sand Beach",
-    "description": "Clear the marked shore first, then spread a half-metre layer of sand across the target area.",
+    "description": "Clear the marked shore, then spread sand. On build 27290801 and later the tasks use a 75% coverage target.",
     "steps": [
-      "Clear the trees and surface soil from the marked 60.5 × 29.75 m area at X 107.988 m, Z −564.687 m.",
-      "Cover the entire marked patch with 0.5 m of sand at 80% purity or better. Check coverage in the mission meter."
+      "Clear the trees and surface soil in the marked shoreline area. The updated job extends 2 m beyond the shore.",
+      "Spread sand over the marked area and follow the updated job sheet for depth and purity. Check the 75% coverage target in the mission meter."
     ],
     "region": "Valley",
     "price": 21600,
     "source": "https://dirttowngame.wiki/guides/valley-100-percent/",
     "notice": {
-      "title": "Known issue in public build 27184849",
-      "text": "The December 7 announcement reports an unresolved sand mission issue. Community tracking identifies Valley’s Sand Beach. The 21,600 figure is the configured target reward. Check your current build before committing to the haul.",
+      "title": "Fixed in public build 27290801",
+      "text": "The December 10 fix applies when you load an existing Valley save. The 21,600 payout shown here is from the launch configuration.",
       "sources": [
         [
           "https://steamcommunity.com/games/5275590/announcements/detail/689775938650507252",
           "Developer announcement"
         ],
         [
-          "https://dirttown.info/guides/valley-walkthrough-and-missions",
-          "Community mission tracking"
+          "https://steamdb.info/patchnotes/27290801/",
+          "December 10 patch notes"
         ]
       ]
     }

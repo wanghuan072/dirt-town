@@ -27,8 +27,10 @@ export default function RoadPlanner({soils,rollerDepth}:{soils:RoadSoil[];roller
     'dirt-town:road-profile',{width:5,mode:'Multi-segment road',stations:templates['Multi-segment road']},
   );
   const result=roadProfile(plan.stations,plan.width);
-  const cutSoil=soils.find(soil=>soil.slug===plan.cutSoil);
-  const fillSoil=soils.find(soil=>soil.slug===plan.fillSoil);
+  const cutSlug=plan.cutSoil==='roadmix'?'gravel':plan.cutSoil;
+  const fillSlug=plan.fillSoil==='roadmix'?'gravel':plan.fillSoil;
+  const cutSoil=soils.find(soil=>soil.slug===cutSlug);
+  const fillSoil=soils.find(soil=>soil.slug===fillSlug);
   const swell=cutSoil?.swell??null;
   const reduction=plan.reduction??null;
   const lift=plan.lift??null;
@@ -37,7 +39,7 @@ export default function RoadPlanner({soils,rollerDepth}:{soils:RoadSoil[];roller
   const looseCut=result?looseCutVolume(result.cut,swell):null;
   const looseFill=result?looseFillVolume(result.fill,reduction):null;
   const soilField=(key:'cutSoil'|'fillSoil',label:string)=><label>{label}
-    <select value={plan[key]??''} onChange={event=>setPlan({...plan,[key]:event.target.value})}>
+    <select value={(key==='cutSoil'?cutSlug:fillSlug)??''} onChange={event=>setPlan({...plan,[key]:event.target.value})}>
       <option value="">Choose material</option>{soils.map(soil=><option key={soil.slug} value={soil.slug}>{soil.title}</option>)}
     </select></label>;
   const setField=(index:number,key:keyof Station,value:number)=>setPlan({...plan,stations:plan.stations.map(

@@ -87,7 +87,7 @@
     "slug": "roadmix",
     "title": "Roadmix",
     "type": "Aggregate",
-    "description": "Use Roadmix for dirt-road and path layers in the road planner. Its density and swell differ from gravel.",
+    "description": "Historical road aggregate. Build 27535554 replaced Road Mix with Gravel in dirt roads, paths and older saves.",
     "price": 40,
     "density": 1900,
     "source": "https://dirttowngame.wiki/materials/roadmix/",

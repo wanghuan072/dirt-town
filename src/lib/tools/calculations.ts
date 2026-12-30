@@ -30,3 +30,16 @@ export function calculateHaul(input:HaulInput) {
   if(![payload,gross,net,hourly,netHourly,trips??0].every(Number.isFinite))return null;
   return {payload,gross,net,hourly,netHourly,trips};
 }
+
+// Public build 27535554 specifies only slots 1–8 and 20.
+// A quote covers the intervening deliveries together, never a guessed fee curve.
+export function deliveryBudget(count:number, units:number, bike:boolean, quote:number) {
+  if(bike)return {over:false,middle:0,delivery:0};
+  if(count+units>20)return {over:true,middle:0,delivery:null};
+  const first=Math.max(0,Math.min(units,8-count));
+  const last=units>0&&count+units===20?1:0;
+  const middle=units-first-last;
+  const known=first*200+last*1000;
+  const delivery=middle===0?known:Number.isFinite(quote)&&quote>0?known+quote:null;
+  return {over:false,middle,delivery};
+}

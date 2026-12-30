@@ -113,3 +113,39 @@
   .stageFooter { flex-wrap: wrap; }
   .swatches { grid-template-columns: repeat(auto-fit,minmax(30px,1fr)); }
 }
+
+.colourWheel {
+  width: 124px; aspect-ratio: 1; margin: 8px auto; border-radius: 50%;
+  background: radial-gradient(white, transparent 71%), conic-gradient(red,yellow,lime,cyan,blue,magenta,red);
+  cursor: crosshair; touch-action: none;
+}
+.inspector input { width: 100%; min-height: 32px; padding: 4px; border: 1px solid #c9b995; border-radius: 7px; background: #fffbef; }
+
+.preview { position:sticky; top:76px; }
+.selectors { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:10px; }
+.selectors label,.inspector select { min-width:0; }
+.inspector .swatches { grid-template-columns:repeat(8,minmax(0,1fr)); gap:5px; }
+.inspector .swatches:not(:empty) { margin-top:8px; }
+.inspector .swatches button { width:100%; aspect-ratio:1; min-height:0; border-radius:7px; }
+.mixer { display:grid; grid-template-columns:minmax(84px,1fr) minmax(160px,1.55fr); gap:12px; align-items:center; }
+.colourWheel { width:100%; max-width:136px; outline:3px solid #fffbed; box-shadow:0 2px 7px #30211640; }
+.channels { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; }
+.channels label { margin:0; font-size:.75rem; min-width:0; }
+.channels label:nth-child(2) { grid-column:span 2; }
+.channels input { min-width:0; font:700 .84rem ui-monospace,monospace; color:#22392d; }
+.channels input[type=color] { cursor:pointer; height:100%; padding:1px; }
+.channels input[type=number] { appearance:textfield; text-align:center; }
+.channels input::-webkit-inner-spin-button { appearance:none; }
+.inspector .actions button { flex:1; min-height:36px; }
+.inspector .actions button:last-child { background:#264834; color:#fffbed; }
+.estimate summary { margin-top:8px; font-weight:800; font-size:.84rem; cursor:pointer; }
+@media(max-width:1024px){
+  .mixer { gap:8px; grid-template-columns:1fr 1.85fr; }
+  .selectors { grid-template-columns:1fr; gap:0; }
+}
+@media(max-width:768px){
+  .preview { position:static; }
+  .inspector .swatches { grid-template-columns:repeat(6,minmax(0,1fr)); }
+  .mixer { grid-template-columns:1fr 1.6fr; }
+  .channels label:first-child { font-size:.68rem; }
+}

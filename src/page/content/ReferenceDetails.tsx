@@ -30,7 +30,9 @@ export function MachineDetails({ machine }: { machine: Machine }) {
       {unavailableMachineCopy[machine.slug]?.map(copy=><p key={copy} data-launch-alternative>{copy}</p>)}
       <div className={styles.links}>
         {machine.slug==='excavator'&&<a href="/missions#rescue-the-excavator">Valley rescue walkthrough →</a>}
-        {machine.slug==='dirt-bike'&&<a href="/wiki/achievements">Motocross achievement →</a>}
+        {machine.slug==='dirt-bike'&&<a href="/wiki/achievements">Dirt Bike achievements →</a>}
+         {machine.slug==='dirt-bike'&&<a href="/tools/paint-customizer#dirt-bike">Preview bike paint →</a>}
+        {machine.slug==='snowmobile'&&<a href="/guides/winter-update">Winter Playtest →</a>}
         {machine.slug==='large-wheel-loader'
           ? <a href="/tools/wheel-loader-trainer">Practice driving and loading →</a>
           : <a href={machine.slug==='excavator'?'/tools/excavator-trainer':'/tools/excavator-trainer#control-settings'}>{machine.slug==='excavator'?'Practice digging and loading':'Controls and input settings'} →</a>}
@@ -67,6 +69,11 @@ export function AttachmentDetails({ attachment, machines }: { attachment: Attach
     <p>{attachment.available===false?'The launch files list these fits. A playable spawn or shop listing has not been confirmed.'
       : attachment.price===null?(isStandardAttachment(attachment.slug)?'This is part of the machine’s standard equipment.':'Check the compatible machine’s setup. This item has no separate shop listing.')
       : 'The Forward Station shop lists this item for '+number(attachment.price)+'.'}</p>
+    {attachment.slug==='tiltrotator'&&<p>Set the tiltrotator down to detach it and pin it again when needed. The lifting hook stays fitted. December 20 doubled gamepad tilt speed and increased rotation speed by 20%.</p>}
+    {attachment.slug==='breaker'&&<p>The December 10 fix keeps loose pieces closer to the cut when a rock crumbles into gravel. You can also bind the breaker lever to one joystick button.</p>}
+    {attachment.slug==='winch'&&<p>Wrap the hook round a standing tree and take up slack gently. The December 20 truck winch pays out and reels in twice as fast. A sharp jolt can pull the tree down.</p>}
+    {attachment.slug==='tipper-body'&&<p>Attach a chain to the tipper bar. Check Tailgate lock in Controls before hauling. Arm lock has a separate binding.</p>}
+    {attachment.slug==='creek-pipe'&&<p>Lay sections end to end to carry water. The Materials shop also sells a smaller pipe at two thirds of the original size.</p>}
     {attachment.note&&<p>{attachment.note}</p>}
     {sites.length>0&&<div className={styles.table}><table>
       <thead><tr><th scope="col">Site placement</th><th scope="col">X (m)</th><th scope="col">Z (m)</th></tr></thead>
@@ -97,6 +104,7 @@ export function MaterialDetails({ material }: { material: Material }) {
     <div className={styles.links}><a href="/tools/profit-calculator">Estimate a haul →</a>
       {['azurite','ironstone','northeast-ironstone'].includes(material.slug)&&<a href="/missions#ore">Valley Ore contract →</a>}
       {['quartz','quartz-gravel'].includes(material.slug)&&<a href="/missions#quartz">Valley Quartz contract →</a>}
+       {material.slug==='snow'&&<a href="/guides/winter-update">What the winter Playtest shows →</a>}
       {material.slug==='sand'&&<><a href="/missions#sand-haul-and-more">Flower Hill sand haul →</a><a href="/missions#sand-beach">Valley Sand Beach →</a></>}
     </div>
   </section>;

@@ -339,3 +339,45 @@
 .page:is([data-page="/tools/excavator-trainer"],[data-page="/tools/wheel-loader-trainer"],[data-page="/tools/paint-customizer"]) .banner h1 {font-size:clamp(1.75rem,3.4vw,2.45rem)}
 .page:is([data-page="/tools/excavator-trainer"],[data-page="/tools/wheel-loader-trainer"],[data-page="/tools/paint-customizer"]) .banner p {max-width:70ch;margin-top:4px}
 .page:is([data-page="/tools/excavator-trainer"],[data-page="/tools/wheel-loader-trainer"],[data-page="/tools/paint-customizer"]) .banner :is(.sectionLink,small) {display:none}
+
+.page[data-page="/guides"] .banner { min-height:0; background:linear-gradient(90deg,#173826 12%,#173826ed 38%,#17382626 91%),url(/images/gameplay/river-jump.webp) center 54%/cover; }
+.page[data-page="/guides"] .banner>div { padding:clamp(22px,3.4vw,42px); }
+.page[data-page="/guides"] .banner p { max-width:48ch; }
+.guideGrid .card { position:relative; }
+.guideGrid .storyPhoto { aspect-ratio:2.6; }
+.guideGrid .card small { position:absolute; top:15px; left:15px; color:#fff7e4; background:#193529f2; font-size:.74rem; font-weight:900; letter-spacing:.055em; text-transform:uppercase; border-radius:6px; padding:6px 10px; }
+.guideGrid .card[data-topic="winter-update"] small { background:#ffd073; color:#252f26; }
+.guideGrid .card>div:last-child { padding:clamp(16px,2vw,23px); }
+.guideGrid .card h2 { color:#213f2c; font-size:clamp(1.36rem,2.1vw,1.78rem); }
+.guideGrid .card .read { margin-top:auto; padding-top:10px; }
+.guideGrid .read svg { transition:transform .2s; }
+.guideGrid .card:hover .read svg { transform:translateX(5px); }
+.page[data-page="/tools/paint-customizer"] { --tool-photo:url(/images/scenes/paint.webp); }
+.page[data-page="/tools/excavator-trainer"] { --tool-photo:url(/images/gameplay/valley-excavator-rescue.webp); }
+.page[data-page="/tools/wheel-loader-trainer"] { --tool-photo:url(/images/scenes/large-wheel-loader.webp); }
+.page[data-page="/tools/progression-planner"] { --tool-photo:url(/images/gameplay/ore.webp); }
+.page[data-page^="/tools/"] .banner[data-workshop]:after { content:''; position:absolute; inset:0 0 0 50%; background:linear-gradient(90deg,#183a2e,transparent 85%),var(--tool-photo,none) center 47%/cover; opacity:.8; }
+.page[data-page^="/tools/"] .banner[data-workshop]>div { max-width:72%; padding:clamp(18px,2.3vw,30px); }
+@media(max-width:768px){
+  .page[data-page="/guides"] .banner { background-image:linear-gradient(90deg,#173826f5,#173826ae),url(/images/gameplay/river-jump.webp); }
+  .page[data-page^="/tools/"] .banner[data-workshop]>div { max-width:100%; }
+  .page[data-page^="/tools/"] .banner[data-workshop]:after { opacity:.25; }
+  .guideGrid .storyPhoto { aspect-ratio:2.1; }
+}
+
+.timeline .changes { display:grid; gap:8px; padding:15px 0 15px 19px; margin:14px 0; border-block:1px solid var(--line); font-size:.94rem; line-height:1.55; color:#493d30; }
+.changes li::marker { color:#996924; }
+.timeline .patchLinks { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px; }
+.timeline .patchLinks a { display:inline-flex; align-items:center; gap:8px; background:#e7efda; color:#27462d; padding:7px 10px; border-radius:7px; font-size:.85rem; font-weight:800; text-decoration:none; }
+.timeline .patchLinks a:hover { background:#d4e0b9; }
+.awardTotals { display:grid; grid-template-columns:1.5fr 1fr 1fr; gap:10px; }
+.awardTotals div { display:flex; gap:10px; align-items:center; border:1px solid var(--line); background:var(--surface); padding:16px; border-radius:12px; font-size:.89rem; font-weight:800; color:#355036; }
+.awardTotals div:first-child { background:#233f2c; color:#fff5df; }
+.awardTotals div:first-child svg { color:#ffce69; }
+.awardTotals strong { font-size:1.6rem; }
+.secret { display:inline-block; font-size:.72rem; font-weight:850; background:#ffe2a1; color:#66451a; border-radius:4px; padding:1px 6px; margin-top:5px; }
+@media(max-width:768px){
+  .awardTotals { grid-template-columns:1fr 1fr; }
+  .awardTotals div:first-child { grid-column:1/-1; }
+  .awardTotals div { padding:11px; font-size:.82rem; }
+}

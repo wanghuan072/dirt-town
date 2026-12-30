@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { Flag, LockKeyhole } from 'lucide-react';
+import { Flag, LockKeyhole, Trophy, Eye, ArrowRight } from 'lucide-react';
 import { missions, number, updates } from '@/lib/data/game';
 import { missionNotes } from '@/lib/data/reference-notes';
 import { missionStills } from '@/lib/data/editorial-media';
@@ -44,6 +44,12 @@ export function MissionCollection() {
   </div></MissionProgressProvider>;
 }
 
+const patchLinks:Record<string,[string,string][]> = {
+  'december-20-fix-update':[['Fleet budget','/tools/progression-planner'],['Paint studio','/tools/paint-customizer'],['Excavator controls','/tools/excavator-trainer']],
+  'december-13-workshop-update':[['Workshop guide','/guides/mods-and-workshop']],
+  'december-10-fix-update':[['Sand Beach','/missions#sand-beach'],['Track Feeder','/machines/track-feeder'],['Achievements','/wiki/achievements']]
+};
+
 export function UpdateTimeline() {
   return <ol className={styles.timeline} aria-label="Dirt Town release timeline">
     {updates.map(update=><li key={update.slug} id={update.slug}>
@@ -52,7 +58,10 @@ export function UpdateTimeline() {
           {update.date?<time dateTime={update.date}>{new Intl.DateTimeFormat('en-US',{dateStyle:'long',timeZone:'UTC'}).format(new Date(update.date))}</time>:<span>Upcoming</span>}
           <span>{update.type}</span>
         </div>
-        <h2>{update.title}</h2><p>{update.description}</p><p>{update.body}</p>
+        <h2>{update.title}</h2><p>{update.description}</p>{patchLinks[update.slug]?<>
+            <ul className={styles.changes}>{update.body.split(/(?<=\.) (?=[A-Z])/).map(line=><li key={line}>{line}</li>)}</ul>
+            <div className={styles.patchLinks}>{patchLinks[update.slug].map(([label,path])=><a key={path} href={path}>{label} <ArrowRight size={14}/></a>)}</div>
+          </>:<p>{update.body}</p>}
         <a href={update.source}>Read the official announcement ↗</a>
       </article>
     </li>)}
@@ -60,13 +69,20 @@ export function UpdateTimeline() {
 }
 
 export function AchievementCollection() {
+  const active=achievements.filter(([name])=>name!=='Motocross');
+  const hidden=active.filter(([,condition])=>condition.endsWith('Hidden.')).length;
   return <>
-    <p className={styles.count}>Check what each Steam achievement asks you to do. Hidden thresholds are listed separately when the launch rules specify them.</p>
+    <div className={styles.awardTotals}>
+        <div><Trophy aria-hidden="true"/><strong>{active.length}</strong> Steam achievements</div>
+        <div><Eye aria-hidden="true"/><strong>{active.length-hidden}</strong> Public</div>
+        <div><LockKeyhole aria-hidden="true"/><strong>{hidden}</strong> Hidden</div>
+      </div>
+      <p className={styles.count}>Motocross was retired on December 10. As of build 27535554, vehicle mods allow achievements, while subscribed Workshop worlds disable them.</p>
     <section className={styles.badgeGrid} aria-label="Steam achievements">
-      {achievements.map(([name,condition])=><article key={name} className={styles.badgeCard}>
+      {active.map(([name,condition])=><article key={name} className={styles.badgeCard}>
         <div className={styles.badgeIcon}>{icons[name] ? <Image unoptimized src={'/images/achievements/'+icons[name]} alt={'Dirt Town achievement badge for '+name} width={64} height={64}/>
           : <LockKeyhole aria-hidden="true" size={26}/>}</div>
-        <div><h2>{name}</h2><p>{condition}</p></div>
+        <div><h2>{name}</h2><p>{condition.replace(/ Hidden\.$/,'')}</p>{condition.endsWith('Hidden.')&&<small className={styles.secret}>Hidden</small>}</div>
       </article>)}
     </section>
     <AchievementConfig/>

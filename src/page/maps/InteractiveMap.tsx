@@ -24,7 +24,7 @@ export default function InteractiveMap() {
     </section>
     <section className={styles.sheet} id="community">
       <h2>Community sites</h2>
-      <p>Browse the Sites category in Steam Workshop, then open subscribed sites from the in-game site register.</p>
+      <p>Browse the Map category in Steam Workshop, then open subscribed sites from the in-game site register.</p>
       <a href="/guides/complete-beginners-guide#step-7">Site editor guide →</a>
     </section>
   </>;

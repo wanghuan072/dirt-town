@@ -93,12 +93,12 @@
   "sand-beach": [
     [
       "Clear the shore",
-      "Remove trees and topsoil",
+      "Remove trees and topsoil to reach 75% coverage",
       "6,600"
     ],
     [
       "Cover the beach",
-      "Place half a metre of sand",
+      "Reach 75% sand coverage",
       "15,000"
     ]
   ]

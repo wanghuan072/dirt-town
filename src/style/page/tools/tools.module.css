@@ -41,3 +41,37 @@
 .modeLinks{display:flex;flex-wrap:wrap;gap:8px}
 .modeLinks a{padding:8px 13px;border-radius:7px;border:1px solid #bdc9a6;background:#eaf0dc;color:#284834;font-weight:850}
 .modeLinks a:hover{text-decoration:underline}
+
+.plan .fleet { background:#203c2d; border-radius:12px; color:#fffaeb; padding:17px 20px; }
+.fleet > div:first-child { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; }
+.fleet span { color:#fbd582; font-size:.9rem; font-weight:850; }
+.fleet small { color:#e1e8d4; }
+.slots { display:grid; grid-template-columns:repeat(20,1fr); gap:4px; margin:10px 0 5px; }
+.slots i { background:#ffffff35; height:10px; border-radius:3px; }
+.slots i[data-state=owned] { background:#b8d99d; }
+.slots i[data-state=order] { background:#ffcc62; }
+.plan details { padding:12px 0; margin:0 0 14px; border-bottom:1px solid var(--line); font-size:.9rem; }
+.plan summary { font-weight:800; color:#375036; cursor:pointer; }
+.plan details p { margin:8px 0; }
+.plan h2 { color:#203e2c; font-size:1.3rem; }
+.plan .fields,.plan .stats { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin:14px 0; }
+.plan .fields label { font-size:.86rem; align-content:end; color:#4b4435; }
+.plan .fields input,.plan .fields select { width:100%; height:42px; padding:7px 9px; color:#243e2d; font-weight:750; }
+.plan .stats>div { padding:12px; background:#fffcf2; }
+.plan .stats dt { color:#665d49; font-size:.79rem; }
+.plan .stats dd { color:#22422e; font-size:1.35rem; font-weight:900; margin:2px 0 0; }
+.plan .stats>div:nth-child(4) { background:#ffe4a0; border-color:#e9c16c; }
+.plan .stats>div:nth-child(5),.plan .fields>label:last-child:nth-child(odd) { grid-column:1/-1; }
+.plan [role=alert],.plan p[role=status] { background:#fff3cd; color:#69380c; padding:13px; border-radius:8px; }
+.siteGear { list-style:none; padding:0; display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 15px; }
+.siteGear a { display:block; background:#fcf8eb; border:1px solid #d2d7b8; padding:5px 9px; font-size:.83rem; border-radius:6px; text-decoration:none; font-weight:800; }
+.siteGear a:hover { border-color:#657d54; }
+@media(max-width:1024px){
+  .plan .fields { grid-template-columns:1fr; }
+}
+@media(max-width:768px){
+  .plan .fleet { padding:14px; }
+  .plan .stats { gap:6px; }
+  .plan .stats dd { font-size:1.13rem; }
+  .plan .stats>div { padding:9px; }
+}

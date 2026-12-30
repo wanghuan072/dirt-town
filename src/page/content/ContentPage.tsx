@@ -35,6 +35,22 @@ function GuideImage({ still }: { still: readonly [string, string] }) {
 
 export function EntryCard({entry}:{entry:Article}) {
   const still=entry.path.startsWith('/guides/') ? guideStills[entry.path.split('/').at(-1)!]?.[1] : undefined;
+  const topic=entry.path.split('/').at(-1)!;
+  const guideInfo:Record<string,[string,string]>={
+    'winter-update':['Playtest preview','Winter Update'],
+    'mods-and-workshop':['Steam Workshop','Mods & Workshop'],
+    'flower-hill-demo':['Steam Demo','Flower Hill walkthrough'],
+    'complete-beginners-guide':['Early Access','Beginner’s guide']
+  };
+  if(still&&guideInfo[topic]){
+    const [label,title]=guideInfo[topic];
+    return <a className={styles.card} data-topic={topic} href={entry.path}>
+      <GuideImage still={still}/>
+      <div><small>{label}</small><h2>{title}</h2><p>{entry.description}</p>
+        <span className={styles.read}>Read guide <ArrowRight size={17} aria-hidden="true"/></span>
+      </div>
+    </a>;
+  }
   const wikiTopic=entry.path.startsWith('/wiki/');
   const Heading=wikiTopic?'h3':'h2';
   return <a className={styles.card} href={entry.path}>
@@ -66,7 +82,7 @@ export default function ContentPage({page}:{page:Article}) {
   const segments=page.path.slice(1).split('/');
   const [,slug]=segments;
   const legalPage=segments[0]==='legal';
-  const workshopTool=segments[0]==='tools'&&['grade-calculator','attachment-finder'].includes(slug);
+  const workshopTool=segments[0]==='tools'&&['grade-calculator','attachment-finder','progression-planner','paint-customizer','excavator-trainer','wheel-loader-trainer'].includes(slug);
   const bannerArt=page.type==='WebApplication'&&slug!=='paint-customizer'&&!workshopTool?page.art:null;
   const articleSections=page.path==='/tools'?toolReading:page.path==='/guides'?guideReading:page.sections??[];
   const crumbs=segments.map((_,index)=>'/'+segments.slice(0,index+1).join('/')).filter(path=>path!=='/legal');

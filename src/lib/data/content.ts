@@ -7,7 +7,7 @@ import achievements from '@/data/wiki/achievements.json';
 export const tools = [
   ['excavator-trainer','Excavator Trainer','Operate a 3D excavator and practice digging, swinging and loading a haul truck.','🚜',null,'Practice'],
   ['wheel-loader-trainer','Dirt Town Wheel Loader Trainer','Drive an articulated 3D wheel loader, scoop soil and load a haul truck with keyboard or touch controls.','🚜',null,'Practice'],
-  ['paint-customizer','Paint Customizer','Rotate six Dirt Town machines in 3D, paint individual panels and estimate repaint costs.','🎨','paint','Customization'],
+  ['paint-customizer','Paint Customizer','Rotate seven Dirt Town machines in 3D, paint individual panels and estimate repaint costs.','🎨','paint','Customization'],
   ['grade-calculator','Road & Earthworks Planner','Calculate a single slope and stake elevations, or estimate cut and fill along a route.','🧮','grade','Engineering'],
   ['attachment-finder','Attachment Finder','Match attachments to your machines, find map placements and build a shop list.','🔧','attachment','Equipment & Controls'],
   ['progression-planner','Progression Planner','Track missions and work out the remaining budget for equipment.','📋','planner','Planning & Economy'],
@@ -21,7 +21,7 @@ export const featuredTools = tools.filter(tool=>featuredToolPaths.includes(tool.
 export const wiki: Article[] = [
   {path:'/wiki/attachments', title:'Attachments', description:`${attachments.length} attachments with machine fit and prices`,icon:'🔧'},
   {path:'/wiki/materials', title:'Materials', description:`${materials.length} materials with bulk density and sell value per tonne`,icon:'🪨'},
-  {path:'/wiki/achievements',title:'Achievements',description:`${achievements.length} Steam achievements with unlock requirements`,icon:'🏆',source:'https://steamcommunity.com/achievements/5275590',related:['/interactive-map#valley','/guides/complete-beginners-guide']},
+  {path:'/wiki/achievements',title:'Achievements',description:`${achievements.filter(([name])=>name!=='Motocross').length} unlockable Steam achievements and 1 legacy entry`,icon:'🏆',source:'https://steamcommunity.com/achievements/5275590',related:['/interactive-map#valley','/guides/complete-beginners-guide']},
 ];
 const media:Article = {
   path:'/media',title:'Dirt Town Gameplay Videos & Screenshots',
@@ -33,7 +33,7 @@ export const lists: Article[] = [
   {path:'/wiki',title:'Dirt Town Wiki',description:'Pick the right bucket, check what a load of ore is worth, or see what a Steam achievement requires.', icon:'📚'},
   {path:'/interactive-map',title:'Dirt Town Interactive Map',description:'Find machines, attachments and mission sites on Valley and Flower Hill. Measure a run before you drive it.', icon:'📍'},
   {path:'/missions',title:'Dirt Town Missions',description:'Check the route, equipment, objective and payout for each job on Flower Hill and Valley.', icon:'🚩'},
-  {path:'/guides',title:'Dirt Town Guides',description:'Haul your first load on Flower Hill in the Demo or choose your first Valley job in Early Access.', icon:'📖'},
+  {path:'/guides',title:'Dirt Town Guides',description:'Start on Flower Hill, recover the Valley excavator, set up Workshop mods or check the winter Playtest.', icon:'📖'},
   {path:'/tools',title:'Dirt Town Tools',description:'Practise on an excavator or wheel loader, plan a road, find a bucket that fits, or price a paint job.', icon:'🛠️'},
   {path:'/updates',title:'Dirt Town Updates',description:'See what each patch changes for your Demo or Early Access save.', icon:'📣'},
 ].map(entry=>({...entry,type:'CollectionPage'}));

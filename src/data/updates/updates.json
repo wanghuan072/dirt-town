@@ -1,5 +1,35 @@
 [
   {
+    "slug": "december-20-fix-update",
+    "title": "December 20 fleet, excavator and Workshop update",
+    "date": "2026-12-20",
+    "type": "Early Access · Build 27535554",
+    "description": "Order repeat machines, tune excavator hydraulics, mix paint colors and publish a save as a Workshop world.",
+    "body": "Sites can hold up to 20 vehicles and trailers, including multiples of a model. Delivery costs 200 while a site holds up to eight vehicles and rises to 1,000 for the twentieth. Dirt bikes are exempt from the cap and delivery or recovery charges. The excavator adds Anti-lift and Stability assists plus pump speed and force settings. The loader and hauler climb 30–50% faster, with unchanged speed on level ground. Gravel replaces Road Mix, including in old saves. The Detailing Shop adds a custom color wheel, with a 5,000 first-mix charge and 500 per repaint. Vehicle mods allow achievements. Subscribed Workshop worlds run in new save slots with achievements disabled.",
+    "source": "https://steamdb.info/patchnotes/27535554/",
+    "art": "grade"
+  },
+  {
+    "slug": "december-13-workshop-update",
+    "title": "December 13 Workshop vehicle mods",
+    "date": "2026-12-13",
+    "type": "Early Access · Build 27345207",
+    "description": "Get vehicle mods from Steam Workshop and download the host’s mods automatically when joining co-op.",
+    "body": "Subscribe through Workshop and enable a mod in the in-game Mods menu. Creators can publish and update vehicle mods from that menu, with a 256 MB limit per mod. A co-op guest downloads the host’s mods for the session. Joystick roles can now vary by machine, and grade stakes again show group color, count and ROAD or PAD.",
+    "source": "https://steamdb.info/patchnotes/27345207/",
+    "art": "attachment"
+  },
+  {
+    "slug": "december-10-fix-update",
+    "title": "December 10 chain physics and Sand Beach fix",
+    "date": "2026-12-10",
+    "type": "Early Access · Build 27290801",
+    "description": "Chains and winches were reworked, the Sand Beach target dropped to 75%, and the Track Feeder entered the shop.",
+    "body": "On Valley, Sand Beach tasks now require 75% coverage, reach 2 m beyond the shore and update when an existing Valley save is loaded. The Track Feeder costs 70,000 in Machines. The Materials shop offers a smaller creek pipe, and connected pipe sections carry water. The excavator’s default keyboard layout changed. Motocross was removed as an unlock, and the blasting achievements count native site rock.",
+    "source": "https://steamdb.info/patchnotes/27290801/",
+    "art": "valley"
+  },
+  {
     "slug": "december-8-demo-update",
     "title": "December 8 Demo update",
     "date": "2026-12-08",

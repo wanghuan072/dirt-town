@@ -1,9 +1,10 @@
 'use client';
 import {useState} from 'react';
 import {calculateHaul,type HaulInput} from '@/lib/tools/calculations';
-import {materials} from '@/lib/data/game';
+import {materials as launchMaterials} from '@/lib/data/game';
 import styles from '@/style/page/tools/tools.module.css';
 
+const materials=launchMaterials.filter(item=>item.slug!=='roadmix');
 const haulDefault={price:600,density:3000,volume:8,fill:100,capacity:20,minutes:10,target:30000,cost:0};
 const haulLabels={price:'Price per tonne',density:'Bulk density (kg/m³)',volume:'Bed capacity (m³)',fill:'Fill level (%)',capacity:'Maximum payload (t)',minutes:'Minutes per round trip',target:'Target funds',cost:'Costs per trip'};
 const fmt=(value:number)=>value.toLocaleString('en-US',{maximumFractionDigits:2});
@@ -12,7 +13,7 @@ export default function Calculators() {
   const income=calculateHaul(haul);
   const stats=income?[['Payload',fmt(income.payload)+' t'],['Gross / trip',fmt(income.gross)],['Net / trip',fmt(income.net)],['Gross / hour',fmt(income.hourly)],['Net / hour',fmt(income.netHourly)],['Trips to net target',income.trips??'No positive net income']]:[];
   return <section className={styles.panel}>
-    <div className={styles.split}><div><h2>Inputs</h2><p>Material presets use values from the extracted Early Access configuration. Replace the example route and vehicle values with your own measurements.</p>
+    <div className={styles.split}><div><h2>Inputs</h2><p>Presets use December 4 material rates. Enter a measured round trip with loading and unloading. The December 20 uphill improvement for loaders and haulers does not apply to level travel. Replace the example route and vehicle values with your own measurements.</p>
       <label>Material preset<select defaultValue="" onChange={event=>{
         const material=materials.find(x=>x.slug===event.target.value);
         if(material&&material.price!==null)setHaul({...haul,density:material.density,price:material.price});

@@ -5,7 +5,9 @@ const { excavator, 'crawler-dozer': dozer, 'large-wheel-loader': loader,
 const ex = excavator.groups, dz = dozer.groups, ld = loader.groups;
 const ha = hauler.groups, ro = roller.groups, pu = pickup.groups;
 
+const bike=pack.machines['dirt-bike'].groups;
 export const paintGeometry = {
+  bike:{base:bike.dirtbike.wheelbase,radius:bike.wheels.radius,width:bike.wheels.width},
   excavator: {
     house: ex.body.house_half, tracks: ex.tracks, wheels: ex.wheels,
     boom: ex.arm.boom_length, stick: ex.arm.stick_length, thumb: ex.arm.thumb_length,

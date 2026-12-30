@@ -110,7 +110,7 @@ export function MissionConfig({ slug, objectives }: { slug: string; objectives: 
   const mission=missions[slug];
   if(!mission)return null;
   return <section className={styles.sheet}>
-    <h3>Game objective parameters</h3>
+    <h3>Launch objective parameters</h3>
     <p><code>{mission.file}</code></p>
     {mission.tasks.map((task,index)=><details key={index} className={styles.configSection}>
       <summary>{task.label??objectives[index]?.[0]??label(task.kind)} · {label(task.kind)}</summary>
@@ -143,12 +143,12 @@ export function ControlsConfig() {
 
 export function AchievementConfig() {
   return <section className={styles.sheet}>
-    <h2>Achievement thresholds from the game files</h2>
+    <h2>Launch achievement thresholds</h2>
     <p><code>achievements.toml</code></p>
     <details className={styles.configSection}><summary>Achievement conditions</summary>
       <ConfigTable fields={Object.fromEntries(Object.entries(pack.achievements.achievements).filter(([,value])=>typeof value==='number')) as Record<string, number>}/>
     </details>
-    <details className={styles.configSection}><summary>Motocross and resource milestones</summary><div className={styles.table}><table>
+    <details className={styles.configSection}><summary>Historical Motocross and launch resource milestones</summary><div className={styles.table}><table>
       <thead><tr><th scope="col">Game stat</th><th scope="col">Threshold</th></tr></thead>
       <tbody>{pack.achievements.lap.map(lap=><tr key={lap.achievement}><th scope="row">{lap.achievement}</th><td>{lap.track} track · {lap.length} m in under {lap.under_s} s</td></tr>)}
         {pack.achievements.stat.map(stat=><tr key={stat.name}><th scope="row">{stat.name}</th><td>{stat.tiers.map(tier=>tier[0]).join(' / ')}</td></tr>)}</tbody>

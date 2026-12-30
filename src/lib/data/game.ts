@@ -20,7 +20,7 @@ const objectives: Record<string,string[][]> = missionObjectives;
 
 export const machines: Machine[] = machineData.map(entry=>{
   const {speed,acquisition,specs}=machineReference[entry.slug];
-  return {...entry,speed,acquisition,specs:detailRows(specs),...(entry.slug==='forward-station'?{sites:['Flower Hill','Valley']}:{})};
+  return {...entry,speed,acquisition,specs:detailRows(specs)};
 });
 export const attachments: Attachment[] = [...attachmentData,...attachmentConfigurations].map(entry=>{
   const {source,note,specs}=attachmentReference[entry.slug];

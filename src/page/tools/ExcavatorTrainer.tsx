@@ -21,6 +21,8 @@ const joints = [
   {id:'swing',name:'Cab swing',keys:'A / D'},
 ] as const;
 
+const currentKeys:Record<string,string>={KeyK:'ArrowUp',KeyI:'ArrowDown',KeyJ:'ArrowLeft',KeyL:'ArrowRight',KeyW:'KeyW',KeyS:'KeyS',KeyA:'KeyA',KeyD:'KeyD'};
+const tuning={speed:100,force:100,antiLift:true,stability:true};
 const moves: Record<string,readonly [keyof Pose,number]> = {
   ArrowUp:['boom',1],ArrowDown:['boom',-1],KeyW:['stick',1],KeyS:['stick',-1],
   ArrowLeft:['bucket',1],ArrowRight:['bucket',-1],KeyA:['swing',-2],KeyD:['swing',2],
@@ -35,7 +37,7 @@ const initial = { pose: startPose, exercise: emptyExercise, message: '', reset: 
 type TrainingState = typeof initial;
 type TrainingAction =
   | { type: 'move'; joint: keyof Pose; value: number }
-  | { type: 'drive'; elapsed: number; keys: string[] }
+  | { type: 'drive'; elapsed: number; keys: string[]; settings:typeof tuning }
   | { type: 'transfer' | 'reset' | 'toggle-auto' };
 
 function updateTraining(config: ArmConfig, pile: CuttableSoil, state: TrainingState, action: TrainingAction): TrainingState {
@@ -52,10 +54,17 @@ function updateTraining(config: ArmConfig, pile: CuttableSoil, state: TrainingSt
     const { tip } = armPoints(config, state.pose);
     const dragging = tip.y < pile.heightAt(tip.x, tip.z) + .14
       && Math.hypot(tip.x - stockpile.x, tip.z - stockpile.z) < stockpile.radius;
+    const {speed:flow,force,antiLift,stability}=action.settings;
+    const sharing=1/Math.sqrt(action.keys.length);
     for (const key of action.keys) {
       const [joint, direction] = moves[key];
-      let speed = direction * 48;
-      if (dragging && !(joint === 'boom' && direction > 0)) speed *= .55;
+      // Practice response only. Patch notes describe force changes, not absolute joint rates.
+      let speed = direction * 48 * sharing * flow/100;
+      if(joint==='stick')speed*=1.25;
+      if(joint==='swing')speed*=.8;
+      if(dragging&&joint==='boom'&&direction<0&&antiLift)speed*=.2;
+      if(joint==='boom'&&stability)speed*=.85;
+      if (dragging && !(joint === 'boom' && direction > 0)) speed *= Math.min(1,.55*force/100);
       if (state.exercise.bucket && joint === 'swing') speed *= .78;
       pose = adjusted(config, pose, joint, pose[joint] + speed * action.elapsed);
     }
@@ -78,7 +87,7 @@ function updateTraining(config: ArmConfig, pile: CuttableSoil, state: TrainingSt
 }
 
 function JointControl({ joint, value, range, update }: {
-  joint: typeof joints[number]; value: number; range: [number,number]; update: (value:number)=>void;
+  joint: {id:keyof Pose;keys:string;name:string}; value: number; range: [number,number]; update: (value:number)=>void;
 }) {
   const [draft,setDraft]=useState<string|null>(null);
   const [min,max]=range;
@@ -108,6 +117,9 @@ export default function ExcavatorTrainer({config,geometry}: {config:ArmConfig;ge
     live.current=updateTraining(config,pile,live.current,action);
     setTraining(live.current);
   }
+  const [legacy,setLegacy]=useState(false);
+  const [settings,setSettings]=useState(tuning);
+  const mapped=(code:string)=>legacy?code:currentKeys[code];
   const held = useRef(new Set<string>());
   const frame = useRef<number | null>(null);
   useEffect(() => {
@@ -140,7 +152,7 @@ export default function ExcavatorTrainer({config,geometry}: {config:ArmConfig;ge
         frame.current = null;
         return;
       }
-      dispatch({ type: 'drive', elapsed: Math.min(40, Math.max(0, time - lastTime)) / 1000, keys: [...held.current] });
+      dispatch({ type: 'drive', elapsed: Math.min(40, Math.max(0, time - lastTime)) / 1000, settings, keys: [...held.current] });
       lastTime = time;
       frame.current = requestAnimationFrame(drive);
     }
@@ -150,11 +162,12 @@ export default function ExcavatorTrainer({config,geometry}: {config:ArmConfig;ge
   function onPracticeKey(event:KeyboardEvent<HTMLDivElement>){
     if(event.target!==event.currentTarget||event.ctrlKey||event.metaKey||event.altKey)return;
     if(event.key==='Enter'){event.preventDefault();if(!event.repeat)dispatch({ type: 'transfer' });return;}
-    if(!Object.hasOwn(moves, event.code))return;
+    const code=mapped(event.code);
+    if(!Object.hasOwn(moves, code))return;
     event.preventDefault();
     if (event.repeat) return;
-    held.current.add(event.code);
-    dispatch({ type: 'drive', elapsed: 1 / 60, keys: [event.code] });
+    held.current.add(code);
+    dispatch({ type: 'drive', elapsed: 1 / 60, settings, keys: [code] });
     if (frame.current === null) startMotion();
   }
 
@@ -168,11 +181,11 @@ export default function ExcavatorTrainer({config,geometry}: {config:ArmConfig;ge
     <div className={styles.workbench}>
       <div>
         <div className={styles.viewport} tabIndex={0} aria-label="Excavator keyboard practice area" aria-describedby="keyboard-help" onKeyDown={onPracticeKey}
-          onKeyUp={event=>held.current.delete(event.code)} onBlur={()=>held.current.clear()}
+          onKeyUp={event=>held.current.delete(mapped(event.code))} onBlur={()=>held.current.clear()}
           onPointerDown={event=>{ if(event.target instanceof HTMLCanvasElement)event.currentTarget.focus({ preventScroll: true }); }}>
           <TrainingYard config={config} geometry={geometry} pile={pile} pose={pose} exercise={exercise} ready={ready} reset={reset} contact={contact} inSoil={digging}/>
         </div>
-        <p className={styles.keyboard} id="keyboard-help">Focus the yard and hold the control keys to move. Press <kbd>Enter</kbd> to scoop or dump. <a href="#control-settings">Game bindings</a></p>
+        <p className={styles.keyboard} id="keyboard-help">Focus the yard. {legacy?'Use arrows for boom and bucket.':'K raises the boom, I lowers it. J curls and L opens the bucket. Travel and auxiliary tools are outside this exercise.'} Press <kbd>Enter</kbd> to scoop or dump. <a href="#control-settings">Game bindings</a></p>
         <dl className={styles.readouts}>
           <div><dt>Bucket load</dt><dd>{exercise.bucket.toFixed(2)} m³</dd></div>
           <div><dt>Soil delivered</dt><dd>{exercise.delivered.toFixed(2)} / {targetVolume} m³</dd></div>
@@ -181,7 +194,16 @@ export default function ExcavatorTrainer({config,geometry}: {config:ArmConfig;ge
       </div>
       <div className={styles.controls}>
         <h3><SlidersHorizontal size={18} aria-hidden="true"/> Machine controls</h3>
-        <div className={styles.joints}>{joints.map(joint=><JointControl key={joint.id} joint={joint} value={pose[joint.id]}
+        <label>Keyboard layout <select value={legacy?'launch':'current'} onChange={e=>{held.current.clear();setLegacy(e.target.value==='launch');}}>
+          <option value="current">December 10 · WASD + IJKL</option><option value="launch">Classic practice · WASD + arrows</option>
+        </select></label>
+        <details><summary>Practice hydraulics</summary>
+          <p>Approximate response for practice. Shared flow slows simultaneous movements. Anti-lift softens downward pressure at the pile. Stability smooths boom speed. The chassis stays fixed.</p>
+          {(['speed','force'] as const).map(key=><label key={key}>Pump {key} {settings[key]}% <input type="range" min="50" max="150" value={settings[key]} onChange={e=>setSettings({...settings,[key]:Number(e.target.value)})}/></label>)}
+          <label><input type="checkbox" checked={settings.antiLift} onChange={e=>setSettings({...settings,antiLift:e.target.checked})}/> Anti-lift</label>
+          <label><input type="checkbox" checked={settings.stability} onChange={e=>setSettings({...settings,stability:e.target.checked})}/> Stability</label>
+        </details>
+        <div className={styles.joints}>{joints.map(joint=><JointControl key={joint.id} joint={legacy?joint:{...joint,keys:joint.id==='boom'?'K / I':joint.id==='bucket'?'J / L':joint.keys}} value={pose[joint.id]}
           range={poseRange(config,joint.id)} update={value=>dispatch({ type: 'move', joint: joint.id, value })}/>)}</div>
         <div className={styles.actionBox}>
           <strong>{instruction}</strong>

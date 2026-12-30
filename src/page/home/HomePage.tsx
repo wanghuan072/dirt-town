@@ -37,7 +37,7 @@ const faq = [
   ['Is Dirt Town on Xbox or PS5?','Dirt Town is listed on Steam for Windows and supported Macs. For current Xbox or PS5 availability, see the Steam store for platform information.',steam],
   ['Is Dirt Town on mobile or Android?','The Steam listing covers Windows and supported Macs. For the latest platform information, including any mobile or Android announcements, see the Steam store.',steam],
   ['How much does Dirt Town cost?','The Demo is free on Steam. The Early Access game is sold separately. See the Steam store for the current price in your region.',steam],
-  ['Does Dirt Town support mods and Workshop?','Dirt Town has a Steam Workshop for community content, including custom sites. For the current mod and Workshop details, see the Steam store.',steam],
+  ['Does Dirt Town support mods and Workshop?','Subscribe to vehicles and maps in Steam Workshop, then manage vehicle mods in the in-game Mods menu. Joining co-op downloads the host’s mods for that session. Vehicle mods allow achievements. Subscribed Workshop worlds open in a new save slot with achievements disabled.','/guides/mods-and-workshop'],
 ] as const;
 export default function HomePage() {
   return <>
